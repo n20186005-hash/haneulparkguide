@@ -3,25 +3,38 @@ import { languagesList } from '../i18n/ui';
 import { attraction } from '../config/attraction';
 
 const base = attraction.siteUrl;
-const ROUTES = ['', 'privacy-policy', 'terms-of-service', 'cookie-settings'] as const;
+const ROUTES = ['', 'seoul-silver-grass-festival-2026'] as const;
+// Functional pages (privacy/terms/cookie) are noindex and excluded from the sitemap.
+// The festival page exists only for en/ko, so its hreflang set is limited accordingly.
+const ROUTE_LANGS: Record<string, readonly string[]> = {
+  '': languagesList,
+  'seoul-silver-grass-festival-2026': ['en', 'ko'],
+};
+// x-default target per route (homepage → ko, event page → en).
+const ROUTE_XDEFAULT: Record<string, string> = {
+  '': 'ko',
+  'seoul-silver-grass-festival-2026': 'en',
+};
 
 export const GET: APIRoute = () => {
   const urls: string[] = [];
 
   for (const route of ROUTES) {
-    for (const lang of languagesList) {
+    const langs = ROUTE_LANGS[route] ?? languagesList;
+    const xDefaultLang = ROUTE_XDEFAULT[route] ?? 'ko';
+    for (const lang of langs) {
       const loc = route ? `${base}/${lang}/${route}` : `${base}/${lang}`;
-      const priority = route === '' ? '1.0' : '0.5';
+      const priority = route === '' ? '1.0' : '0.7';
       const changefreq = route === '' ? 'weekly' : 'monthly';
 
-      const alternates = languagesList
+      const alternates = langs
         .map((alt) => {
           const href = route ? `${base}/${alt}/${route}` : `${base}/${alt}`;
           return `    <xhtml:link rel="alternate" hreflang="${alt}" href="${href}" />`;
         })
         .join('\n');
 
-      const xDefaultHref = route ? `${base}/ko/${route}` : `${base}/ko`;
+      const xDefaultHref = route ? `${base}/${xDefaultLang}/${route}` : `${base}/${xDefaultLang}`;
 
       urls.push(
         [

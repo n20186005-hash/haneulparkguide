@@ -1,0 +1,143 @@
+---
+import { getI18n } from '../i18n/ui';
+import attraction from '../config/attraction';
+
+const { messages, lang } = getI18n(Astro.url);
+const f = messages.festival;
+if (!f) return;
+
+const canonical = `${attraction.siteUrl}/${lang}/seoul-silver-grass-festival-2026`;
+
+// FAQPage structured data
+const faqLd = (() => {
+  const categories = f.faq?.categories ?? [];
+  const mainEntity = categories.flatMap((cat: any) =>
+    (cat.items ?? []).map((item: any) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  );
+  return { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity };
+})();
+
+// Event structured data (25th Seoul Silver Grass Festival)
+const eventLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Festival',
+  name: f.heroTitle,
+  startDate: '2026-10-17',
+  endDate: '2026-10-23',
+  eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  eventSchedule: {
+    '@type': 'Schedule',
+    repeatFrequency: 'P1D',
+    startDate: '2026-10-17',
+    endDate: '2026-10-23',
+    startTime: '10:00',
+    endTime: '21:00',
+  },
+  isAccessibleForFree: true,
+  location: {
+    '@type': 'TouristAttraction',
+    name: attraction.fullName,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: attraction.streetAddress,
+      addressLocality: attraction.city,
+      addressRegion: attraction.region,
+      postalCode: attraction.postalCode,
+      addressCountry: attraction.countryCode,
+    },
+    geo: { '@type': 'GeoCoordinates', latitude: attraction.latitude, longitude: attraction.longitude },
+    sameAs: attraction.mapsShareUrl,
+  },
+};
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: messages.breadcrumb?.home ?? 'Home', item: `${attraction.siteUrl}/${lang}` },
+    { '@type': 'ListItem', position: 2, name: f.heroTitle, item: canonical },
+  ],
+};
+---
+
+<section class="section-padding" style="background: var(--bg-secondary);">
+  <div class="max-w-3xl mx-auto px-4">
+    <a href={`/${lang}`} class="text-sm hover:opacity-70" style="color: var(--accent);">{f.backHome}</a>
+
+    <p class="text-xs uppercase tracking-[0.22em] mt-4 mb-2" style="color: var(--accent);">{f.heroEyebrow}</p>
+    <h1 class="font-display text-3xl sm:text-5xl font-bold mb-3" style="color: var(--text-primary);">{f.heroTitle}</h1>
+    <p class="text-base sm:text-lg leading-relaxed mb-8" style="color: var(--text-secondary);">{f.heroSubtitle}</p>
+
+    {/* Key facts */}
+    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-10">
+      {(f.facts ?? []).map((fact: any) => (
+        <div class="rounded-2xl p-4 border" style="background: var(--card-bg); border-color: var(--border-color); box-shadow: var(--card-shadow);">
+          <div class="text-xl mb-1" aria-hidden="true">{fact.icon}</div>
+          <p class="text-xs" style="color: var(--text-muted);">{fact.label}</p>
+          <p class="font-semibold" style="color: var(--text-primary);">{fact.value}</p>
+        </div>
+      ))}
+    </div>
+
+    {/* Intro */}
+    <h2 class="font-display text-2xl sm:text-3xl font-semibold mb-3" style="color: var(--text-primary);">{f.introTitle}</h2>
+    <p class="text-base sm:text-lg leading-relaxed mb-10" style="color: var(--text-secondary);">{f.introText}</p>
+
+    {/* Sections */}
+    {(f.sections ?? []).map((s: any) => (
+      <div id={s.id} class="mb-10 scroll-mt-24">
+        <h2 class="font-display text-xl sm:text-2xl font-semibold mb-3" style="color: var(--text-primary);">{s.title}</h2>
+        <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{s.body}</p>
+      </div>
+    ))}
+
+    {/* FAQ */}
+    {f.faq?.categories?.length > 0 && (
+      <div class="mb-10">
+        <h2 class="font-display text-2xl sm:text-3xl font-semibold mb-5" style="color: var(--text-primary);">{f.faq.title}</h2>
+        <div class="space-y-6">
+          {f.faq.categories.map((cat: any) => (
+            <div>
+              <h3 class="font-display text-lg font-semibold mb-3" style="color: var(--accent);">{cat.title}</h3>
+              <div class="space-y-4">
+                {(cat.items ?? []).map((item: any) => (
+                  <div class="rounded-2xl p-5 border" style="background: var(--card-bg); border-color: var(--border-color);">
+                    <p class="font-semibold mb-2" style="color: var(--text-primary);">{item.q}</p>
+                    <p class="text-base leading-relaxed" style="color: var(--text-secondary);">{item.a}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {/* Sources */}
+    {f.sources && (
+      <div class="rounded-3xl p-6 border mb-10" style="background: var(--bg-tertiary); border-color: var(--border-color);">
+        <h2 class="font-display text-xl font-semibold mb-2" style="color: var(--accent);">{f.sources.title}</h2>
+        <p class="text-sm mb-4" style="color: var(--text-muted);">{f.sources.intro}</p>
+        <ul class="space-y-2 text-sm">
+          {(f.sources.items ?? []).map((item: any) => (
+            <li>
+              <a href={item.url} target="_blank" rel="noopener noreferrer" class="hover:opacity-70" style="color: var(--text-secondary);">
+                {item.name} <span style="color: var(--text-muted);">· {item.publisher}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    <a href={`/${lang}`} class="inline-block text-sm hover:opacity-70" style="color: var(--accent);">{f.backHome}</a>
+  </div>
+</section>
+
+<script type="application/ld+json" is:inline set:html={JSON.stringify(faqLd)}></script>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(eventLd)}></script>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>

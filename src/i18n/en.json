@@ -1,7 +1,86 @@
 {
+  "festival": {
+    "banner": {
+      "badge": "Oct 17–23, 2026",
+      "title": "2026 Seoul Silver Grass Festival",
+      "text": "Free autumn event at Haneul Park — silver-grass meadows, sunset views and the frog tram. Plan your visit before the crowds arrive.",
+      "ctaLabel": "Festival guide"
+    },
+    "title": "Seoul Silver Grass Festival 2026: Dates, Free Entry & Haneul Park Guide",
+    "description": "The 2026 Seoul Silver Grass Festival (Oct 17–23) at Haneul Park is free. Get dates, 10:00–21:00 hours, tram fares, subway directions, best photo spots and crowd times.",
+    "heroEyebrow": "Oct 17–23, 2026 · Haneul Park, Seoul",
+    "heroTitle": "2026 Seoul Silver Grass Festival",
+    "heroSubtitle": "Every autumn the silver-grass (eulalia) meadows of Haneul Park turn the landfill-turned-hill into a silver sea. The 25th Seoul Silver Grass Festival is free and open to all.",
+    "facts": [
+      { "icon": "📅", "label": "Dates", "value": "Oct 17–23, 2026" },
+      { "icon": "🕙", "label": "Festival hours", "value": "10:00–21:00" },
+      { "icon": "📍", "label": "Venue", "value": "Haneul Park (하늘공원)" },
+      { "icon": "🆓", "label": "Admission", "value": "Free" },
+      { "icon": "🐸", "label": "Frog tram", "value": "₩2,000 / ₩3,000" }
+    ],
+    "introTitle": "What is the Seoul Silver Grass Festival?",
+    "introText": "The Seoul Silver Grass Festival (서울억새축제) is an annual autumn event held on the silver-grass meadows of Haneul Park, the high hill of World Cup Park in Seoul's Mapo-gu. The 25th edition runs from October 17 to 23, 2026. Entry is free. The festival programmes the meadows with evening light, photo zones and cultural events, but the park itself remains freely open before and after the festival dates.",
+    "sections": [
+      {
+        "id": "dates",
+        "title": "Festival dates & hours",
+        "body": "The 25th Seoul Silver Grass Festival runs October 17–23, 2026, daily 10:00–21:00. These are the event hours for festival programmes and light installations — they are not the park's general opening hours. The park gate itself opens earlier and closes later, and the exact park opening time shifts by month and sunset (roughly 06:00–22:00). If you come only for the silver grass and photos, you can enter before 10:00 or after 21:00 as long as the park gate is open."
+      },
+      {
+        "id": "getting-there",
+        "title": "How to get to Haneul Park",
+        "body": "Take Seoul Subway Line 6 to World Cup Stadium Station (월드컵경기장역), Exit 1. Walk about 15 minutes to the foot of Haneul Park (Peace Park side). From there you reach the summit by the 291 ecological stairs (steep, ~15–20 min) or by the park's eco-shuttle (frog tram) along the upper service road. During the festival the stairs and shuttle get busy, so allow extra time or visit off-peak."
+      },
+      {
+        "id": "tram",
+        "title": "Frog tram (eco-shuttle) fare",
+        "body": "Park entry is free; the only paid service is the eco-shuttle that runs up the service road to the upper platform. The 2026 ordinary fare is ₩2,000 one-way and ₩3,000 round trip for adults; children and eligible visitors get a discounted fare. Buy at the on-site ticket booth. Fares, routes and last-departure times are set by the park operator and may change, so check on-site before riding."
+      },
+      {
+        "id": "photo-spots",
+        "title": "Best photo spots",
+        "body": "The summit silver-grass field is the signature view — silver plumes against the Han River and the Seoul skyline. Arrive 60–90 minutes before sunset for the best light, and stay for the blue hour after sunset. The boardwalk ring around the meadow keeps you off the turf; never step onto the slope for a photo. Weekday mornings are calmest for unobstructed shots."
+      },
+      {
+        "id": "crowds",
+        "title": "Crowd times & tips",
+        "body": "Expect the heaviest crowds on weekends and public holidays, especially from early afternoon to evening. The festival's 10:00–21:00 window overlaps peak visitor hours. To avoid queues for the stairs and shuttle, visit on a weekday, arrive in the morning, or come after 20:00 near closing. Wear comfortable shoes, bring water, and watch the wind — the open summit is exposed and cooler than the city below."
+      }
+    ],
+    "faq": {
+      "title": "Seoul Silver Grass Festival 2026 — FAQ",
+      "categories": [
+        {
+          "title": "Dates & entry",
+          "items": [
+            { "q": "When is the 2026 Seoul Silver Grass Festival?", "a": "October 17–23, 2026, daily 10:00–21:00, at Haneul Park in Seoul's Mapo-gu." },
+            { "q": "Is the festival free?", "a": "Yes. Both the festival and park entry are free. The only paid service is the eco-shuttle (frog tram) up the hill." },
+            { "q": "Are the festival hours the same as the park's opening hours?", "a": "No. The 10:00–21:00 hours apply to festival programmes and light installations. The park gate generally opens around 06:00 and closes near 22:00, shifting by month and sunset." }
+          ]
+        },
+        {
+          "title": "Transport & tram",
+          "items": [
+            { "q": "How do I get to Haneul Park by subway?", "a": "Line 6 to World Cup Stadium Station, Exit 1, then about a 15-minute walk to the park foot, followed by the 291 stairs or the eco-shuttle." },
+            { "q": "How much is the frog tram?", "a": "The 2026 ordinary fare is ₩2,000 one-way and ₩3,000 round trip for adults; children and eligible visitors pay a discounted fare." }
+          ]
+        }
+      ]
+    },
+    "sources": {
+      "title": "Official sources",
+      "intro": "Confirm dates, hours and programmes on the official announcements before your visit.",
+      "items": [
+        { "name": "Seoul Metropolitan Government — 25th Seoul Silver Grass Festival notice (updated Sep 28, 2026)", "publisher": "seoul.go.kr", "url": "https://www.seoul.go.kr" },
+        { "name": "Visit Seoul — Haneul Park (하늘공원)", "publisher": "visitseoul.net", "url": "https://www.visitseoul.net" }
+      ]
+    },
+    "backHome": "← Back to Haneul Park guide",
+    "relatedHome": "Haneul Park guide"
+  },
   "meta": {
-    "title": "Haneul Park Seoul Guide (2026): Free Entry, Tram Tickets & Stairs",
-    "description": "Visiting Haneul Park in Seoul? Entrance is FREE! Get updated 2026 info on frog tram ticket prices, the 291-step stairway, sunset photo spots, opening hours and how to get there by subway."
+    "title": "Haneul Park Seoul 2026: Free Entry, Hours & Frog Tram",
+    "description": "Visit Haneul Park in Seoul. Check free admission, seasonal opening hours, frog tram fares, 291 stairs, directions and silver grass viewing tips."
   },
   "header": {
     "siteName": "Haneul Park (하늘공원)",
@@ -583,7 +662,7 @@
       {
         "id": "history",
         "title": "From garbage mountain to Haneul Park",
-        "content": "Nanjido (난지도), where Haneul Park stands, was Seoul's largest landfill from 1978 to 1993, receiving most of the city's household waste in mounds tens of meters high. After closure, the city stabilized the hill with thick soil cover and grass, and leveraged the 2002 Korea-Japan World Cup to promote environmental regeneration — opening in 1999 as part of 'World Cup Park' under the name 'Haneul Park'. '하늘 (sky)' refers both to its towering height and to the city's upward transformation."
+        "content": "Nanjido (난지도), where Haneul Park stands, was Seoul's largest landfill from 1978 to 1993, receiving most of the city's household waste in mounds tens of meters high. After closure, the city stabilized the hill with thick soil cover and grass, and leveraged the 2002 Korea-Japan World Cup to promote environmental regeneration — opening in 2002 as part of World Cup Park under the name 'Haneul Park'. '하늘 (sky)' refers both to its towering height and to the city's upward transformation."
       },
       {
         "id": "joseon",

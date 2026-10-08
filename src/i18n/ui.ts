@@ -34,17 +34,16 @@ export function getI18n(url: URL) {
   return { lang, messages, t };
 }
 
-export function buildAlternates(path = ''): Record<string, string> {
+export function buildAlternates(path = '', langs?: readonly string[]): Record<string, string> {
+  const list = langs ?? languagesList;
   const base = 'https://haneulparkguide.com';
   const clean = path.replace(/^\/+/, '').replace(/\/+$/, '');
   const mk = (l: string) => `${base}/${l}${clean ? '/' + clean : ''}`;
-  return {
-    zh: mk('zh'),
-    en: mk('en'),
-    ja: mk('ja'),
-    ko: mk('ko'),
-    xDefault: mk('ko'),
-  };
+  const out: Record<string, string> = {};
+  for (const l of list) out[l] = mk(l);
+  // x-default points to the first language in the list (homepage → ko, event pages → en)
+  out.xDefault = mk(list[0]);
+  return out;
 }
 
 export function htmlLangAttr(lang: string): string {

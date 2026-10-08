@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FestivalPage from '../../components/FestivalPage.astro';
+import { getI18n } from '../../i18n/ui';
+
+// The Silver Grass Festival page exists only in English and Korean.
+export function getStaticPaths() {
+  return [{ params: { lang: 'en' } }, { params: { lang: 'ko' } }];
+}
+
+const { messages, lang } = getI18n(Astro.url);
+const f = messages.festival;
+---
+
+<BaseLayout
+  title={f.title}
+  description={f.description}
+  path="seoul-silver-grass-festival-2026"
+  alternatesLangs={['en', 'ko']}
+>
+  <FestivalPage />
+</BaseLayout>

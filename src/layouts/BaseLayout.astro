@@ -11,13 +11,17 @@ interface Props {
   title: string;
   description: string;
   path?: string;
+  /** Languages to emit in hreflang (defaults to all site languages). */
+  alternatesLangs?: readonly string[];
+  /** Set true for functional pages that should be kept out of search indexes. */
+  noIndex?: boolean;
 }
 
-const { title, description, path = '' } = Astro.props;
+const { title, description, path = '', alternatesLangs, noIndex = false } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
-const alts = buildAlternates(path);
-const canonical = alts[lang] ?? alts.ko;
+const alts = buildAlternates(path, alternatesLangs);
+const canonical = alts[lang] ?? alts[alternatesLangs?.[0] ?? 'ko'] ?? alts.ko;
 const { messages } = getI18n(Astro.url);
 
 const absImage = (src: string) => (src.startsWith('http') ? src : `${attraction.siteUrl}${src}`);
@@ -125,7 +129,9 @@ const breadcrumbLd = (() => {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="robots" content={(noIndex
+      ? 'noindex, nofollow, noimageindex'
+      : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1')} />
 
     <!-- Canonical / alternate -->
     <link rel="canonical" href={canonical} />
