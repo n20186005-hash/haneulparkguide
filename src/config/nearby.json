@@ -1,0 +1,410 @@
+[
+  {
+    "slug": "oil-tank-culture-park",
+    "query": "문화비축기지 서울 마포구 증산로 87",
+    "address": "87 Jeungsan-ro, Mapo-gu, Seoul",
+    "source": "https://parks.seoul.go.kr/content.do?key=2604300014",
+    "photoFile": "Oil-tank-culture-park.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Oil-tank-culture-park.jpg/960px-Oil-tank-culture-park.jpg",
+    "author": "Mvcervi",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "translations": {
+      "ko": {
+        "name": "문화비축기지",
+        "intro": "석유 저장고의 강철과 콘크리트를 따라 걷는 산업유산 산책.",
+        "manager": "서울특별시",
+        "hours": "야외 상시 개방. 탱크는 화–일 10:00–18:00.",
+        "fee": "무료",
+        "transport": "6호선 월드컵경기장역 2번 출구에서 증산로를 따라 약 790m.",
+        "history": "1970년대에 지은 마포 석유비축기지는 2002년 월드컵을 앞두고 폐쇄됐다. 지금은 기존 탱크와 지형을 살린 전시·공연 공간이다.",
+        "route": [
+          "입구 광장에서 각 탱크의 위치를 살핀다.",
+          "T1에서 유리와 원래의 암반이 맞닿는 모습을 본다.",
+          "T4가 열려 있으면 원형 탱크 안으로 들어가 벽면과 천장을 올려다본다."
+        ],
+        "photo": "T1 앞에서는 유리 구조와 바위 벽을 한 프레임에 넣어 보자.",
+        "tips": "월요일에는 야외 동선으로 계획하고 전시를 보려면 공식 일정을 확인하자.",
+        "stay": "상암·성산 쪽에 숙소를 잡으면 경기장과 공원을 같은 날 둘러보기 편하다.",
+        "faq": [
+          [
+            "월요일에도 갈 수 있나요?",
+            "야외는 열리며 탱크는 휴관한다."
+          ],
+          [
+            "어떤 탱크를 먼저 볼까요?",
+            "광장에서 가까운 T1을 먼저 보고 언덕 쪽으로 이동하자."
+          ],
+          [
+            "입장료가 있나요?",
+            "공원과 탱크 입장료는 무료다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "文化储备基地",
+        "intro": "走进旧储油库，看玻璃、钢壁与山体怎样拼成展场。",
+        "manager": "首尔特别市",
+        "hours": "户外全年开放。储罐周二至周日 10:00–18:00。",
+        "fee": "免费",
+        "transport": "地铁 6 号线世界杯体育场站 2 号口出站，沿曾山路步行约 790 米。",
+        "history": "麻浦储油库建于 1970 年代，2002 年世界杯前关闭。保留下来的储罐与周围山体共同构成展览和演出空间。",
+        "route": [
+          "先在入口广场看清各储罐的位置。",
+          "走到 T1，观察玻璃展厅与原岩壁的交界。",
+          "T4 开放时走进圆形储罐，抬头看墙面与顶棚。"
+        ],
+        "photo": "站在 T1 外，将玻璃结构与裸露岩壁一起收入画面。",
+        "tips": "周一安排户外环线。专程看展时，出发前查当天节目。",
+        "stay": "住上岩或城山一带，便于把体育场与园区排在同一天。",
+        "faq": [
+          [
+            "周一能去吗？",
+            "户外开放，储罐休馆。"
+          ],
+          [
+            "先看哪座储罐？",
+            "从广场旁的 T1 开始，再往山坡方向走。"
+          ],
+          [
+            "入园收费吗？",
+            "园区与储罐免费开放。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Oil Tank Culture Park",
+        "intro": "Explore the steel, glass and exposed rock of a converted oil depot.",
+        "manager": "Seoul Metropolitan Government",
+        "hours": "Grounds open year-round. Tanks open Tue–Sun, 10:00–18:00.",
+        "fee": "Free admission",
+        "transport": "Take Line 6 to World Cup Stadium, Exit 2, and walk about 790 m along Jeungsan-ro.",
+        "history": "Built in the 1970s, the Mapo oil depot closed before the 2002 World Cup. The former tanks and the ground around them now house exhibitions and performances.",
+        "route": [
+          "From the entrance plaza, get your bearings and locate the tanks.",
+          "At T1, look for the meeting of the glass enclosure and the exposed rock face.",
+          "If T4 is open, step inside the circular tank and look up along the wall to the roof."
+        ],
+        "photo": "Frame the glass structure against the exposed rock from outside T1.",
+        "tips": "Plan an outdoor circuit on Monday. For an exhibition, check the programme before setting out.",
+        "stay": "Stay in Sangam or Seongsan if you want to pair the park with the stadium on the same day.",
+        "faq": [
+          [
+            "Can I visit on Monday?",
+            "The grounds are open and the tanks are closed."
+          ],
+          [
+            "Which tank should I see first?",
+            "Begin with T1 near the plaza, then work towards the hillside."
+          ],
+          [
+            "Is admission free?",
+            "There is no admission charge for the park or tanks."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "文化備蓄基地",
+        "intro": "旧石油備蓄施設で鋼板、ガラス、岩肌が重なる景観を歩く。",
+        "manager": "ソウル特別市",
+        "hours": "屋外は通年開放。タンクは火〜日曜の10:00〜18:00。",
+        "fee": "入場無料",
+        "transport": "地下鉄6号線ワールドカップ競技場駅2番出口から増山路を約790m歩く。",
+        "history": "1970年代に造られた麻浦の備蓄施設は2002年のワールドカップ前に閉鎖された。旧タンクと周囲の地形を生かし、展示や公演の場に生まれ変わった。",
+        "route": [
+          "入口広場でタンクの位置を確かめる。",
+          "T1ではガラスの建物と露出した岩肌の境目を見る。",
+          "T4が開いていれば円筒形の内部に入り、壁から天井へ視線を移す。"
+        ],
+        "photo": "T1の外からガラスと岩壁を一枚に収める。",
+        "tips": "月曜は屋外を回る。展示が目当てなら出発前に当日の予定を確認する。",
+        "stay": "上岩や城山に泊まると競技場と公園を同じ日に巡りやすい。",
+        "faq": [
+          [
+            "月曜も見学できますか？",
+            "屋外は開放され、タンクは休館です。"
+          ],
+          [
+            "どのタンクから回りますか？",
+            "広場そばのT1を起点に斜面側へ進みます。"
+          ],
+          [
+            "入場料はかかりますか？",
+            "公園とタンクの入場は無料です。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "seoul-world-cup-stadium",
+    "query": "서울월드컵경기장 서울 마포구 월드컵로 240",
+    "address": "240 World Cup-ro, Mapo-gu, Seoul",
+    "source": "https://www.sisul.or.kr/open_content/worldcup/guidance/course.jsp",
+    "photoFile": "Seoul-Worldcupstadium.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Seoul-Worldcupstadium.jpg",
+    "author": "Yanikor",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "translations": {
+      "ko": {
+        "name": "서울월드컵경기장",
+        "intro": "2002 한일월드컵의 경기장에서 관중석과 경기장 지붕을 살펴보는 코스.",
+        "manager": "서울시설공단 서울월드컵경기장운영처",
+        "hours": "투어 09:00, 11:00, 14:00, 16:00. 예약 달력 확인.",
+        "fee": "일반 투어 1,000원. 경기 입장권 별도.",
+        "transport": "6호선 월드컵경기장역 2번 출구.",
+        "history": "2002 한일월드컵의 경기장이다. 공식 관람 코스에는 주경기장과 워밍업실, 대회 역사관이 포함된다.",
+        "route": [
+          "2번 출구에서 경기장 앞 광장으로 나온다.",
+          "광장 건너에서 지붕의 윤곽을 본다.",
+          "예약했다면 지정된 투어 입구에서 모여 주경기장과 역사관을 둘러본다."
+        ],
+        "photo": "광장 가장자리에서 지붕의 곡선을 넓게 담자.",
+        "tips": "투어는 서울시 공공서비스에서 미리 예약하고 경기일에는 이동 시간을 여유 있게 잡자.",
+        "stay": "6호선 연선 숙소에서 경기장과 마포의 공원으로 이동하기 편하다.",
+        "faq": [
+          [
+            "현장 예매가 되나요?",
+            "투어는 서울시 공공서비스에서 사전 예약한다."
+          ],
+          [
+            "잔디 위로 들어갈 수 있나요?",
+            "관람 코스에서 그라운드 진입은 제한된다."
+          ],
+          [
+            "투어는 얼마나 걸리나요?",
+            "공식 투어는 약 한 시간이다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "首尔世界杯体育场",
+        "intro": "从广场看屋顶轮廓，再沿导览路线回顾 2002 年世界杯。",
+        "manager": "首尔设施公团世界杯体育场运营处",
+        "hours": "导览场次 09:00、11:00、14:00、16:00。以预约日历为准。",
+        "fee": "普通导览 1,000 韩元，赛事票另计。",
+        "transport": "地铁 6 号线世界杯体育场站 2 号口。",
+        "history": "这里是 2002 年韩日世界杯的比赛场地。官方导览串联主赛场、热身室和赛事历史馆。",
+        "route": [
+          "从地铁 2 号口走到体育场前广场。",
+          "到广场另一侧看完整的屋顶轮廓。",
+          "有预约就到指定入口集合，沿导览路线参观主赛场和历史馆。"
+        ],
+        "photo": "从广场边缘用广角拍完整的屋顶曲线。",
+        "tips": "导览通过首尔市公共服务预约。比赛日留出进场与散场的时间。",
+        "stay": "住地铁 6 号线沿线，方便往返体育场和麻浦的公园。",
+        "faq": [
+          [
+            "能现场预约导览吗？",
+            "请提前在首尔市公共服务预约。"
+          ],
+          [
+            "可以走上球场草坪吗？",
+            "导览路线限制进入场地。"
+          ],
+          [
+            "导览需要多久？",
+            "官方导览约一小时。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Seoul World Cup Stadium",
+        "intro": "See the sweep of the stadium roof and follow a tour through 2002 World Cup history.",
+        "manager": "Seoul Facilities Corporation, World Cup Stadium Operations",
+        "hours": "Tours at 09:00, 11:00, 14:00 and 16:00. Check the booking calendar.",
+        "fee": "Standard tour ₩1,000. Match tickets are separate.",
+        "transport": "Take Line 6 to World Cup Stadium, Exit 2.",
+        "history": "The stadium hosted matches at the 2002 Korea–Japan World Cup. The official tour links the main bowl, warm-up rooms and a hall devoted to the tournament's history.",
+        "route": [
+          "Come out of Exit 2 and head onto the stadium plaza.",
+          "Cross the plaza for a view of the whole roofline.",
+          "With a reservation, meet at the designated entrance for the main bowl and history hall."
+        ],
+        "photo": "Shoot wide from the edge of the plaza to catch the full curve of the roof.",
+        "tips": "Reserve the tour through Seoul's public services portal. Allow extra travel time on match days.",
+        "stay": "A room near Line 6 makes it easy to reach the stadium and Mapo's parks.",
+        "faq": [
+          [
+            "Can I book at the stadium?",
+            "Reserve the tour in advance through Seoul's public services portal."
+          ],
+          [
+            "Can I walk on the pitch?",
+            "Pitch access is restricted on the tour."
+          ],
+          [
+            "How long is the tour?",
+            "Allow about an hour for the official tour."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "ソウルワールドカップ競技場",
+        "intro": "広場から屋根の曲線を眺め、見学ツアーで2002年大会の歴史をたどる。",
+        "manager": "ソウル施設公団 ワールドカップ競技場運営部署",
+        "hours": "ツアーは9:00、11:00、14:00、16:00。予約カレンダーを確認。",
+        "fee": "一般ツアー1,000ウォン。試合の観戦券は別。",
+        "transport": "地下鉄6号線ワールドカップ競技場駅2番出口。",
+        "history": "2002年FIFAワールドカップ日韓大会の会場。公式ツアーはメインスタンド、ウォーミングアップ室、大会の歴史展示を巡る。",
+        "route": [
+          "2番出口から競技場前の広場に出る。",
+          "広場の向こう側から屋根全体を見る。",
+          "予約済みなら指定入口に集合し、メイン競技場と歴史展示を巡る。"
+        ],
+        "photo": "広場の端から広角で屋根の曲線を収める。",
+        "tips": "ソウル市の公共サービスで事前予約する。試合日は移動時間に余裕を持つ。",
+        "stay": "6号線沿線に泊まると競技場と麻浦の公園へ出かけやすい。",
+        "faq": [
+          [
+            "当日、現地で申し込めますか？",
+            "ソウル市の公共サービスで事前予約します。"
+          ],
+          [
+            "芝生に入れますか？",
+            "ツアーではピッチへの立ち入りが制限されています。"
+          ],
+          [
+            "見学ツアーは何分かかりますか？",
+            "公式ツアーは約1時間です。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "nanji-hangang-park",
+    "query": "난지한강공원 난지안내센터 서울 마포구 한강난지로 162",
+    "address": "162 Hangangnanji-ro, Mapo-gu, Seoul",
+    "source": "https://hangang.seoul.go.kr/www/contents/674.do?mid=481",
+    "photoFile": "난지한강공원.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/%EB%82%9C%EC%A7%80%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90.jpg",
+    "author": "JKD",
+    "license": "https://creativecommons.org/licenses/by/2.0/kr/",
+    "translations": {
+      "ko": {
+        "name": "난지한강공원",
+        "intro": "하늘공원 언덕 아래에서 한강의 수변과 습지를 잇는 산책.",
+        "manager": "서울특별시 미래한강본부 난지안내센터",
+        "hours": "분수·물놀이장·캠핑장은 시설별 운영 일정을 확인.",
+        "fee": "수변 산책로 무료. 캠핑은 별도 예약·요금.",
+        "transport": "6호선 월드컵경기장역 1번 출구에서 월드컵 램프 다리를 거쳐 약 2km. 서울 9707번 버스도 공원 정류장에 선다.",
+        "history": "홍제천교와 난지천교 사이 약 3.1km에 걸쳐 있다. 한강르네상스 사업으로 인근 공원을 잇는 보행 연결이 마련됐다.",
+        "route": [
+          "평화의공원 쪽 연결 다리에서 강변으로 내려온다.",
+          "거울분수 광장을 지나 강을 따라 걷는다.",
+          "시간이 있으면 생태습지원 보행교에서 초지와 수변을 살펴본다."
+        ],
+        "photo": "산책로에서 강과 갈대가 겹치는 구도를 잡고 자전거 통행로는 비워 두자.",
+        "tips": "같은 곳으로 돌아갈 계획이면 습지로 가기 전에 거리와 남은 시간을 확인하자.",
+        "stay": "상암에 숙소를 잡으면 수변과 월드컵공원 일대를 나누어 둘러보기 좋다.",
+        "faq": [
+          [
+            "어느 출구에서 가나요?",
+            "월드컵경기장역 1번 출구에서 월드컵 램프 다리 방향으로 걷는다."
+          ],
+          [
+            "캠핑도 산책과 같은 이용 방식인가요?",
+            "캠핑장은 별도로 예약한다."
+          ],
+          [
+            "버스로 갈 수 있나요?",
+            "서울 9707번이 난지한강공원에 정차한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "兰芝汉江公园",
+        "intro": "下到天空公园山脚，在汉江岸边走一段湿地步道。",
+        "manager": "首尔市未来汉江本部兰芝咨询中心",
+        "hours": "喷泉、戏水区及营地各有运营安排。",
+        "fee": "沿江步道免费，露营另预约、另收费。",
+        "transport": "地铁 6 号线世界杯体育场站 1 号口，经世界杯连接坡桥步行约 2 公里。首尔 9707 路也停靠公园站。",
+        "history": "公园沿弘济川桥至兰芝川桥展开约 3.1 公里。汉江复兴工程增设了连接周围公园的步行通道。",
+        "route": [
+          "从和平公园一侧的连接桥下到河边。",
+          "经过镜面喷泉广场，沿江散步。",
+          "时间充足就上生态湿地步行桥，看岸边草地和水生植物。"
+        ],
+        "photo": "在步道上找江面和芦苇重叠的角度，留出自行车道。",
+        "tips": "打算原路返回时，在走向湿地前算好来回距离与时间。",
+        "stay": "住上岩一带，可以把河岸与世界杯公园分成两段游玩。",
+        "faq": [
+          [
+            "从哪个地铁口出站？",
+            "世界杯体育场站 1 号口，往世界杯连接坡桥方向走。"
+          ],
+          [
+            "露营要预约吗？",
+            "营地需要单独预约。"
+          ],
+          [
+            "可以乘公交到达吗？",
+            "首尔 9707 路停靠兰芝汉江公园站。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Nanji Hangang Park",
+        "intro": "Descend from the World Cup Park hills for a riverside walk past wetlands and open water.",
+        "manager": "Seoul Metropolitan Government, Nanji Information Centre",
+        "hours": "The fountain, water-play area and campground follow separate schedules.",
+        "fee": "River paths are free. Camping has separate reservations and fees.",
+        "transport": "Take Line 6 to World Cup Stadium, Exit 1, and follow the World Cup ramp bridge for about 2 km. Seoul bus 9707 also stops at the park.",
+        "history": "The park extends about 3.1 km between Hongjecheon and Nanjicheon bridges. The Hangang Renaissance project added walking connections to the neighbouring parks.",
+        "route": [
+          "Descend to the river from the footbridge on the Peace Park side.",
+          "Pass the mirror fountain plaza and follow the river.",
+          "With time to spare, take the ecological wetland footbridge for views of the waterside vegetation."
+        ],
+        "photo": "Find a viewpoint where the reeds overlap the river and keep the cycle lane clear.",
+        "tips": "If you are returning the same way, check the round-trip distance before heading deeper into the wetlands.",
+        "stay": "A stay in Sangam lets you split the riverfront and the World Cup Park hills into separate outings.",
+        "faq": [
+          [
+            "Which subway exit should I use?",
+            "Take Exit 1 at World Cup Stadium and walk towards the World Cup ramp bridge."
+          ],
+          [
+            "Do I need to book camping?",
+            "The campground has its own reservation system."
+          ],
+          [
+            "Can I get there by bus?",
+            "Seoul bus 9707 stops at Nanji Hangang Park."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "蘭芝漢江公園",
+        "intro": "ワールドカップ公園の丘を下り、漢江沿いの湿地と水辺を歩く。",
+        "manager": "ソウル特別市 未来漢江本部 蘭芝案内センター",
+        "hours": "噴水、水遊び場、キャンプ場の営業は施設ごとに確認。",
+        "fee": "川沿いの散策路は無料。キャンプは別途予約・有料。",
+        "transport": "地下鉄6号線ワールドカップ競技場駅1番出口から連絡橋経由で約2km。ソウル広域バス9707番も公園に停車する。",
+        "history": "弘済川橋から蘭芝川橋まで約3.1kmに広がる。漢江の再整備事業で周辺の公園とつながる歩行ルートが整った。",
+        "route": [
+          "平和の公園側の連絡橋から川沿いへ下りる。",
+          "鏡噴水の広場を通り、川に沿って歩く。",
+          "時間があれば生態湿地の歩道橋から水辺の植物を見る。"
+        ],
+        "photo": "ヨシと川面が重なる場所を歩道から撮り、自転車道を空けておく。",
+        "tips": "同じ道を戻るなら湿地へ進む前に往復の距離と時間を見積もる。",
+        "stay": "上岩に泊まると川沿いとワールドカップ公園の丘を分けて巡りやすい。",
+        "faq": [
+          [
+            "地下鉄は何番出口ですか？",
+            "ワールドカップ競技場駅1番出口から連絡橋へ向かいます。"
+          ],
+          [
+            "キャンプ場は予約が必要ですか？",
+            "キャンプ場は別途予約します。"
+          ],
+          [
+            "バスで行けますか？",
+            "ソウル広域バス9707番が蘭芝漢江公園に停車します。"
+          ]
+        ]
+      }
+    }
+  }
+]
