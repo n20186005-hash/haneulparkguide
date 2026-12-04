@@ -15,9 +15,13 @@ interface Props {
   alternatesLangs?: readonly string[];
   /** Set true for functional pages that should be kept out of search indexes. */
   noIndex?: boolean;
+  pageImage?: string;
+  pageImageAlt?: string;
+  usesMainAttraction?: boolean;
 }
 
-const { title, description, path = '', alternatesLangs, noIndex = false } = Astro.props;
+const { title, description, path = '', alternatesLangs, noIndex = false,
+  pageImage, pageImageAlt, usesMainAttraction = true } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const alts = buildAlternates(path, alternatesLangs);
@@ -25,7 +29,7 @@ const canonical = alts[lang] ?? alts[alternatesLangs?.[0] ?? 'ko'] ?? alts.ko;
 const { messages } = getI18n(Astro.url);
 
 const absImage = (src: string) => (src.startsWith('http') ? src : `${attraction.siteUrl}${src}`);
-const heroImageUrl = absImage(attraction.heroImage);
+const heroImageUrl = absImage(pageImage ?? attraction.heroImage);
 const imageUrls = attraction.images.map(absImage);
 
 // 多语言实体名（用于 alternateName / og:image:alt）
@@ -149,7 +153,7 @@ const breadcrumbLd = (() => {
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={ogLocale[lang] ?? lang} />
     <meta property="og:image" content={heroImageUrl} />
-    <meta property="og:image:alt" content={`${attraction.fullName} (${localizedName}) — ${attraction.city}, ${attraction.country}`} />
+    <meta property="og:image:alt" content={pageImageAlt ?? (usesMainAttraction ? `${attraction.fullName} (${localizedName}) — ${attraction.city}, ${attraction.country}` : title)} />
     <meta property="og:image:type" content="image/jpeg" />
 
     <!-- Twitter -->
@@ -161,8 +165,8 @@ const breadcrumbLd = (() => {
     <!-- Geo meta（补充 Google 地图侧的地理信号） -->
     <meta name="geo.region" content={`${attraction.countryCode}-${attraction.region}`} />
     <meta name="geo.placename" content={attraction.city} />
-    <meta name="geo.position" content={`${attraction.latitude};${attraction.longitude}`} />
-    <meta name="ICBM" content={`${attraction.latitude}, ${attraction.longitude}`} />
+    {usesMainAttraction && <meta name="geo.position" content={`${attraction.latitude};${attraction.longitude}`} />}
+    {usesMainAttraction && <meta name="ICBM" content={`${attraction.latitude}, ${attraction.longitude}`} />}
 
     <!-- PWA / icons -->
     <link rel="manifest" href="/manifest.webmanifest" />
@@ -184,8 +188,8 @@ const breadcrumbLd = (() => {
     </script>
 
     <!-- Structured data -->
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>
+    {usesMainAttraction && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>}
+    {usesMainAttraction && <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>}
 
     <script is:inline>
       (function () {

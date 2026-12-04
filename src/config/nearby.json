@@ -1,0 +1,4192 @@
+[
+  {
+    "slug": "seoul-world-cup-stadium",
+    "query": "서울월드컵경기장 서울 마포구 월드컵로 240",
+    "address": "240 World Cup-ro, Mapo-gu, Seoul",
+    "source": "https://www.sisul.or.kr/open_content/worldcup/guidance/course.jsp",
+    "photoFile": "Seoul-Worldcupstadium.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Seoul-Worldcupstadium.jpg",
+    "author": "Yanikor",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "translations": {
+      "ko": {
+        "name": "서울월드컵경기장",
+        "intro": "2002 한일월드컵의 경기장에서 관중석과 경기장 지붕을 살펴보는 코스.",
+        "manager": "서울시설공단 서울월드컵경기장운영처",
+        "hours": "투어 09:00, 11:00, 14:00, 16:00. 예약 달력 확인.",
+        "fee": "일반 투어 1,000원. 경기 입장권 별도.",
+        "transport": "6호선 월드컵경기장역 2번 출구.",
+        "history": "2002 한일월드컵의 경기장이다. 공식 관람 코스에는 주경기장과 워밍업실, 대회 역사관이 포함된다.",
+        "route": [
+          "2번 출구에서 경기장 앞 광장으로 나온다.",
+          "광장 건너에서 지붕의 윤곽을 본다.",
+          "예약했다면 지정된 투어 입구에서 모여 주경기장과 역사관을 둘러본다."
+        ],
+        "photo": "광장 가장자리에서 지붕의 곡선을 넓게 담자.",
+        "tips": "투어는 서울시 공공서비스에서 미리 예약하고 경기일에는 이동 시간을 여유 있게 잡자.",
+        "stay": "6호선 연선 숙소에서 경기장과 마포의 공원으로 이동하기 편하다.",
+        "faq": [
+          [
+            "현장 예매가 되나요?",
+            "투어는 서울시 공공서비스에서 사전 예약한다."
+          ],
+          [
+            "잔디 위로 들어갈 수 있나요?",
+            "관람 코스에서 그라운드 진입은 제한된다."
+          ],
+          [
+            "투어는 얼마나 걸리나요?",
+            "공식 투어는 약 한 시간이다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "首尔世界杯体育场",
+        "intro": "从广场看屋顶轮廓，再沿导览路线回顾 2002 年世界杯。",
+        "manager": "首尔设施公团世界杯体育场运营处",
+        "hours": "导览场次 09:00、11:00、14:00、16:00。以预约日历为准。",
+        "fee": "普通导览 1,000 韩元，赛事票另计。",
+        "transport": "地铁 6 号线世界杯体育场站 2 号口。",
+        "history": "这里是 2002 年韩日世界杯的比赛场地。官方导览串联主赛场、热身室和赛事历史馆。",
+        "route": [
+          "从地铁 2 号口走到体育场前广场。",
+          "到广场另一侧看完整的屋顶轮廓。",
+          "有预约就到指定入口集合，沿导览路线参观主赛场和历史馆。"
+        ],
+        "photo": "从广场边缘用广角拍完整的屋顶曲线。",
+        "tips": "导览通过首尔市公共服务预约。比赛日留出进场与散场的时间。",
+        "stay": "住地铁 6 号线沿线，方便往返体育场和麻浦的公园。",
+        "faq": [
+          [
+            "能现场预约导览吗？",
+            "请提前在首尔市公共服务预约。"
+          ],
+          [
+            "可以走上球场草坪吗？",
+            "导览路线限制进入场地。"
+          ],
+          [
+            "导览需要多久？",
+            "官方导览约一小时。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Seoul World Cup Stadium",
+        "intro": "See the sweep of the stadium roof and follow a tour through 2002 World Cup history.",
+        "manager": "Seoul Facilities Corporation, World Cup Stadium Operations",
+        "hours": "Tours at 09:00, 11:00, 14:00 and 16:00. Check the booking calendar.",
+        "fee": "Standard tour ₩1,000. Match tickets are separate.",
+        "transport": "Take Line 6 to World Cup Stadium, Exit 2.",
+        "history": "The stadium hosted matches at the 2002 Korea–Japan World Cup. The official tour links the main bowl, warm-up rooms and a hall devoted to the tournament's history.",
+        "route": [
+          "Come out of Exit 2 and head onto the stadium plaza.",
+          "Cross the plaza for a view of the whole roofline.",
+          "With a reservation, meet at the designated entrance for the main bowl and history hall."
+        ],
+        "photo": "Shoot wide from the edge of the plaza to catch the full curve of the roof.",
+        "tips": "Reserve the tour through Seoul's public services portal. Allow extra travel time on match days.",
+        "stay": "A room near Line 6 makes it easy to reach the stadium and Mapo's parks.",
+        "faq": [
+          [
+            "Can I book at the stadium?",
+            "Reserve the tour in advance through Seoul's public services portal."
+          ],
+          [
+            "Can I walk on the pitch?",
+            "Pitch access is restricted on the tour."
+          ],
+          [
+            "How long is the tour?",
+            "Allow about an hour for the official tour."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "ソウルワールドカップ競技場",
+        "intro": "広場から屋根の曲線を眺め、見学ツアーで2002年大会の歴史をたどる。",
+        "manager": "ソウル施設公団 ワールドカップ競技場運営部署",
+        "hours": "ツアーは9:00、11:00、14:00、16:00。予約カレンダーを確認。",
+        "fee": "一般ツアー1,000ウォン。試合の観戦券は別。",
+        "transport": "地下鉄6号線ワールドカップ競技場駅2番出口。",
+        "history": "2002年FIFAワールドカップ日韓大会の会場。公式ツアーはメインスタンド、ウォーミングアップ室、大会の歴史展示を巡る。",
+        "route": [
+          "2番出口から競技場前の広場に出る。",
+          "広場の向こう側から屋根全体を見る。",
+          "予約済みなら指定入口に集合し、メイン競技場と歴史展示を巡る。"
+        ],
+        "photo": "広場の端から広角で屋根の曲線を収める。",
+        "tips": "ソウル市の公共サービスで事前予約する。試合日は移動時間に余裕を持つ。",
+        "stay": "6号線沿線に泊まると競技場と麻浦の公園へ出かけやすい。",
+        "faq": [
+          [
+            "当日、現地で申し込めますか？",
+            "ソウル市の公共サービスで事前予約します。"
+          ],
+          [
+            "芝生に入れますか？",
+            "ツアーではピッチへの立ち入りが制限されています。"
+          ],
+          [
+            "見学ツアーは何分かかりますか？",
+            "公式ツアーは約1時間です。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "oil-tank-culture-park",
+    "query": "문화비축기지 서울 마포구 증산로 87",
+    "address": "87 Jeungsan-ro, Mapo-gu, Seoul",
+    "source": "https://parks.seoul.go.kr/content.do?key=2604300014",
+    "photoFile": "Oil-tank-culture-park.jpg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Oil-tank-culture-park.jpg/960px-Oil-tank-culture-park.jpg",
+    "author": "Mvcervi",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "translations": {
+      "ko": {
+        "name": "문화비축기지",
+        "intro": "석유 저장고의 강철과 콘크리트를 따라 걷는 산업유산 산책.",
+        "manager": "서울특별시",
+        "hours": "야외 상시 개방. 탱크는 화–일 10:00–18:00.",
+        "fee": "무료",
+        "transport": "6호선 월드컵경기장역 2번 출구에서 증산로를 따라 약 790m.",
+        "history": "1970년대에 지은 마포 석유비축기지는 2002년 월드컵을 앞두고 폐쇄됐다. 지금은 기존 탱크와 지형을 살린 전시·공연 공간이다.",
+        "route": [
+          "입구 광장에서 각 탱크의 위치를 살핀다.",
+          "T1에서 유리와 원래의 암반이 맞닿는 모습을 본다.",
+          "T4가 열려 있으면 원형 탱크 안으로 들어가 벽면과 천장을 올려다본다."
+        ],
+        "photo": "T1 앞에서는 유리 구조와 바위 벽을 한 프레임에 넣어 보자.",
+        "tips": "월요일에는 야외 동선으로 계획하고 전시를 보려면 공식 일정을 확인하자.",
+        "stay": "상암·성산 쪽에 숙소를 잡으면 경기장과 공원을 같은 날 둘러보기 편하다.",
+        "faq": [
+          [
+            "월요일에도 갈 수 있나요?",
+            "야외는 열리며 탱크는 휴관한다."
+          ],
+          [
+            "어떤 탱크를 먼저 볼까요?",
+            "광장에서 가까운 T1을 먼저 보고 언덕 쪽으로 이동하자."
+          ],
+          [
+            "입장료가 있나요?",
+            "공원과 탱크 입장료는 무료다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "文化储备基地",
+        "intro": "走进旧储油库，看玻璃、钢壁与山体怎样拼成展场。",
+        "manager": "首尔特别市",
+        "hours": "户外全年开放。储罐周二至周日 10:00–18:00。",
+        "fee": "免费",
+        "transport": "地铁 6 号线世界杯体育场站 2 号口出站，沿曾山路步行约 790 米。",
+        "history": "麻浦储油库建于 1970 年代，2002 年世界杯前关闭。保留下来的储罐与周围山体共同构成展览和演出空间。",
+        "route": [
+          "先在入口广场看清各储罐的位置。",
+          "走到 T1，观察玻璃展厅与原岩壁的交界。",
+          "T4 开放时走进圆形储罐，抬头看墙面与顶棚。"
+        ],
+        "photo": "站在 T1 外，将玻璃结构与裸露岩壁一起收入画面。",
+        "tips": "周一安排户外环线。专程看展时，出发前查当天节目。",
+        "stay": "住上岩或城山一带，便于把体育场与园区排在同一天。",
+        "faq": [
+          [
+            "周一能去吗？",
+            "户外开放，储罐休馆。"
+          ],
+          [
+            "先看哪座储罐？",
+            "从广场旁的 T1 开始，再往山坡方向走。"
+          ],
+          [
+            "入园收费吗？",
+            "园区与储罐免费开放。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Oil Tank Culture Park",
+        "intro": "Explore the steel, glass and exposed rock of a converted oil depot.",
+        "manager": "Seoul Metropolitan Government",
+        "hours": "Grounds open year-round. Tanks open Tue–Sun, 10:00–18:00.",
+        "fee": "Free admission",
+        "transport": "Take Line 6 to World Cup Stadium, Exit 2, and walk about 790 m along Jeungsan-ro.",
+        "history": "Built in the 1970s, the Mapo oil depot closed before the 2002 World Cup. The former tanks and the ground around them now house exhibitions and performances.",
+        "route": [
+          "From the entrance plaza, get your bearings and locate the tanks.",
+          "At T1, look for the meeting of the glass enclosure and the exposed rock face.",
+          "If T4 is open, step inside the circular tank and look up along the wall to the roof."
+        ],
+        "photo": "Frame the glass structure against the exposed rock from outside T1.",
+        "tips": "Plan an outdoor circuit on Monday. For an exhibition, check the programme before setting out.",
+        "stay": "Stay in Sangam or Seongsan if you want to pair the park with the stadium on the same day.",
+        "faq": [
+          [
+            "Can I visit on Monday?",
+            "The grounds are open and the tanks are closed."
+          ],
+          [
+            "Which tank should I see first?",
+            "Begin with T1 near the plaza, then work towards the hillside."
+          ],
+          [
+            "Is admission free?",
+            "There is no admission charge for the park or tanks."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "文化備蓄基地",
+        "intro": "旧石油備蓄施設で鋼板、ガラス、岩肌が重なる景観を歩く。",
+        "manager": "ソウル特別市",
+        "hours": "屋外は通年開放。タンクは火〜日曜の10:00〜18:00。",
+        "fee": "入場無料",
+        "transport": "地下鉄6号線ワールドカップ競技場駅2番出口から増山路を約790m歩く。",
+        "history": "1970年代に造られた麻浦の備蓄施設は2002年のワールドカップ前に閉鎖された。旧タンクと周囲の地形を生かし、展示や公演の場に生まれ変わった。",
+        "route": [
+          "入口広場でタンクの位置を確かめる。",
+          "T1ではガラスの建物と露出した岩肌の境目を見る。",
+          "T4が開いていれば円筒形の内部に入り、壁から天井へ視線を移す。"
+        ],
+        "photo": "T1の外からガラスと岩壁を一枚に収める。",
+        "tips": "月曜は屋外を回る。展示が目当てなら出発前に当日の予定を確認する。",
+        "stay": "上岩や城山に泊まると競技場と公園を同じ日に巡りやすい。",
+        "faq": [
+          [
+            "月曜も見学できますか？",
+            "屋外は開放され、タンクは休館です。"
+          ],
+          [
+            "どのタンクから回りますか？",
+            "広場そばのT1を起点に斜面側へ進みます。"
+          ],
+          [
+            "入場料はかかりますか？",
+            "公園とタンクの入場は無料です。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "peace-park",
+    "query": "평화의공원 난지연못 서울 마포구",
+    "address": "World Cup-ro 243-60, Mapo-gu, Seoul (World Cup Park)",
+    "source": "https://parks.seoul.go.kr/park/detailView.do?key=2604070019&pIdx=6&tabTarget=2",
+    "image": "https://parks.seoul.go.kr/images/egovframework/com/worldcup/detailview/0-24.jpg",
+    "author": "Seoul Metropolitan Government",
+    "photoSource": "https://parks.seoul.go.kr/park/detailView.do?key=2604070019&pIdx=6&tabTarget=2",
+    "translations": {
+      "ko": {
+        "name": "평화의공원",
+        "intro": "난지연못을 따라 걷는 낮은 산책길.",
+        "manager": "서울특별시 서부공원여가센터",
+        "hours": "야외 상시 개방",
+        "fee": "무료",
+        "transport": "6호선 월드컵경기장역 1번 출구에서 월드컵공원 방향으로 약 10분.",
+        "history": "2002년 월드컵을 기념해 조성된 평화의공원은 난지도 매립지 복원 사업의 일부다. 난지연못과 잔디광장이 산책의 중심이다.",
+        "route": [
+          "경기장 쪽에서 공원으로 들어간다.",
+          "난지연못 가장자리를 따라 걷는다.",
+          "잔디광장을 지나 에너지드림센터 쪽으로 이어 간다."
+        ],
+        "photo": "연못 데크에서 물과 나무의 반영을 담는다.",
+        "tips": "아이와 함께라면 연못에서 멈출 때 보행로를 비워 둔다.",
+        "stay": "6호선 월드컵경기장역이나 마포구청역 주변에서 공원에 접근하기 편하다.",
+        "faq": [
+          [
+            "입장권이 필요한가요?",
+            "야외 산책은 무료다."
+          ],
+          [
+            "어느 출구에서 가나요?",
+            "월드컵경기장역 1번 출구를 이용한다."
+          ],
+          [
+            "실내에서 볼 곳이 있나요?",
+            "공원 안에 서울에너지드림센터가 있다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "和平公园",
+        "intro": "沿兰芝池走一圈，感受世界杯公园的水岸与草坪。",
+        "manager": "首尔市西部公园休闲中心",
+        "hours": "户外全天开放",
+        "fee": "免费",
+        "transport": "地铁 6 号线世界杯体育场站 1 号口出站，往世界杯公园步行约 10 分钟。",
+        "history": "和平公园随兰芝岛填埋场生态修复而建，纪念 2002 年世界杯。兰芝池和草坪广场是漫步的主要看点。",
+        "route": [
+          "从体育场方向进入园区。",
+          "沿兰芝池岸散步。",
+          "穿过草坪广场，继续走向能源梦想中心。"
+        ],
+        "photo": "在池边木平台取景，把树影与水面一同拍下。",
+        "tips": "带孩子在池边停留时，给其他行人留出通道。",
+        "stay": "住世界杯体育场站或麻浦区厅站附近，便于沿 6 号线往返。",
+        "faq": [
+          [
+            "进园要门票吗？",
+            "户外步道免费。"
+          ],
+          [
+            "从哪个地铁口出站？",
+            "世界杯体育场站 1 号口。"
+          ],
+          [
+            "附近有室内展馆吗？",
+            "园内设有首尔能源梦想中心。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Peace Park",
+        "intro": "Take an easy circuit past Nanji Pond and the lawns of World Cup Park.",
+        "manager": "Seoul Metropolitan Government, Western Parks and Recreation Centre",
+        "hours": "Outdoor grounds open at all hours",
+        "fee": "Free",
+        "transport": "Take Line 6 to World Cup Stadium, Exit 1, then walk towards the park for about 10 minutes.",
+        "history": "Peace Park commemorates the 2002 World Cup and was built as part of the Nanjido landfill restoration. Nanji Pond and the lawn are the focus of a short walk.",
+        "route": [
+          "Enter from the stadium side.",
+          "Follow the shore of Nanji Pond.",
+          "Cross the lawn plaza towards the Energy Dream Center."
+        ],
+        "photo": "Use the pond deck to frame the trees reflected in the water.",
+        "tips": "Keep the path clear when stopping at the pond with children.",
+        "stay": "Stay near World Cup Stadium or Mapo-gu Office for easy Line 6 access.",
+        "faq": [
+          [
+            "Do I need a ticket?",
+            "The outdoor paths are free."
+          ],
+          [
+            "Which subway exit is closest?",
+            "Use Exit 1 at World Cup Stadium."
+          ],
+          [
+            "Is there an indoor stop nearby?",
+            "The Seoul Energy Dream Center is inside the park."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "平和の公園",
+        "intro": "蘭芝池と芝生をめぐる、平坦な水辺の散歩。",
+        "manager": "ソウル特別市 西部公園余暇センター",
+        "hours": "屋外は常時開放",
+        "fee": "無料",
+        "transport": "地下鉄6号線ワールドカップ競技場駅1番出口から公園方面へ徒歩約10分。",
+        "history": "蘭芝島の埋立地再生に合わせ、2002年のワールドカップを記念して整備された。蘭芝池と芝生広場が散策の中心になる。",
+        "route": [
+          "競技場側から公園に入る。",
+          "蘭芝池のほとりを歩く。",
+          "芝生広場を抜けてエネルギードリームセンターへ向かう。"
+        ],
+        "photo": "池のデッキから木々の映り込みを撮る。",
+        "tips": "子どもと池を眺めるときは歩道を空ける。",
+        "stay": "ワールドカップ競技場駅や麻浦区庁駅周辺に泊まると6号線で移動しやすい。",
+        "faq": [
+          [
+            "入園券は必要ですか？",
+            "屋外は無料です。"
+          ],
+          [
+            "地下鉄の何番出口ですか？",
+            "ワールドカップ競技場駅1番出口です。"
+          ],
+          [
+            "近くに屋内施設はありますか？",
+            "公園内にソウルエネルギードリームセンターがあります。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "seoul-energy-dream-center",
+    "query": "서울에너지드림센터 서울 마포구 증산로 14",
+    "address": "14 Jeungsan-ro, Mapo-gu, Seoul",
+    "source": "https://seouledc.or.kr/ko/page/viewing",
+    "image": "https://cdn.enetnews.co.kr/news/photo/202111/4693_6207_2650.jpg",
+    "author": "Enet News",
+    "photoSource": "https://www.enetnews.co.kr/news/articleView.html?idxno=4693",
+    "translations": {
+      "ko": {
+        "name": "서울에너지드림센터",
+        "intro": "건물 자체가 전시가 되는 평화의공원 에너지 체험관.",
+        "manager": "서울특별시 위탁 운영 · 서울에너지드림센터",
+        "hours": "화–일 09:30–17:30, 입장 17:00까지. 월요일 및 지정일 휴관.",
+        "fee": "전시 무료. 일부 체험은 재료비 별도.",
+        "transport": "6호선 월드컵경기장역 1번 출구에서 평화의공원 안으로 약 1km.",
+        "history": "2012년에 문을 연 에너지자립 공공건축물이다. 전시에서는 건물의 에너지 절약과 기후변화를 다룬다.",
+        "route": [
+          "입구 앞에서 비스듬한 외벽을 살핀다.",
+          "1층 에너지 전시를 관람한다.",
+          "2층 기후변화배움터를 보고 다시 평화의공원으로 나간다."
+        ],
+        "photo": "바깥 보행로에서 흰 외벽과 비스듬한 유리면을 담는다.",
+        "tips": "자유 관람은 현장 접수, 해설과 체험은 미리 예약한다.",
+        "stay": "월드컵경기장역에서 출발하기 쉬운 6호선 연선에 숙소를 둔다.",
+        "faq": [
+          [
+            "마지막 입장은 언제인가요?",
+            "17:00까지 입장한다."
+          ],
+          [
+            "전시를 보려면 예약해야 하나요?",
+            "자유 관람은 현장 접수다."
+          ],
+          [
+            "상업 촬영이 가능한가요?",
+            "전시관에서 상업 촬영은 할 수 없다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "首尔能源梦想中心",
+        "intro": "在和平公园里，把一座低能耗建筑当作展品来读。",
+        "manager": "首尔市委托运营 · 首尔能源梦想中心",
+        "hours": "周二至周日 09:30–17:30，17:00 停止入场。周一及指定日期闭馆。",
+        "fee": "展览免费，部分体验另收材料费。",
+        "transport": "地铁 6 号线世界杯体育场站 1 号口出站，经和平公园步行约 1 公里。",
+        "history": "这座能源自给型公共建筑于 2012 年开放。展厅围绕建筑节能与气候变化展开。",
+        "route": [
+          "在入口外先看倾斜的外墙。",
+          "进一楼看能源展。",
+          "上二楼参观气候变化学习馆，再回和平公园散步。"
+        ],
+        "photo": "从室外步道取景，将白色外墙和斜玻璃面拍进同一幅画面。",
+        "tips": "自由参观可现场登记，讲解和体验活动请提前预约。",
+        "stay": "住地铁 6 号线沿线，便于从世界杯体育场站往返公园。",
+        "faq": [
+          [
+            "最晚什么时候入场？",
+            "17:00 停止入场。"
+          ],
+          [
+            "看展一定要预约吗？",
+            "自由参观可现场登记。"
+          ],
+          [
+            "室内可以商拍吗？",
+            "展馆内禁止商业拍摄。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Seoul Energy Dream Center",
+        "intro": "Explore a public building that doubles as an exhibit on energy and climate.",
+        "manager": "Seoul Energy Dream Center, operated under a Seoul Metropolitan Government contract",
+        "hours": "Tue–Sun 09:30–17:30. Last entry at 17:00. Closed Mondays and designated dates.",
+        "fee": "Exhibitions are free. Some workshops charge for materials.",
+        "transport": "Take Line 6 to World Cup Stadium, Exit 1, and walk about 1 km into Peace Park.",
+        "history": "Opened in 2012, the centre was designed as an energy-independent public building. Exhibits connect the building's energy use with climate change.",
+        "route": [
+          "Start outside and look at the slanted facade.",
+          "See the first-floor energy exhibits.",
+          "Visit the second-floor climate learning hall, then return to Peace Park."
+        ],
+        "photo": "Photograph the white walls and slanted glazing together from the outside path.",
+        "tips": "Register on arrival for self-guided visits. Reserve guided visits and workshops ahead.",
+        "stay": "Stay near Line 6 for an easy start from World Cup Stadium station.",
+        "faq": [
+          [
+            "When is last entry?",
+            "The last entry is at 17:00."
+          ],
+          [
+            "Do I need to book the exhibits?",
+            "Self-guided visitors can register on site."
+          ],
+          [
+            "Can I shoot commercially inside?",
+            "Commercial photography is prohibited in the exhibition hall."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "ソウルエネルギードリームセンター",
+        "intro": "平和の公園で、省エネルギー建築そのものを展示として見る。",
+        "manager": "ソウル特別市委託運営・ソウルエネルギードリームセンター",
+        "hours": "火〜日曜9:30〜17:30、入館は17:00まで。月曜と指定日は休館。",
+        "fee": "展示無料。一部の体験は材料費が必要。",
+        "transport": "地下鉄6号線ワールドカップ競技場駅1番出口から平和の公園内へ約1km。",
+        "history": "2012年開館のエネルギー自立型公共建築。展示では建物の省エネと気候変動を扱う。",
+        "route": [
+          "入口前で傾斜した外壁を見る。",
+          "1階のエネルギー展示を巡る。",
+          "2階の気候変動学習室を見て平和の公園へ戻る。"
+        ],
+        "photo": "屋外の歩道から白い壁と斜めのガラスを一緒に収める。",
+        "tips": "自由見学は当日受付。解説ツアーや体験は事前に予約する。",
+        "stay": "6号線沿線に泊まるとワールドカップ競技場駅から行きやすい。",
+        "faq": [
+          [
+            "最終入館は何時ですか？",
+            "17:00です。"
+          ],
+          [
+            "展示は予約が必要ですか？",
+            "自由見学は現地で受け付けます。"
+          ],
+          [
+            "館内で商業撮影はできますか？",
+            "展示室内での商業撮影は禁止されています。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "noeul-park",
+    "query": "노을공원 입구 서울 마포구 하늘공원로 108",
+    "address": "108 Haneulgongwon-ro, Mapo-gu, Seoul",
+    "source": "https://parks.seoul.go.kr/park/detailView.do?key=2604070019&pIdx=6&tabTarget=2",
+    "image": "https://parks.seoul.go.kr/images/egovframework/com/worldcup/detailview/0-26.jpg",
+    "author": "Seoul Metropolitan Government",
+    "photoSource": "https://parks.seoul.go.kr/park/detailView.do?key=2604070019&pIdx=6&tabTarget=2",
+    "translations": {
+      "ko": {
+        "name": "노을공원",
+        "intro": "조각과 너른 잔디를 지나 한강 쪽 저녁 하늘을 보는 언덕.",
+        "manager": "서울특별시 서부공원여가센터",
+        "hours": "계절별 개방 시간 적용. 일반 구역 야간 통제.",
+        "fee": "산책 무료. 셔틀과 캠핑 별도.",
+        "transport": "6호선 월드컵경기장역 1번 출구에서 월드컵공원 정류장으로 이동해 8777번으로 노을공원 입구에 내린다.",
+        "history": "난지도 매립지를 복원한 언덕 위 공원이다. 잔디밭, 조각 작품, 전망 데크가 탁 트인 상부에 펼쳐진다.",
+        "route": [
+          "주차장 옆 입구에서 출발한다.",
+          "언덕 위 잔디밭과 조각 작품을 둘러본다.",
+          "전망 데크에서 서쪽을 보고 폐장 전에 내려온다."
+        ],
+        "photo": "잔디밭 가장자리에서 조각을 앞에 두고 저녁 하늘을 담는다.",
+        "tips": "해질 때 방문하면 당일 출입 및 셔틀 종료 시간을 먼저 확인한다.",
+        "stay": "상암에 숙소를 두면 한강과 공원 언덕을 나눠 걷기 좋다.",
+        "faq": [
+          [
+            "정상까지 걷지 않아도 되나요?",
+            "유료 맹꽁이 전기차 운행을 확인한다."
+          ],
+          [
+            "캠핑도 무료인가요?",
+            "캠핑장은 별도 예약과 요금이 있다."
+          ],
+          [
+            "하늘공원과 같은 곳인가요?",
+            "월드컵공원 안에 있지만 입구가 다른 별도 공원이다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "日落公园",
+        "intro": "走过山顶草坪和雕塑，在西向观景台等汉江晚霞。",
+        "manager": "首尔市西部公园休闲中心",
+        "hours": "按季节开放，普通游览区夜间管制。",
+        "fee": "步行游览免费，接驳车和露营另收费。",
+        "transport": "地铁 6 号线世界杯体育场站 1 号口出站，到世界杯公园公交站换 8777 路，在日落公园入口下车。",
+        "history": "公园建在修复后的兰芝岛填埋场山丘上。山顶有草坪、户外雕塑和朝向开阔天际的观景平台。",
+        "route": [
+          "从停车场旁的入口出发。",
+          "走上山顶草坪，沿途看雕塑。",
+          "到观景台看西边的天色，闭园前下山。"
+        ],
+        "photo": "从草坪边缘取景，用雕塑做前景，保留大片晚霞。",
+        "tips": "安排日落时段时，先看当天出入时间和末班接驳车。",
+        "stay": "住上岩一带，方便把汉江河岸和山顶步道分开安排。",
+        "faq": [
+          [
+            "有车上山吗？",
+            "可查看收费的电动接驳车班次。"
+          ],
+          [
+            "露营免费吗？",
+            "营地另行预约并收费。"
+          ],
+          [
+            "和天空公园是同一个入口吗？",
+            "两者同属世界杯公园，各有入口。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Noeul Park",
+        "intro": "Walk past hilltop sculptures to an open deck for sunset over western Seoul.",
+        "manager": "Seoul Metropolitan Government, Western Parks and Recreation Centre",
+        "hours": "Seasonal hours. Night access is restricted in general visitor areas.",
+        "fee": "Walking is free. Shuttle and camping fees are separate.",
+        "transport": "From World Cup Stadium Exit 1, walk to the World Cup Park bus stop and take 8777 to the Noeul Park entrance.",
+        "history": "Built on a restored Nanjido landfill hill, Noeul Park has lawns, outdoor sculpture and lookout decks with a wide horizon.",
+        "route": [
+          "Start at the entrance beside the parking area.",
+          "Climb to the lawn and explore the sculpture walk.",
+          "Look west from the observation deck and descend before closing."
+        ],
+        "photo": "From the lawn edge, use a sculpture as foreground against the evening sky.",
+        "tips": "Check the day's gate and last shuttle times before planning a sunset visit.",
+        "stay": "Stay in Sangam to split the riverside paths and park hills into separate outings.",
+        "faq": [
+          [
+            "Is there an uphill shuttle?",
+            "Check the timetable for the paid electric shuttle."
+          ],
+          [
+            "Is camping free?",
+            "The campground has a separate reservation and fee."
+          ],
+          [
+            "Is the entrance shared with Haneul Park?",
+            "They are separate parks within World Cup Park and have separate entrances."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "ノウル公園",
+        "intro": "丘の芝生と彫刻を巡り、西の空が染まる展望デッキへ。",
+        "manager": "ソウル特別市 西部公園余暇センター",
+        "hours": "開園時間は季節による。一般エリアは夜間立入制限あり。",
+        "fee": "散策無料。シャトルとキャンプは別料金。",
+        "transport": "ワールドカップ競技場駅1番出口からワールドカップ公園バス停へ行き、8777番でノウル公園入口へ。",
+        "history": "蘭芝島の埋立地を再生した丘の公園。頂上に芝生、野外彫刻、空が開けた展望デッキがある。",
+        "route": [
+          "駐車場脇の入口から出発する。",
+          "丘の上の芝生と彫刻を巡る。",
+          "展望デッキから西を眺め、閉園前に下りる。"
+        ],
+        "photo": "芝生の端から彫刻を手前に入れ、夕空を広く写す。",
+        "tips": "夕日を見る日は閉門と最終シャトルの時刻を先に確認する。",
+        "stay": "上岩に泊まれば川沿いと丘を別々に歩きやすい。",
+        "faq": [
+          [
+            "上りのシャトルはありますか？",
+            "有料の電動シャトルの時刻を確認してください。"
+          ],
+          [
+            "キャンプも無料ですか？",
+            "キャンプ場は別途予約と料金が必要です。"
+          ],
+          [
+            "ハヌル公園と入口は同じですか？",
+            "ワールドカップ公園内の別々の公園で、入口も異なります。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "nanji-hangang-park",
+    "query": "난지한강공원 난지안내센터 서울 마포구 한강난지로 162",
+    "address": "162 Hangangnanji-ro, Mapo-gu, Seoul",
+    "source": "https://hangang.seoul.go.kr/www/contents/674.do?mid=481",
+    "photoFile": "난지한강공원.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/%EB%82%9C%EC%A7%80%ED%95%9C%EA%B0%95%EA%B3%B5%EC%9B%90.jpg",
+    "author": "JKD",
+    "license": "https://creativecommons.org/licenses/by/2.0/kr/",
+    "translations": {
+      "ko": {
+        "name": "난지한강공원",
+        "intro": "하늘공원 언덕 아래에서 한강의 수변과 습지를 잇는 산책.",
+        "manager": "서울특별시 미래한강본부 난지안내센터",
+        "hours": "분수·물놀이장·캠핑장은 시설별 운영 일정을 확인.",
+        "fee": "수변 산책로 무료. 캠핑은 별도 예약·요금.",
+        "transport": "6호선 월드컵경기장역 1번 출구에서 월드컵 램프 다리를 거쳐 약 2km. 서울 9707번 버스도 공원 정류장에 선다.",
+        "history": "홍제천교와 난지천교 사이 약 3.1km에 걸쳐 있다. 한강르네상스 사업으로 인근 공원을 잇는 보행 연결이 마련됐다.",
+        "route": [
+          "평화의공원 쪽 연결 다리에서 강변으로 내려온다.",
+          "거울분수 광장을 지나 강을 따라 걷는다.",
+          "시간이 있으면 생태습지원 보행교에서 초지와 수변을 살펴본다."
+        ],
+        "photo": "산책로에서 강과 갈대가 겹치는 구도를 잡고 자전거 통행로는 비워 두자.",
+        "tips": "같은 곳으로 돌아갈 계획이면 습지로 가기 전에 거리와 남은 시간을 확인하자.",
+        "stay": "상암에 숙소를 잡으면 수변과 월드컵공원 일대를 나누어 둘러보기 좋다.",
+        "faq": [
+          [
+            "어느 출구에서 가나요?",
+            "월드컵경기장역 1번 출구에서 월드컵 램프 다리 방향으로 걷는다."
+          ],
+          [
+            "캠핑도 산책과 같은 이용 방식인가요?",
+            "캠핑장은 별도로 예약한다."
+          ],
+          [
+            "버스로 갈 수 있나요?",
+            "서울 9707번이 난지한강공원에 정차한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "兰芝汉江公园",
+        "intro": "下到天空公园山脚，在汉江岸边走一段湿地步道。",
+        "manager": "首尔市未来汉江本部兰芝咨询中心",
+        "hours": "喷泉、戏水区及营地各有运营安排。",
+        "fee": "沿江步道免费，露营另预约、另收费。",
+        "transport": "地铁 6 号线世界杯体育场站 1 号口，经世界杯连接坡桥步行约 2 公里。首尔 9707 路也停靠公园站。",
+        "history": "公园沿弘济川桥至兰芝川桥展开约 3.1 公里。汉江复兴工程增设了连接周围公园的步行通道。",
+        "route": [
+          "从和平公园一侧的连接桥下到河边。",
+          "经过镜面喷泉广场，沿江散步。",
+          "时间充足就上生态湿地步行桥，看岸边草地和水生植物。"
+        ],
+        "photo": "在步道上找江面和芦苇重叠的角度，留出自行车道。",
+        "tips": "打算原路返回时，在走向湿地前算好来回距离与时间。",
+        "stay": "住上岩一带，可以把河岸与世界杯公园分成两段游玩。",
+        "faq": [
+          [
+            "从哪个地铁口出站？",
+            "世界杯体育场站 1 号口，往世界杯连接坡桥方向走。"
+          ],
+          [
+            "露营要预约吗？",
+            "营地需要单独预约。"
+          ],
+          [
+            "可以乘公交到达吗？",
+            "首尔 9707 路停靠兰芝汉江公园站。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Nanji Hangang Park",
+        "intro": "Descend from the World Cup Park hills for a riverside walk past wetlands and open water.",
+        "manager": "Seoul Metropolitan Government, Nanji Information Centre",
+        "hours": "The fountain, water-play area and campground follow separate schedules.",
+        "fee": "River paths are free. Camping has separate reservations and fees.",
+        "transport": "Take Line 6 to World Cup Stadium, Exit 1, and follow the World Cup ramp bridge for about 2 km. Seoul bus 9707 also stops at the park.",
+        "history": "The park extends about 3.1 km between Hongjecheon and Nanjicheon bridges. The Hangang Renaissance project added walking connections to the neighbouring parks.",
+        "route": [
+          "Descend to the river from the footbridge on the Peace Park side.",
+          "Pass the mirror fountain plaza and follow the river.",
+          "With time to spare, take the ecological wetland footbridge for views of the waterside vegetation."
+        ],
+        "photo": "Find a viewpoint where the reeds overlap the river and keep the cycle lane clear.",
+        "tips": "If you are returning the same way, check the round-trip distance before heading deeper into the wetlands.",
+        "stay": "A stay in Sangam lets you split the riverfront and the World Cup Park hills into separate outings.",
+        "faq": [
+          [
+            "Which subway exit should I use?",
+            "Take Exit 1 at World Cup Stadium and walk towards the World Cup ramp bridge."
+          ],
+          [
+            "Do I need to book camping?",
+            "The campground has its own reservation system."
+          ],
+          [
+            "Can I get there by bus?",
+            "Seoul bus 9707 stops at Nanji Hangang Park."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "蘭芝漢江公園",
+        "intro": "ワールドカップ公園の丘を下り、漢江沿いの湿地と水辺を歩く。",
+        "manager": "ソウル特別市 未来漢江本部 蘭芝案内センター",
+        "hours": "噴水、水遊び場、キャンプ場の営業は施設ごとに確認。",
+        "fee": "川沿いの散策路は無料。キャンプは別途予約・有料。",
+        "transport": "地下鉄6号線ワールドカップ競技場駅1番出口から連絡橋経由で約2km。ソウル広域バス9707番も公園に停車する。",
+        "history": "弘済川橋から蘭芝川橋まで約3.1kmに広がる。漢江の再整備事業で周辺の公園とつながる歩行ルートが整った。",
+        "route": [
+          "平和の公園側の連絡橋から川沿いへ下りる。",
+          "鏡噴水の広場を通り、川に沿って歩く。",
+          "時間があれば生態湿地の歩道橋から水辺の植物を見る。"
+        ],
+        "photo": "ヨシと川面が重なる場所を歩道から撮り、自転車道を空けておく。",
+        "tips": "同じ道を戻るなら湿地へ進む前に往復の距離と時間を見積もる。",
+        "stay": "上岩に泊まると川沿いとワールドカップ公園の丘を分けて巡りやすい。",
+        "faq": [
+          [
+            "地下鉄は何番出口ですか？",
+            "ワールドカップ競技場駅1番出口から連絡橋へ向かいます。"
+          ],
+          [
+            "キャンプ場は予約が必要ですか？",
+            "キャンプ場は別途予約します。"
+          ],
+          [
+            "バスで行けますか？",
+            "ソウル広域バス9707番が蘭芝漢江公園に停車します。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "mangwon-market",
+    "query": "망원시장 서울 마포구 포은로6길 27",
+    "address": "27 Poeun-ro 6-gil, Mapo-gu, Seoul",
+    "source": "https://english.visitseoul.net/MapoArea/Mangwon-Market/ENP037950",
+    "image": "https://image.kkday.com/v2/image/get/s1.kkday.com/product_554336/20251209051330_jj4mq/png",
+    "author": "KKday",
+    "photoSource": "https://www.kkday.com/zh-tw/product/554336",
+    "translations": {
+      "ko": {
+        "name": "망원시장",
+        "intro": "망원동 골목에서 닭강정과 고로케를 골라 먹는 전통시장.",
+        "manager": "망원시장상인회",
+        "hours": "대체로 10:00–21:00, 점포마다 다름.",
+        "fee": "입장 무료, 음식은 점포별 가격.",
+        "transport": "6호선 망원역 2번 출구에서 약 350m.",
+        "history": "오래된 동네 시장에 반찬과 식재료, 닭강정·고로케 같은 즉석 간식 점포가 모여 있다.",
+        "route": [
+          "망원역에서 포은로6길의 시장 입구로 간다.",
+          "통로를 한 번 걸으며 먹고 싶은 간식을 고른다.",
+          "포장한 뒤 시간과 날씨에 맞춰 망원한강공원으로 이어 간다."
+        ],
+        "photo": "입구 표지판과 안쪽 점포를 통로 바깥에서 담는다.",
+        "tips": "줄을 설 때 맞은편 점포 앞이나 통로를 막지 않는다.",
+        "stay": "망원역 근처는 시장과 6호선 이동을 함께하기 편하다.",
+        "faq": [
+          [
+            "시장은 몇 시에 열리나요?",
+            "일반 안내는 10:00–21:00이며 점포별로 다르다."
+          ],
+          [
+            "한강에 가져갈 간식을 살 수 있나요?",
+            "닭강정과 고로케 등을 포장할 수 있다."
+          ],
+          [
+            "시장에 입장료가 있나요?",
+            "입장 자체는 무료다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "望远市场",
+        "intro": "在麻浦居民区的传统市场挑一份甜辣炸鸡和炸可乐饼。",
+        "manager": "望远市场商人会",
+        "hours": "通常 10:00–21:00，各店时间不同。",
+        "fee": "免门票，餐食按店铺价格。",
+        "transport": "地铁 6 号线望远站 2 号口步行约 350 米。",
+        "history": "这座社区市场聚集了小菜、食材和现做小吃，甜辣炸鸡块和炸可乐饼都适合打包。",
+        "route": [
+          "从望远站走到圃隐路 6 街的市场入口。",
+          "先走一遍市场通道，选好想吃的摊位。",
+          "打包后，按时间和天气决定是否去望远汉江公园。"
+        ],
+        "photo": "在市场通道外拍入口招牌和向内延伸的店铺。",
+        "tips": "排队时给对面的店铺和通道留出空间。",
+        "stay": "住望远站附近，可以步行逛市场，并乘 6 号线往返世界杯公园。",
+        "faq": [
+          [
+            "店铺几点开？",
+            "市场通常 10:00–21:00，各店安排不同。"
+          ],
+          [
+            "可以外带去汉江吗？",
+            "甜辣炸鸡和可乐饼都适合打包。"
+          ],
+          [
+            "逛市场要门票吗？",
+            "市场免费进入。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Mangwon Market",
+        "intro": "Pick up sticky fried chicken and croquettes in a neighbourhood market.",
+        "manager": "Mangwon Market Merchants’ Association",
+        "hours": "Typically 10:00–21:00. Individual shops vary.",
+        "fee": "Free entry. Food is priced by each shop.",
+        "transport": "Take Line 6 to Mangwon, Exit 2, and walk about 350 m.",
+        "history": "This neighbourhood market brings together ingredients, prepared side dishes and snacks such as dakgangjeong and croquettes.",
+        "route": [
+          "Walk from Mangwon station to the market entrance on Poeun-ro 6-gil.",
+          "Browse the aisle before choosing a snack stall.",
+          "Take food away and continue to Mangwon Hangang Park if time and weather suit."
+        ],
+        "photo": "Stand outside the flow of shoppers to frame the entrance sign and stalls beyond it.",
+        "tips": "Leave room for people passing and for the shop opposite when you queue.",
+        "stay": "Stay near Mangwon Station for a short walk to the market and direct Line 6 access.",
+        "faq": [
+          [
+            "What time does the market open?",
+            "Typical hours are 10:00–21:00, with variations by shop."
+          ],
+          [
+            "Can I take food to the river?",
+            "Dakgangjeong and croquettes are good takeaway options."
+          ],
+          [
+            "Do I need a ticket?",
+            "There is no admission charge."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "望遠市場",
+        "intro": "地元の市場でタッカンジョンや揚げたてコロッケを選ぶ。",
+        "manager": "望遠市場商人会",
+        "hours": "目安は10:00〜21:00。店舗により異なる。",
+        "fee": "入場無料。飲食は各店舗の料金。",
+        "transport": "地下鉄6号線望遠駅2番出口から徒歩約350m。",
+        "history": "食材や惣菜を扱う地元の市場に、タッカンジョンやコロッケなどの軽食店が並ぶ。",
+        "route": [
+          "望遠駅から圃隠路6ギルの市場入口へ。",
+          "通路を一度歩いてから食べたい店を選ぶ。",
+          "持ち帰りの品を買い、天気と時間に合わせて望遠漢江公園へ。"
+        ],
+        "photo": "人の流れを外れた場所から入口の看板と店先を撮る。",
+        "tips": "列に並ぶときは向かいの店先と通路を空ける。",
+        "stay": "望遠駅周辺は市場に歩いて行けて、6号線にも乗りやすい。",
+        "faq": [
+          [
+            "何時から開きますか？",
+            "目安は10:00〜21:00で、店舗によって異なります。"
+          ],
+          [
+            "漢江へ持っていく軽食は買えますか？",
+            "タッカンジョンやコロッケを持ち帰れます。"
+          ],
+          [
+            "入場券は必要ですか？",
+            "市場への入場は無料です。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "gyeongui-line-forest-park",
+    "query": "경의선숲길 연남동 홍대입구역 3번 출구 서울 마포구",
+    "address": "188 Yanghwa-ro, Mapo-gu, Seoul (Yeonnam starting area)",
+    "source": "https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Yeonnam-dong_Gyeongui_Line_Forest_Park_(1).jpg",
+    "author": "Korea Tourism Organization, Lee Bumsu",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Yeonnam-dong_Gyeongui_Line_Forest_Park_(1).jpg",
+    "license": "https://www.kogl.or.kr/info/license.do",
+    "licenseLabel": "KOGL Type 1",
+    "translations": {
+      "ko": {
+        "name": "경의선숲길",
+        "intro": "옛 철길의 방향을 따라 연남동 골목을 걷는 선형공원.",
+        "manager": "서울특별시 서부공원여가센터",
+        "hours": "상시 개방",
+        "fee": "무료",
+        "transport": "2호선·경의중앙선·공항철도 홍대입구역 3번 출구에서 연남동 구간으로 진입.",
+        "history": "옛 철도 부지를 공원으로 바꾼 6.3km 녹지축이다. 연남동 구간에서는 긴 보행로와 동네 골목이 만난다.",
+        "route": [
+          "홍대입구역 3번 출구에서 연남동 구간으로 들어선다.",
+          "가좌역 방향으로 길을 따라 걷고 옆 골목에 들른다.",
+          "짧게 걷고 싶으면 같은 길로 돌아오고, 더 걸을 경우 다른 구간은 지도를 확인한다."
+        ],
+        "photo": "연남동에서 길이 길게 이어지는 구도를 보행로 가장자리에서 잡는다.",
+        "tips": "여러 구간이 이어지므로 일행과 만날 때는 역 출구나 교차로를 함께 정한다.",
+        "stay": "홍대입구역 근처에 묵으면 숲길과 공항철도로 접근하기 편하다.",
+        "faq": [
+          [
+            "어느 출구에서 시작하나요?",
+            "홍대입구역 3번 출구다."
+          ],
+          [
+            "길이는 얼마나 되나요?",
+            "공원 전체는 약 6.3km다."
+          ],
+          [
+            "연트럴파크가 같은 이름인가요?",
+            "연트럴파크는 경의선숲길의 연남동 구간을 가리킨다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "京义线林道",
+        "intro": "从弘大入口走进延南洞，沿旧铁路方向穿过街区绿地。",
+        "manager": "首尔市西部公园休闲中心",
+        "hours": "全天开放",
+        "fee": "免费",
+        "transport": "地铁 2 号线、京义中央线或机场铁路弘大入口站 3 号口，进入延南洞段。",
+        "history": "原铁路用地改造为约 6.3 公里的线性公园。延南洞段的步道与街巷相接，适合散步时顺路探店。",
+        "route": [
+          "从弘大入口站 3 号口进入延南洞段。",
+          "沿步道往加佐站方向走，选一条侧巷绕进去看看。",
+          "短程可原路返回，想走其他区段时先查看地图。"
+        ],
+        "photo": "站在步道边缘取景，拍出延南洞段向前延伸的纵深。",
+        "tips": "公园跨度较长，与同伴约见时说清地铁出口或路口。",
+        "stay": "住弘大入口站附近，散步和搭乘机场铁路都方便。",
+        "faq": [
+          [
+            "从哪个口开始走？",
+            "弘大入口站 3 号口。"
+          ],
+          [
+            "全程有多长？",
+            "公园整体约 6.3 公里。"
+          ],
+          [
+            "延南中央公园是同一个地方吗？",
+            "Yeontral Park 指京义线林道的延南洞段。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Gyeongui Line Forest Park",
+        "intro": "Follow a former railway corridor into the side streets of Yeonnam-dong.",
+        "manager": "Seoul Metropolitan Government, Western Parks and Recreation Centre",
+        "hours": "Open at all hours",
+        "fee": "Free",
+        "transport": "Start at Hongik University Station, Exit 3, served by Line 2, the Gyeongui–Jungang Line and the Airport Railroad.",
+        "history": "The former rail corridor became a 6.3 km linear park. The Yeonnam stretch is a good place to see how the walking path meets neighbourhood lanes.",
+        "route": [
+          "Enter the Yeonnam section from Hongik University Exit 3.",
+          "Walk towards Gajwa and take a detour into a side street.",
+          "Return the same way for a short walk, or check the map before exploring the other sections."
+        ],
+        "photo": "Stand at the edge of the Yeonnam path to photograph the long perspective down the corridor.",
+        "tips": "For a meeting point, give the station exit or a specific intersection because the park spans several neighbourhoods.",
+        "stay": "Stay near Hongik University Station for the park and Airport Railroad access.",
+        "faq": [
+          [
+            "Which exit is the start?",
+            "Use Exit 3 at Hongik University."
+          ],
+          [
+            "How long is the whole park?",
+            "About 6.3 km."
+          ],
+          [
+            "Is Yeontral Park the same place?",
+            "Yeontral Park is the Yeonnam-dong section of Gyeongui Line Forest Park."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "京義線森の道",
+        "intro": "線路跡をたどりながら延南洞の路地へ入る線状公園。",
+        "manager": "ソウル特別市 西部公園余暇センター",
+        "hours": "常時開放",
+        "fee": "無料",
+        "transport": "地下鉄2号線・京義中央線・空港鉄道の弘大入口駅3番出口から延南洞区間へ。",
+        "history": "旧鉄道用地を約6.3kmの緑道に整備した公園。延南洞では長い遊歩道が街の路地と交わる。",
+        "route": [
+          "弘大入口駅3番出口から延南洞区間に入る。",
+          "加佐駅方向へ歩き、途中で脇道に寄る。",
+          "短い散歩なら引き返し、別区間へ行くときは地図を確認する。"
+        ],
+        "photo": "延南洞の歩道の端から、緑道が奥へ続く構図で撮る。",
+        "tips": "複数の地区にまたがるので、待ち合わせ場所は駅出口か交差点まで決める。",
+        "stay": "弘大入口駅の近くは緑道と空港鉄道にアクセスしやすい。",
+        "faq": [
+          [
+            "どの出口から歩きますか？",
+            "弘大入口駅3番出口です。"
+          ],
+          [
+            "全長はどれくらいですか？",
+            "公園全体で約6.3kmです。"
+          ],
+          [
+            "ヨントラルパークと同じですか？",
+            "ヨントラルパークは京義線森の道の延南洞区間です。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "nanjicheon-park",
+    "query": "난지천공원 서울 마포구 하늘공원로 86",
+    "address": "86 Haneulgongwon-ro, Mapo-gu, Seoul",
+    "source": "https://english.visitseoul.net/area/Nanjicheon-Park/ENP035072",
+    "image": "https://ak-d.tripcdn.com/images/1mi3b2215g12mn7aa671E.jpg?proc=source%2Ftrip",
+    "photoSource": "https://kr.trip.com/moments/detail/seoul-234-119531390/",
+    "author": "Trip.com",
+    "translations": {
+      "ko": {
+        "name": "난지천공원",
+        "intro": "복원된 난지천과 버드나무, 잔디광장을 잇는 산책이다.",
+        "manager": "서울특별시 서부공원여가센터",
+        "hours": "야외 상시 개방",
+        "fee": "무료",
+        "transport": "월드컵경기장역 1번 출구에서 난지천공원 주차장 방면으로 걷는다.",
+        "history": "월드컵공원 서쪽 저지대에 있어 정상까지 오르지 않아도 옛 난지도의 복원 경관을 볼 수 있다.",
+        "route": [
+          "난지잔디광장에서 시작한다.",
+          "오리연못 쪽으로 걸어 수변 식생을 본다.",
+          "난지교를 지나 광장으로 돌아온다."
+        ],
+        "photo": "잔디광장 가장자리에서 나무와 열린 잔디를 함께 담는다.",
+        "tips": "놀이 공간을 이용할 가족은 광장을 중심으로 짧게 돌아도 좋다.",
+        "stay": "월드컵경기장역 근처는 상암과 월드컵공원 일정을 함께 잡기 편하다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "월드컵경기장역 1번 출구에서 난지천공원 주차장 방면으로 걷는다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "야외 상시 개방"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "놀이 공간을 이용할 가족은 광장을 중심으로 짧게 돌아도 좋다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "兰芝川公园",
+        "intro": "沿修复后的兰芝川看柳树、池塘与开阔草坪。",
+        "manager": "首尔市西部公园休闲中心",
+        "hours": "户外全天开放",
+        "fee": "免费",
+        "transport": "世界杯体育场站 1 号口出发，步行往兰芝川公园停车场。",
+        "history": "这里位于世界杯公园低处，想看兰芝岛的修复景观可以从河谷走起。",
+        "route": [
+          "从兰芝草坪广场出发。",
+          "沿步道走到鸭池，观察水生植物。",
+          "经过兰芝桥，再回草坪广场。"
+        ],
+        "photo": "站在草坪边缘，把树列与开阔草地一起拍下。",
+        "tips": "带小孩游玩时可以草坪为中心走短线。",
+        "stay": "住世界杯体育场站附近，方便把上岩和世界杯公园排在一起。",
+        "faq": [
+          [
+            "怎样到达？",
+            "世界杯体育场站 1 号口出发，步行往兰芝川公园停车场。"
+          ],
+          [
+            "什么时候开放？",
+            "户外全天开放"
+          ],
+          [
+            "到访前要留意什么？",
+            "带小孩游玩时可以草坪为中心走短线。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Nanjicheon Park",
+        "intro": "A restored stream links willow-lined banks, a pond and a broad lawn.",
+        "manager": "Seoul Metropolitan Government, Western Parks and Recreation Centre",
+        "hours": "Outdoor areas open at all hours",
+        "fee": "Free",
+        "transport": "From World Cup Stadium Exit 1, walk towards the Nanjicheon Park car park.",
+        "history": "The low-lying park offers a view of the Nanjido restoration without climbing either of the neighbouring hills.",
+        "route": [
+          "Start at the lawn plaza.",
+          "Follow the path to the duck pond and look for waterside plants.",
+          "Pass Nanji Bridge and loop back to the lawn."
+        ],
+        "photo": "Frame the line of trees and the open grass from the lawn edge.",
+        "tips": "For a short family visit, use the lawn as your turnaround point.",
+        "stay": "A base near World Cup Stadium Station works for both Sangam and World Cup Park.",
+        "faq": [
+          [
+            "How do I get there?",
+            "From World Cup Stadium Exit 1, walk towards the Nanjicheon Park car park."
+          ],
+          [
+            "When can I visit?",
+            "Outdoor areas open at all hours"
+          ],
+          [
+            "What should I know before going?",
+            "For a short family visit, use the lawn as your turnaround point."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "蘭芝川公園",
+        "intro": "再生された蘭芝川に沿って、柳や池、芝生広場を巡る。",
+        "manager": "ソウル特別市 西部公園余暇センター",
+        "hours": "屋外は常時開放",
+        "fee": "無料",
+        "transport": "ワールドカップ競技場駅1番出口から蘭芝川公園の駐車場方面へ。",
+        "history": "ワールドカップ公園の低地側で、丘に登らず蘭芝島の再生景観を見られる。",
+        "route": [
+          "芝生広場を出発する。",
+          "アヒル池のそばで水辺の植物を見る。",
+          "蘭芝橋を通って広場に戻る。"
+        ],
+        "photo": "芝生の端から木立と草地を一緒に撮る。",
+        "tips": "子ども連れなら芝生広場を中心に短く回れる。",
+        "stay": "ワールドカップ競技場駅の近くなら上岩と公園を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "ワールドカップ競技場駅1番出口から蘭芝川公園の駐車場方面へ。"
+          ],
+          [
+            "見学できる時間は？",
+            "屋外は常時開放"
+          ],
+          [
+            "訪問前に確認することは？",
+            "子ども連れなら芝生広場を中心に短く回れる。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "mangwon-hangang-park",
+    "query": "망원한강공원 서울 마포구 마포나루길 467",
+    "address": "467 Maponaru-gil, Mapo-gu, Seoul",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=91202",
+    "image": "https://www.konest.com/varimg/photogallery/Article_Photo/12510/big_366823.jpg",
+    "photoSource": "https://www.konest.com/contents/spot_mise_detail.html?id=19075",
+    "author": "KONEST",
+    "translations": {
+      "ko": {
+        "name": "망원한강공원",
+        "intro": "한강 북쪽 제방 아래로 내려가 성산대교 쪽 물길을 걷는다.",
+        "manager": "서울특별시 미래한강본부",
+        "hours": "야외 상시 개방",
+        "fee": "무료",
+        "transport": "망원역에서 망원시장 쪽을 지나 망원한강공원 지하통로로 간다.",
+        "history": "이 공원은 원효대교와 성산대교 사이 북안에 자리한다.",
+        "route": [
+          "지하통로로 강변에 들어온다.",
+          "보행로를 따라 성산대교 쪽으로 걷는다.",
+          "서울함공원 앞 수변에서 돌아선다."
+        ],
+        "photo": "지하통로를 나온 뒤 강과 교량을 함께 담는다.",
+        "tips": "시장 음식을 가져왔다면 자전거길에서 벗어나 자리를 잡는다.",
+        "stay": "합정이나 홍대입구역 주변에 묵으면 마포의 여러 산책 구간을 연결하기 쉽다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "망원역에서 망원시장 쪽을 지나 망원한강공원 지하통로로 간다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "야외 상시 개방"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "시장 음식을 가져왔다면 자전거길에서 벗어나 자리를 잡는다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "望远汉江公园",
+        "intro": "穿过堤下通道，在汉江北岸沿水走向城山大桥。",
+        "manager": "首尔市未来汉江本部",
+        "hours": "户外全天开放",
+        "fee": "免费",
+        "transport": "从望远站经望远市场一带，步行至公园地下通道。",
+        "history": "公园位于元晓大桥与城山大桥之间的汉江北岸。",
+        "route": [
+          "经通道进入河岸。",
+          "沿人行道向城山大桥方向走。",
+          "在首尔舰公园前的水岸折返。"
+        ],
+        "photo": "从地下通道出来后，找角度把江面和桥同框。",
+        "tips": "带市场小吃野餐时，选在自行车道以外。",
+        "stay": "住合井或弘大入口站附近，便于串联麻浦几段步行行程。",
+        "faq": [
+          [
+            "怎样到达？",
+            "从望远站经望远市场一带，步行至公园地下通道。"
+          ],
+          [
+            "什么时候开放？",
+            "户外全天开放"
+          ],
+          [
+            "到访前要留意什么？",
+            "带市场小吃野餐时，选在自行车道以外。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Mangwon Hangang Park",
+        "intro": "Descend through the embankment to the north-bank path towards Seongsan Bridge.",
+        "manager": "Seoul Metropolitan Government, Future Hangang Headquarters",
+        "hours": "Outdoor areas open at all hours",
+        "fee": "Free",
+        "transport": "Walk from Mangwon Station past the market area to the park underpass.",
+        "history": "The park sits on the north bank between Wonhyo and Seongsan bridges.",
+        "route": [
+          "Enter the riverfront through the underpass.",
+          "Follow the walking path towards Seongsan Bridge.",
+          "Turn around on the waterfront by Seoul Battleship Park."
+        ],
+        "photo": "Frame the river and bridge after emerging from the underpass.",
+        "tips": "Pick a spot away from cycle lanes if you bring market food.",
+        "stay": "Hapjeong or Hongik University Station works as a base for walks across Mapo.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Walk from Mangwon Station past the market area to the park underpass."
+          ],
+          [
+            "When can I visit?",
+            "Outdoor areas open at all hours"
+          ],
+          [
+            "What should I know before going?",
+            "Pick a spot away from cycle lanes if you bring market food."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "望遠漢江公園",
+        "intro": "堤防の下を抜け、漢江北岸を城山大橋方面へ歩く。",
+        "manager": "ソウル特別市 未来漢江本部",
+        "hours": "屋外は常時開放",
+        "fee": "無料",
+        "transport": "望遠駅から市場周辺を通り、公園への地下通路へ。",
+        "history": "元暁大橋と城山大橋の間の北岸に広がる。",
+        "route": [
+          "地下通路から川沿いに出る。",
+          "歩道を城山大橋方面へ進む。",
+          "ソウル艦公園前の水辺で折り返す。"
+        ],
+        "photo": "通路を出た先で川と橋を同じ画面に収める。",
+        "tips": "市場で買ったものは自転車道から離れて食べる。",
+        "stay": "合井駅か弘大入口駅周辺なら麻浦の散策を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "望遠駅から市場周辺を通り、公園への地下通路へ。"
+          ],
+          [
+            "見学できる時間は？",
+            "屋外は常時開放"
+          ],
+          [
+            "訪問前に確認することは？",
+            "市場で買ったものは自転車道から離れて食べる。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "mapo-agricultural-market",
+    "query": "마포농수산물시장 서울 마포구 월드컵로 235",
+    "address": "235 World Cup-ro, Mapo-gu, Seoul",
+    "source": "https://www.mfmc.or.kr/view/market/menu1.php",
+    "image": "https://img9.yna.co.kr/etc/inner/KR/2021/10/12/AKR20211012172800004_02_i_P4.jpg",
+    "photoSource": "https://www.yna.co.kr/view/AKR20211012172800004",
+    "author": "Yonhap News Agency",
+    "translations": {
+      "ko": {
+        "name": "마포농수산물시장",
+        "intro": "1층에는 농산물과 수산물이, 2층에는 식당이 모여 있다.",
+        "manager": "마포구시설관리공단",
+        "hours": "점포별 영업시간 적용",
+        "fee": "입장 무료, 구입비 별도",
+        "transport": "월드컵경기장역 1번 출구에서 약 200m, 횡단보도 건너편이다.",
+        "history": "월드컵경기장 맞은편에서 채소와 활어를 파는 코너가 층별로 나뉜다.",
+        "route": [
+          "시장 입구에서 층별 안내를 본다.",
+          "1층 농산물과 수산물 구역을 둘러본다.",
+          "식사할 경우 2층 식당가로 이동한다."
+        ],
+        "photo": "입구 바깥에서 시장 간판을 찍는다.",
+        "tips": "수산물 주문 전 중량과 조리비를 확인한다.",
+        "stay": "월드컵경기장역 근처는 상암과 월드컵공원 일정을 함께 잡기 편하다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "월드컵경기장역 1번 출구에서 약 200m, 횡단보도 건너편이다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "점포별 영업시간 적용"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "수산물 주문 전 중량과 조리비를 확인한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "麻浦农水产品市场",
+        "intro": "一层卖蔬果海鲜，二层开设餐厅和生鱼片店。",
+        "manager": "麻浦区设施管理公团",
+        "hours": "营业时间因店而异",
+        "fee": "免费进入，购物另付费",
+        "transport": "世界杯体育场站 1 号口步行约 200 米，过人行横道即到。",
+        "history": "市场在球场对面，蔬果、活鱼与餐饮在进门后的动线中很容易区分。",
+        "route": [
+          "进门先看楼层指引。",
+          "依次逛一层农产和水产区。",
+          "想吃饭再上二层餐饮区。"
+        ],
+        "photo": "在入口外拍清市场招牌。",
+        "tips": "点海鲜前先问重量、单价和加工费。",
+        "stay": "住世界杯体育场站附近，方便把上岩和世界杯公园排在一起。",
+        "faq": [
+          [
+            "怎样到达？",
+            "世界杯体育场站 1 号口步行约 200 米，过人行横道即到。"
+          ],
+          [
+            "什么时候开放？",
+            "营业时间因店而异"
+          ],
+          [
+            "到访前要留意什么？",
+            "点海鲜前先问重量、单价和加工费。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Mapo Agricultural and Marine Products Market",
+        "intro": "Produce and seafood fill the ground floor, with restaurants upstairs.",
+        "manager": "Mapo-gu Facilities Management Corporation",
+        "hours": "Hours vary by shop",
+        "fee": "Free entry. Shop prices are separate.",
+        "transport": "From World Cup Stadium Exit 1, walk about 200 m and cross at the pedestrian crossing.",
+        "history": "Across from the stadium, the separate vegetable, live seafood and dining areas make it easy to browse by floor.",
+        "route": [
+          "Read the floor plan at the entrance.",
+          "Browse the produce and seafood sections downstairs.",
+          "Go upstairs if you want to eat at the market."
+        ],
+        "photo": "Photograph the market sign from outside the entrance.",
+        "tips": "Ask about weight, price and preparation charges before ordering seafood.",
+        "stay": "A base near World Cup Stadium Station works for both Sangam and World Cup Park.",
+        "faq": [
+          [
+            "How do I get there?",
+            "From World Cup Stadium Exit 1, walk about 200 m and cross at the pedestrian crossing."
+          ],
+          [
+            "When can I visit?",
+            "Hours vary by shop"
+          ],
+          [
+            "What should I know before going?",
+            "Ask about weight, price and preparation charges before ordering seafood."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "麻浦農水産物市場",
+        "intro": "1階には青果と水産物、2階には食堂が集まる。",
+        "manager": "麻浦区施設管理公団",
+        "hours": "店舗により異なる",
+        "fee": "入場無料。買い物は別料金。",
+        "transport": "ワールドカップ競技場駅1番出口から約200m、横断歩道の向かい。",
+        "history": "競技場の向かいにあり、野菜、活魚、食堂の区画は案内板で見分けられる。",
+        "route": [
+          "入口のフロア案内を見る。",
+          "1階で青果と水産物を見て回る。",
+          "食事をするなら2階へ上がる。"
+        ],
+        "photo": "入口の外から市場の看板を撮る。",
+        "tips": "魚介を注文する前に重さ、単価、調理代を確認する。",
+        "stay": "ワールドカップ競技場駅の近くなら上岩と公園を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "ワールドカップ競技場駅1番出口から約200m、横断歩道の向かい。"
+          ],
+          [
+            "見学できる時間は？",
+            "店舗により異なる"
+          ],
+          [
+            "訪問前に確認することは？",
+            "魚介を注文する前に重さ、単価、調理代を確認する。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "jeoldusan-martyrs-shrine",
+    "query": "절두산 순교성지 서울 마포구 토정로 6",
+    "address": "6 Tojeong-ro, Mapo-gu, Seoul",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=45285",
+    "image": "https://cdn.ilyoseoul.co.kr/news/photo/202406/489136_427804_4349.jpg",
+    "photoSource": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=489136",
+    "author": "Ilyoseoul",
+    "translations": {
+      "ko": {
+        "name": "절두산 순교성지",
+        "intro": "1866년 박해의 희생자를 기리는 한강변 성지다.",
+        "manager": "절두산 순교성지·한국천주교순교자박물관",
+        "hours": "박물관 09:30–17:00, 월요일 휴관",
+        "fee": "박물관 무료",
+        "transport": "합정역에서 절두산 순교성지 표지를 따라 걷는다.",
+        "history": "기념관은 1967년에 문을 열었으며 당시 박해의 배경과 남은 유물을 소개한다.",
+        "route": [
+          "성지 입구 안내를 읽는다.",
+          "기념비와 예배 공간을 조용히 돌아본다.",
+          "한국천주교순교자박물관이 열려 있으면 전시를 관람한다."
+        ],
+        "photo": "입구 외부에서 성지의 계단과 표지를 담는다.",
+        "tips": "미사 중에는 조용히 지나가고 전시관 일정은 별도로 확인한다.",
+        "stay": "합정이나 홍대입구역 주변에 묵으면 마포의 여러 산책 구간을 연결하기 쉽다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "합정역에서 절두산 순교성지 표지를 따라 걷는다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "박물관 09:30–17:00, 월요일 휴관"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "미사 중에는 조용히 지나가고 전시관 일정은 별도로 확인한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "切头山殉教圣地",
+        "intro": "汉江边的圣地纪念 1866 年宗教迫害中的遇难者。",
+        "manager": "切头山殉教圣地与韩国天主教殉教者博物馆",
+        "hours": "博物馆 09:30–17:00，周一闭馆",
+        "fee": "博物馆免费",
+        "transport": "从合井站出发，沿切头山殉教圣地指示牌步行。",
+        "history": "纪念馆于 1967 年开放，展出与当年迫害相关的历史资料和遗物。",
+        "route": [
+          "先看圣地入口的介绍。",
+          "安静参观纪念碑和礼拜空间。",
+          "韩国天主教殉教者博物馆开放时再入内参观。"
+        ],
+        "photo": "从入口外拍下台阶和圣地标牌。",
+        "tips": "弥撒期间保持安静，博物馆时间另外查询。",
+        "stay": "住合井或弘大入口站附近，便于串联麻浦几段步行行程。",
+        "faq": [
+          [
+            "怎样到达？",
+            "从合井站出发，沿切头山殉教圣地指示牌步行。"
+          ],
+          [
+            "什么时候开放？",
+            "博物馆 09:30–17:00，周一闭馆"
+          ],
+          [
+            "到访前要留意什么？",
+            "弥撒期间保持安静，博物馆时间另外查询。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Jeoldusan Martyrs’ Shrine",
+        "intro": "This riverside shrine commemorates Catholics killed during the persecution of 1866.",
+        "manager": "Jeoldusan Martyrs’ Shrine and Korean Martyrs’ Museum",
+        "hours": "Museum 09:30–17:00, closed Mondays",
+        "fee": "Museum admission free",
+        "transport": "From Hapjeong Station, follow signs for Jeoldusan Martyrs’ Shrine.",
+        "history": "The memorial museum opened in 1967 and exhibits records and objects relating to the persecution.",
+        "route": [
+          "Read the introduction at the entrance.",
+          "Visit the monument and worship area quietly.",
+          "See the Korean Martyrs’ Museum when it is open."
+        ],
+        "photo": "Frame the shrine steps and entrance sign from outside.",
+        "tips": "Keep quiet during Mass and check the museum schedule separately.",
+        "stay": "Hapjeong or Hongik University Station works as a base for walks across Mapo.",
+        "faq": [
+          [
+            "How do I get there?",
+            "From Hapjeong Station, follow signs for Jeoldusan Martyrs’ Shrine."
+          ],
+          [
+            "When can I visit?",
+            "Museum 09:30–17:00, closed Mondays"
+          ],
+          [
+            "What should I know before going?",
+            "Keep quiet during Mass and check the museum schedule separately."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "切頭山殉教聖地",
+        "intro": "1866年の迫害で亡くなったカトリック信徒をしのぶ漢江沿いの聖地。",
+        "manager": "切頭山殉教聖地・韓国カトリック殉教者博物館",
+        "hours": "博物館9:30〜17:00、月曜休館",
+        "fee": "博物館無料",
+        "transport": "合井駅から切頭山殉教聖地の案内に沿って歩く。",
+        "history": "1967年開館の記念館では、迫害の背景と関連資料を紹介する。",
+        "route": [
+          "入口の解説を読む。",
+          "記念碑と礼拝の場を静かに巡る。",
+          "韓国カトリック殉教者博物館が開いていれば展示を見る。"
+        ],
+        "photo": "入口の外から階段と案内板を収める。",
+        "tips": "ミサ中は静かにし、博物館の時間は別に確認する。",
+        "stay": "合井駅か弘大入口駅周辺なら麻浦の散策を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "合井駅から切頭山殉教聖地の案内に沿って歩く。"
+          ],
+          [
+            "見学できる時間は？",
+            "博物館9:30〜17:00、月曜休館"
+          ],
+          [
+            "訪問前に確認することは？",
+            "ミサ中は静かにし、博物館の時間は別に確認する。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "yanghwajin-cemetery",
+    "query": "양화진외국인선교사묘원 서울 마포구 양화진길 46",
+    "address": "46 Yanghwajin-gil, Mapo-gu, Seoul",
+    "source": "https://yanghwajin.net/guide/guide.php",
+    "image": "https://mediahub.seoul.go.kr/uploads/mediahub/2021/06/PCNjpAbyoeipUqWgmmjKZitCcnvjEohE.JPG",
+    "photoSource": "https://mediahub.seoul.go.kr/archives/2002057",
+    "author": "Seoul Metropolitan Government",
+    "translations": {
+      "ko": {
+        "name": "양화진외국인선교사묘원",
+        "intro": "개항기 이후 한국에서 활동한 외국인 선교사와 가족의 묘역이다.",
+        "manager": "100주년기념교회",
+        "hours": "월–토 10:00–17:00, 토요일 일부 시간 예약자만 입장",
+        "fee": "무료",
+        "transport": "2·6호선 합정역 7번 출구에서 양화진길로 들어간다.",
+        "history": "양화진홀 전시는 조선에 도착한 선교사들의 활동과 묘원의 변화를 소개한다.",
+        "route": [
+          "입구에서 방문 수칙을 읽는다.",
+          "묘역의 길을 따라 비석의 기록을 살펴본다.",
+          "예약했다면 양화진홀 안내 시간에 맞춰 이동한다."
+        ],
+        "photo": "묘비 사이 통행로에서만 사진을 찍는다.",
+        "tips": "토요일 오전 10시부터 오후 3시까지는 안내 예약자만 입장한다.",
+        "stay": "합정이나 홍대입구역 주변에 묵으면 마포의 여러 산책 구간을 연결하기 쉽다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "2·6호선 합정역 7번 출구에서 양화진길로 들어간다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "월–토 10:00–17:00, 토요일 일부 시간 예약자만 입장"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "토요일 오전 10시부터 오후 3시까지는 안내 예약자만 입장한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "杨花津外国传教士墓园",
+        "intro": "沿安静的小径阅读来韩传教士及其家人的墓碑铭文。",
+        "manager": "韩国基督教百周年纪念教会",
+        "hours": "周一至周六 10:00–17:00，周六部分时段仅限预约访客",
+        "fee": "免费",
+        "transport": "地铁 2 或 6 号线合井站 7 号口，步行至杨花津街。",
+        "history": "展厅介绍传教士来到朝鲜后的活动以及墓园的演变。",
+        "route": [
+          "到入口先读参访守则。",
+          "沿墓园小径查看碑文。",
+          "预约了讲解就按时前往杨花津展厅。"
+        ],
+        "photo": "按园方要求在墓碑之间的步道上拍照。",
+        "tips": "周六 10:00–15:00 仅接待已预约导览的访客。",
+        "stay": "住合井或弘大入口站附近，便于串联麻浦几段步行行程。",
+        "faq": [
+          [
+            "怎样到达？",
+            "地铁 2 或 6 号线合井站 7 号口，步行至杨花津街。"
+          ],
+          [
+            "什么时候开放？",
+            "周一至周六 10:00–17:00，周六部分时段仅限预约访客"
+          ],
+          [
+            "到访前要留意什么？",
+            "周六 10:00–15:00 仅接待已预约导览的访客。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Yanghwajin Foreign Missionary Cemetery",
+        "intro": "Gravestones trace the lives of foreign missionaries and their families in Korea.",
+        "manager": "100th Anniversary Memorial Church",
+        "hours": "Mon–Sat 10:00–17:00. Reservations required for part of Saturday.",
+        "fee": "Free",
+        "transport": "Take Line 2 or 6 to Hapjeong Exit 7 and walk along Yanghwajin-gil.",
+        "history": "Yanghwajin Hall traces the missionaries’ work in Korea and the cemetery’s changes over time.",
+        "route": [
+          "Read the visitor rules at the entrance.",
+          "Follow the paths and read the inscriptions along the way.",
+          "With a reservation, continue to Yanghwajin Hall for the scheduled visit."
+        ],
+        "photo": "Take photos only from the paths between the gravestones.",
+        "tips": "Saturday access from 10:00 to 15:00 is limited to visitors with tour reservations.",
+        "stay": "Hapjeong or Hongik University Station works as a base for walks across Mapo.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Take Line 2 or 6 to Hapjeong Exit 7 and walk along Yanghwajin-gil."
+          ],
+          [
+            "When can I visit?",
+            "Mon–Sat 10:00–17:00. Reservations required for part of Saturday."
+          ],
+          [
+            "What should I know before going?",
+            "Saturday access from 10:00 to 15:00 is limited to visitors with tour reservations."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "楊花津外国人宣教師墓園",
+        "intro": "韓国で活動した外国人宣教師と家族をしのぶ墓園。",
+        "manager": "韓国キリスト教100周年記念教会",
+        "hours": "月〜土10:00〜17:00。土曜の一部は予約者のみ",
+        "fee": "無料",
+        "transport": "地下鉄2・6号線の合井駅7番出口から楊花津ギルへ。",
+        "history": "楊花津ホールでは、宣教師が朝鮮で行った活動と墓園の変遷を紹介する。",
+        "route": [
+          "入口で見学のルールを読む。",
+          "墓園の通路に沿って碑文を読む。",
+          "予約済みなら指定時刻に楊花津ホールへ向かう。"
+        ],
+        "photo": "撮影は墓石の間の通路から行う。",
+        "tips": "土曜10:00〜15:00はガイド予約者のみ入園可能。",
+        "stay": "合井駅か弘大入口駅周辺なら麻浦の散策を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "地下鉄2・6号線の合井駅7番出口から楊花津ギルへ。"
+          ],
+          [
+            "見学できる時間は？",
+            "月〜土10:00〜17:00。土曜の一部は予約者のみ"
+          ],
+          [
+            "訪問前に確認することは？",
+            "土曜10:00〜15:00はガイド予約者のみ入園可能。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "seonyudo-park",
+    "query": "선유도공원 서울 영등포구 선유로 343",
+    "address": "343 Seonyu-ro, Yeongdeungpo-gu, Seoul",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=175826",
+    "image": "https://mediahub.seoul.go.kr/uploads/mediahub/2023/08/HmqCDGdSKAMWoMpjYLvMezwbKBEnDJBb.jpg",
+    "photoSource": "https://mediahub.seoul.go.kr/archives/2008901",
+    "author": "Seoul Metropolitan Government",
+    "translations": {
+      "ko": {
+        "name": "선유도공원",
+        "intro": "옛 정수장 구조물을 살린 한강 섬의 생태공원이다.",
+        "manager": "서울특별시 서부공원여가센터",
+        "hours": "06:00–24:00",
+        "fee": "무료",
+        "transport": "9호선 선유도역에서 선유교를 건너 공원으로 간다.",
+        "history": "수로와 콘크리트 구조가 남아 있어 정수장으로 쓰이던 공간을 읽을 수 있다.",
+        "route": [
+          "선유교에서 한강을 내려다본다.",
+          "공원에 들어가 옛 정수 시설을 살린 정원을 본다.",
+          "물과 식물이 어우러진 길을 따라 돌아 나온다."
+        ],
+        "photo": "옛 구조물과 식물이 겹치는 지점을 보행로에서 담는다.",
+        "tips": "다리를 건너기 전에 돌아갈 출구 방향을 확인한다.",
+        "stay": "여의도역 일대에 숙소를 잡으면 업무지구 공원과 한강변을 나누어 둘러보기 좋다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "9호선 선유도역에서 선유교를 건너 공원으로 간다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "06:00–24:00"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "다리를 건너기 전에 돌아갈 출구 방향을 확인한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "仙游岛公园",
+        "intro": "汉江岛上的旧净水厂留下了水池、旧构件和一系列生态花园。",
+        "manager": "首尔市西部公园休闲中心",
+        "hours": "06:00–24:00",
+        "fee": "免费",
+        "transport": "地铁 9 号线仙游岛站出站，经仙游桥步行入园。",
+        "history": "沿路能从水渠和混凝土构件辨认旧净水厂的用途。",
+        "route": [
+          "在仙游桥上俯看江面。",
+          "入园后找由净水设施改成的花园。",
+          "沿水池和植物步道回到出口。"
+        ],
+        "photo": "从步道拍下旧构件与植物交叠的角度。",
+        "tips": "过桥前先认清返程出口方向。",
+        "stay": "住汝矣岛站附近，便于把商务区公园和汉江河岸分开游览。",
+        "faq": [
+          [
+            "怎样到达？",
+            "地铁 9 号线仙游岛站出站，经仙游桥步行入园。"
+          ],
+          [
+            "什么时候开放？",
+            "06:00–24:00"
+          ],
+          [
+            "到访前要留意什么？",
+            "过桥前先认清返程出口方向。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Seonyudo Park",
+        "intro": "A former water treatment plant became gardens on a Han River island.",
+        "manager": "Seoul Metropolitan Government, Western Parks and Recreation Centre",
+        "hours": "06:00–24:00",
+        "fee": "Free",
+        "transport": "From Line 9 Seonyudo Station, walk across Seonyugyo Bridge to the park.",
+        "history": "Surviving channels and concrete structures still reveal the island’s former use.",
+        "route": [
+          "Look down at the river from the bridge.",
+          "Enter the park and find the gardens built into the old waterworks.",
+          "Follow the planted paths and pools back towards the exit."
+        ],
+        "photo": "Photograph the old structures and new planting together from the path.",
+        "tips": "Note which exit you want for your return before crossing the bridge.",
+        "stay": "Yeouido Station is a practical base for separate outings to the business district and the riverfront.",
+        "faq": [
+          [
+            "How do I get there?",
+            "From Line 9 Seonyudo Station, walk across Seonyugyo Bridge to the park."
+          ],
+          [
+            "When can I visit?",
+            "06:00–24:00"
+          ],
+          [
+            "What should I know before going?",
+            "Note which exit you want for your return before crossing the bridge."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "仙遊島公園",
+        "intro": "旧浄水場の構造物を生かした漢江の島の生態公園。",
+        "manager": "ソウル特別市 西部公園余暇センター",
+        "hours": "6:00〜24:00",
+        "fee": "無料",
+        "transport": "地下鉄9号線仙遊島駅から仙遊橋を渡る。",
+        "history": "水路やコンクリート構造から、旧浄水場の役割を読み取れる。",
+        "route": [
+          "橋から漢江を見下ろす。",
+          "旧浄水施設を生かした庭園を巡る。",
+          "水辺と植栽の歩道を通って出口へ戻る。"
+        ],
+        "photo": "遊歩道から古い構造物と植物を一緒に写す。",
+        "tips": "橋を渡る前に帰りの出口を確認しておく。",
+        "stay": "汝矣島駅周辺なら業務地区の公園と漢江の水辺を別々に巡りやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "地下鉄9号線仙遊島駅から仙遊橋を渡る。"
+          ],
+          [
+            "見学できる時間は？",
+            "6:00〜24:00"
+          ],
+          [
+            "訪問前に確認することは？",
+            "橋を渡る前に帰りの出口を確認しておく。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "seoul-battleship-park",
+    "query": "서울함공원 서울 마포구 마포나루길 407",
+    "address": "407 Maponaru-gil, Mapo-gu, Seoul",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=14671",
+    "image": "https://tong.visitkorea.or.kr/cms/resource/03/2661503_image2_1.jpg",
+    "photoSource": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=14671",
+    "author": "Korea Tourism Organization",
+    "translations": {
+      "ko": {
+        "name": "서울함공원",
+        "intro": "퇴역 군함과 고속정, 잠수함을 살펴보는 수변 전시다.",
+        "manager": "서울특별시 미래한강본부",
+        "hours": "3–10월 평일 10:00–19:00·주말 20:00까지, 11–2월 10:00–18:00. 월요일·지정일 휴관.",
+        "fee": "성인 3,000원",
+        "transport": "망원한강공원 수변에서 서울함공원 표지를 따른다.",
+        "history": "서울함은 세 전시 선박 가운데 강변에서 한눈에 보기 좋은 큰 선체다.",
+        "route": [
+          "안내센터에서 표를 산다.",
+          "잠수함 전시를 먼저 본다.",
+          "강가에서 서울함 선체를 살펴본다."
+        ],
+        "photo": "강변에서 선체 전체를 담는다.",
+        "tips": "선박 내부는 좁은 계단과 문턱이 있다.",
+        "stay": "합정이나 홍대입구역 주변에 묵으면 마포의 여러 산책 구간을 연결하기 쉽다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "망원한강공원 수변에서 서울함공원 표지를 따른다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "3–10월 평일 10:00–19:00·주말 20:00까지, 11–2월 10:00–18:00. 월요일·지정일 휴관."
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "선박 내부는 좁은 계단과 문턱이 있다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "首尔舰公园",
+        "intro": "河岸展示退役军舰、快艇与潜艇。",
+        "manager": "首尔市未来汉江本部",
+        "hours": "3–10 月工作日 10:00–19:00、周末至 20:00；11–2 月 10:00–18:00。周一及指定日期关闭。",
+        "fee": "成人 3,000 韩元",
+        "transport": "进入望远汉江公园后，沿水岸指示步行至首尔舰公园。",
+        "history": "三艘展船中，首尔舰的船身最大，在岸上容易辨认。",
+        "route": [
+          "到服务中心购票。",
+          "先看潜艇展。",
+          "到水边观察首尔舰船体。"
+        ],
+        "photo": "在岸上拍进完整船身。",
+        "tips": "进船前留意窄梯和高门槛。",
+        "stay": "住合井或弘大入口站附近，便于串联麻浦几段步行行程。",
+        "faq": [
+          [
+            "怎样到达？",
+            "进入望远汉江公园后，沿水岸指示步行至首尔舰公园。"
+          ],
+          [
+            "什么时候开放？",
+            "3–10 月工作日 10:00–19:00、周末至 20:00；11–2 月 10:00–18:00。周一及指定日期关闭。"
+          ],
+          [
+            "到访前要留意什么？",
+            "进船前留意窄梯和高门槛。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Seoul Battleship Park",
+        "intro": "Three retired vessels form a waterfront exhibit: a frigate, a patrol boat and a submarine.",
+        "manager": "Seoul Metropolitan Government, Future Hangang Headquarters",
+        "hours": "Mar–Oct 10:00–19:00 weekdays and 10:00–20:00 weekends. Nov–Feb 10:00–18:00. Closed Mondays and designated holidays.",
+        "fee": "Adults ₩3,000",
+        "transport": "Follow signs on the Mangwon Hangang Park waterfront.",
+        "history": "The largest of the three vessels is Seoul-ham, whose hull is easy to pick out from the bank.",
+        "route": [
+          "Buy a ticket at the visitor centre.",
+          "See the submarine display first.",
+          "Continue to the river for a view of Seoul-ham."
+        ],
+        "photo": "Shoot the full hull from the riverbank.",
+        "tips": "Ship interiors have narrow steps and raised thresholds.",
+        "stay": "Hapjeong or Hongik University Station works as a base for walks across Mapo.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Follow signs on the Mangwon Hangang Park waterfront."
+          ],
+          [
+            "When can I visit?",
+            "Mar–Oct 10:00–19:00 weekdays and 10:00–20:00 weekends. Nov–Feb 10:00–18:00. Closed Mondays and designated holidays."
+          ],
+          [
+            "What should I know before going?",
+            "Ship interiors have narrow steps and raised thresholds."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "ソウル艦公園",
+        "intro": "退役した軍艦、哨戒艇、潜水艦を川辺で見学できる。",
+        "manager": "ソウル特別市 未来漢江本部",
+        "hours": "3〜10月は平日10:00〜19:00、週末は20:00まで。11〜2月は10:00〜18:00。月曜と指定日は休館。",
+        "fee": "大人3,000ウォン",
+        "transport": "望遠漢江公園から川沿いの案内に従う。",
+        "history": "展示船の中で最も大きいソウル艦は、岸から船体全体を見渡しやすい。",
+        "route": [
+          "案内センターで券を買う。",
+          "先に潜水艦の展示を見る。",
+          "川辺でソウル艦の船体を見る。"
+        ],
+        "photo": "岸から船体全体を撮る。",
+        "tips": "船内は階段が狭く、段差がある。",
+        "stay": "合井駅か弘大入口駅周辺なら麻浦の散策を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "望遠漢江公園から川沿いの案内に従う。"
+          ],
+          [
+            "見学できる時間は？",
+            "3〜10月は平日10:00〜19:00、週末は20:00まで。11〜2月は10:00〜18:00。月曜と指定日は休館。"
+          ],
+          [
+            "訪問前に確認することは？",
+            "船内は階段が狭く、段差がある。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "digital-media-city",
+    "query": "디지털미디어시티 서울 마포구 상암동 디지털미디어시티 상암문화광장",
+    "address": "Sangam Culture Square, Mapo-gu, Seoul",
+    "source": "https://english.visitseoul.net/attractions/Digital-Media-City/ENP011142",
+    "image": "https://data.si.re.kr/sites/default/files/photos6/06M05804Dc10000.jpg",
+    "photoSource": "https://data.si.re.kr/photo/06M05804Dc10000",
+    "author": "Seoul Institute",
+    "translations": {
+      "ko": {
+        "name": "디지털미디어시티",
+        "intro": "상암의 방송사 건물과 공개 광장을 연결해 걷는다.",
+        "manager": "서울특별시 상암 DMC 공공 공간",
+        "hours": "야외 상시 개방",
+        "fee": "무료",
+        "transport": "디지털미디어시티역에서 상암문화광장 방향으로 걷는다.",
+        "history": "방송사와 미디어 기업이 모인 업무지구의 보행 공간을 중심으로 둘러볼 수 있다.",
+        "route": [
+          "상암문화광장에 도착한다.",
+          "보행로에서 방송사 건물 외관을 살핀다.",
+          "광장 쪽으로 돌아와 거리 조형물을 본다."
+        ],
+        "photo": "광장 가장자리에서 건물의 윤곽을 담는다.",
+        "tips": "방송사 내부는 각 시설의 출입 규정을 따른다.",
+        "stay": "월드컵경기장역 근처는 상암과 월드컵공원 일정을 함께 잡기 편하다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "디지털미디어시티역에서 상암문화광장 방향으로 걷는다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "야외 상시 개방"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "방송사 내부는 각 시설의 출입 규정을 따른다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "数字媒体城",
+        "intro": "在上岩的广播公司建筑与开放广场之间散步。",
+        "manager": "首尔市上岩数字媒体城公共空间",
+        "hours": "户外全天开放",
+        "fee": "免费",
+        "transport": "从数字媒体城站步行往上岩文化广场。",
+        "history": "这里是传媒办公区，主要看点分布在公共步行空间和广场。",
+        "route": [
+          "先到上岩文化广场。",
+          "沿公共步道看广播公司建筑外观。",
+          "回到广场看看街头雕塑。"
+        ],
+        "photo": "从广场边缘拍建筑轮廓。",
+        "tips": "进入办公楼前看各设施的出入规定。",
+        "stay": "住世界杯体育场站附近，方便把上岩和世界杯公园排在一起。",
+        "faq": [
+          [
+            "怎样到达？",
+            "从数字媒体城站步行往上岩文化广场。"
+          ],
+          [
+            "什么时候开放？",
+            "户外全天开放"
+          ],
+          [
+            "到访前要留意什么？",
+            "进入办公楼前看各设施的出入规定。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Digital Media City",
+        "intro": "Walk the public plazas and broadcaster-lined streets of Sangam.",
+        "manager": "Seoul Metropolitan Government, Sangam DMC public spaces",
+        "hours": "Outdoor areas open at all hours",
+        "fee": "Free",
+        "transport": "Walk from Digital Media City Station towards Sangam Culture Square.",
+        "history": "This is a working media district, so the walk centres on its public streets and squares.",
+        "route": [
+          "Start at the square.",
+          "View the broadcasting buildings from public paths.",
+          "Return to the square for its street sculptures."
+        ],
+        "photo": "Shoot the building outlines from the edge of the square.",
+        "tips": "Broadcasting offices set their own access rules.",
+        "stay": "A base near World Cup Stadium Station works for both Sangam and World Cup Park.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Walk from Digital Media City Station towards Sangam Culture Square."
+          ],
+          [
+            "When can I visit?",
+            "Outdoor areas open at all hours"
+          ],
+          [
+            "What should I know before going?",
+            "Broadcasting offices set their own access rules."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "デジタルメディアシティ",
+        "intro": "上岩の放送局の建物と公開広場をつないで歩く。",
+        "manager": "ソウル特別市 上岩DMCの公共空間",
+        "hours": "屋外は常時開放",
+        "fee": "無料",
+        "transport": "デジタルメディアシティ駅から上岩文化広場へ。",
+        "history": "メディア企業の業務地区なので、公開されている歩道と広場が散策の中心になる。",
+        "route": [
+          "文化広場を起点にする。",
+          "公共歩道から放送局の外観を見る。",
+          "広場側に戻って彫刻を見る。"
+        ],
+        "photo": "広場の端から建物の輪郭を撮る。",
+        "tips": "放送局の中は各施設の入館規則に従う。",
+        "stay": "ワールドカップ競技場駅の近くなら上岩と公園を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "デジタルメディアシティ駅から上岩文化広場へ。"
+          ],
+          [
+            "見学できる時間は？",
+            "屋外は常時開放"
+          ],
+          [
+            "訪問前に確認することは？",
+            "放送局の中は各施設の入館規則に従う。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "korean-film-museum",
+    "query": "한국영화박물관 서울 마포구 월드컵북로 400",
+    "address": "400 World Cup buk-ro, Mapo-gu, Seoul",
+    "source": "https://eng.koreafilm.or.kr/pages/PC_00000104",
+    "image": "https://korean.visitseoul.net/comm/getImage?fileNo=3&fileTy=MEDIA&parentSn=18021&srvcId=MEDIA&thumbTy=L",
+    "photoSource": "https://korean.visitseoul.net/attractions/%EB%94%94%EC%A7%80%ED%84%B8%EB%AF%B8%EB%94%94%EC%96%B4%EC%8B%9C%ED%8B%B0/KOP011142",
+    "author": "Visit Seoul",
+    "translations": {
+      "ko": {
+        "name": "한국영화박물관",
+        "intro": "상암 한국영상자료원에서 한국 영화의 제작과 보존을 살펴본다.",
+        "manager": "한국영상자료원",
+        "hours": "시설 공식 관람 일정 확인",
+        "fee": "무료",
+        "transport": "디지털미디어시티역에서 한국영상자료원 상암 본원으로 간다.",
+        "history": "영상자료원은 영화를 수집·보존하고 상영하는 기관으로, 박물관은 그 자료를 소개하는 공간이다.",
+        "route": [
+          "건물에서 박물관 안내를 찾는다.",
+          "상설 전시에서 영화 자료를 본다.",
+          "상영을 원하면 별도 편성표를 확인한다."
+        ],
+        "photo": "바깥에서 한국영상자료원 표지를 담는다.",
+        "tips": "전시 관람과 영화 상영은 일정이 다르다.",
+        "stay": "월드컵경기장역 근처는 상암과 월드컵공원 일정을 함께 잡기 편하다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "디지털미디어시티역에서 한국영상자료원 상암 본원으로 간다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "시설 공식 관람 일정 확인"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "전시 관람과 영화 상영은 일정이 다르다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "韩国电影博物馆",
+        "intro": "在上岩的韩国影像资料院了解韩国电影制作与保存。",
+        "manager": "韩国影像资料院",
+        "hours": "参观时段见场馆公告",
+        "fee": "免费",
+        "transport": "从数字媒体城站前往韩国影像资料院上岩馆。",
+        "history": "影像资料院收藏、保存和放映电影，博物馆以展览介绍这些资料。",
+        "route": [
+          "入楼后找博物馆标识。",
+          "参观常设展里的电影资料。",
+          "想看电影就另查影院排片。"
+        ],
+        "photo": "在室外拍影像资料院招牌。",
+        "tips": "展览开放与电影放映采用不同日程。",
+        "stay": "住世界杯体育场站附近，方便把上岩和世界杯公园排在一起。",
+        "faq": [
+          [
+            "怎样到达？",
+            "从数字媒体城站前往韩国影像资料院上岩馆。"
+          ],
+          [
+            "什么时候开放？",
+            "参观时段见场馆公告"
+          ],
+          [
+            "到访前要留意什么？",
+            "展览开放与电影放映采用不同日程。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Korean Film Museum",
+        "intro": "Visit the Korean Film Archive in Sangam for exhibits on filmmaking and preservation.",
+        "manager": "Korean Film Archive",
+        "hours": "Check the venue’s visitor schedule",
+        "fee": "Free",
+        "transport": "Head from Digital Media City Station to the Korean Film Archive’s Sangam building.",
+        "history": "The archive collects, preserves and screens films. The museum presents the material through exhibitions.",
+        "route": [
+          "Find the museum signs at the building.",
+          "Browse the film materials in the permanent exhibition.",
+          "Check the screening calendar separately if you want to see a film."
+        ],
+        "photo": "Photograph the Korean Film Archive sign from outside.",
+        "tips": "Exhibitions and screenings follow separate schedules.",
+        "stay": "A base near World Cup Stadium Station works for both Sangam and World Cup Park.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Head from Digital Media City Station to the Korean Film Archive’s Sangam building."
+          ],
+          [
+            "When can I visit?",
+            "Check the venue’s visitor schedule"
+          ],
+          [
+            "What should I know before going?",
+            "Exhibitions and screenings follow separate schedules."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "韓国映画博物館",
+        "intro": "上岩の韓国映像資料院で、韓国映画の制作と保存に触れる。",
+        "manager": "韓国映像資料院",
+        "hours": "施設の見学日程を確認",
+        "fee": "無料",
+        "transport": "デジタルメディアシティ駅から韓国映像資料院上岩本院へ。",
+        "history": "映像資料院は映画を収集・保存・上映し、博物館は資料を展示で紹介する。",
+        "route": [
+          "建物で博物館の案内を探す。",
+          "常設展示で映画資料を見る。",
+          "映画を見るなら上映日程を別に確認する。"
+        ],
+        "photo": "屋外で韓国映像資料院の看板を撮る。",
+        "tips": "展示と上映では日程が異なる。",
+        "stay": "ワールドカップ競技場駅の近くなら上岩と公園を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "デジタルメディアシティ駅から韓国映像資料院上岩本院へ。"
+          ],
+          [
+            "見学できる時間は？",
+            "施設の見学日程を確認"
+          ],
+          [
+            "訪問前に確認することは？",
+            "展示と上映では日程が異なる。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "hongdae-red-road",
+    "query": "홍대 레드로드 서울 마포구 홍대 레드로드 R1",
+    "address": "Hongdae Red Road R1, Mapo-gu, Seoul",
+    "source": "https://english.visitseoul.net/attractions/HONGDAE-R1/ENPidz0r2",
+    "image": "https://t1.daumcdn.net/news/202603/20/segye/20260320094638699ezqu.jpg",
+    "photoSource": "https://v.daum.net/v/20260320094638697",
+    "author": "Segye Ilbo",
+    "translations": {
+      "ko": {
+        "name": "홍대 레드로드",
+        "intro": "마포구가 조성한 문화 거리에서 공연 구역과 골목을 만난다.",
+        "manager": "마포구청",
+        "hours": "야외 상시 개방",
+        "fee": "무료",
+        "transport": "홍대입구역에서 어울마당로의 레드로드 표지를 찾는다.",
+        "history": "거리의 구간 표지를 따라가면 연남동 숲길과 홍대 상점가 사이에서 걷고 싶은 부분을 고르기 쉽다.",
+        "route": [
+          "레드로드 구간 번호를 확인한다.",
+          "보행로를 따라 공연 구역을 지난다.",
+          "상상마당 인근에서 골목으로 접어든다."
+        ],
+        "photo": "거리 표지와 붉은 포장을 함께 담는다.",
+        "tips": "버스킹 구역에서는 관객 뒤로 돌아 통행한다.",
+        "stay": "합정이나 홍대입구역 주변에 묵으면 마포의 여러 산책 구간을 연결하기 쉽다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "홍대입구역에서 어울마당로의 레드로드 표지를 찾는다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "야외 상시 개방"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "버스킹 구역에서는 관객 뒤로 돌아 통행한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "弘大红路",
+        "intro": "沿麻浦区打造的文化街，走过街演区和商铺小巷。",
+        "manager": "麻浦区厅",
+        "hours": "户外全天开放",
+        "fee": "免费",
+        "transport": "从弘大入口站步行往 Eoulmadang-ro 的红路标识。",
+        "history": "沿分段标识走，可以在延南洞绿道与弘大商街之间挑一段逛。",
+        "route": [
+          "先看红路分段编号。",
+          "沿人行道经过表演区。",
+          "走到想象空间一带后转入侧巷。"
+        ],
+        "photo": "把街区标识与红色路面拍进同一张照片。",
+        "tips": "遇到街演从观众后方绕行。",
+        "stay": "住合井或弘大入口站附近，便于串联麻浦几段步行行程。",
+        "faq": [
+          [
+            "怎样到达？",
+            "从弘大入口站步行往 Eoulmadang-ro 的红路标识。"
+          ],
+          [
+            "什么时候开放？",
+            "户外全天开放"
+          ],
+          [
+            "到访前要留意什么？",
+            "遇到街演从观众后方绕行。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Hongdae Red Road",
+        "intro": "Mapo’s cultural street links performance areas and shopping lanes.",
+        "manager": "Mapo District Office",
+        "hours": "Outdoor areas open at all hours",
+        "fee": "Free",
+        "transport": "From Hongik University Station, find the Red Road signs around Eoulmadang-ro.",
+        "history": "The numbered sections let you pick a short leg between the Yeonnam greenway and Hongdae’s shopping streets.",
+        "route": [
+          "Check the section number on the street signs.",
+          "Follow the pedestrian route past the performance areas.",
+          "Turn into a side lane near Sangsangmadang."
+        ],
+        "photo": "Include the street sign and red paving in one frame.",
+        "tips": "Walk behind the audience when passing a busking show.",
+        "stay": "Hapjeong or Hongik University Station works as a base for walks across Mapo.",
+        "faq": [
+          [
+            "How do I get there?",
+            "From Hongik University Station, find the Red Road signs around Eoulmadang-ro."
+          ],
+          [
+            "When can I visit?",
+            "Outdoor areas open at all hours"
+          ],
+          [
+            "What should I know before going?",
+            "Walk behind the audience when passing a busking show."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "弘大レッドロード",
+        "intro": "麻浦区が整備した文化通りで、路上公演エリアと路地を巡る。",
+        "manager": "麻浦区庁",
+        "hours": "屋外は常時開放",
+        "fee": "無料",
+        "transport": "弘大入口駅からオウルマダン路の案内表示を探す。",
+        "history": "区間番号を目印に、延南洞の緑道から弘大の商店街まで歩く範囲を選べる。",
+        "route": [
+          "通りの区間番号を見る。",
+          "歩道を進んで公演エリアを通る。",
+          "サンサンマダン付近で路地に入る。"
+        ],
+        "photo": "案内板と赤い舗装を一枚に収める。",
+        "tips": "路上公演中は観客の後ろを回る。",
+        "stay": "合井駅か弘大入口駅周辺なら麻浦の散策を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "弘大入口駅からオウルマダン路の案内表示を探す。"
+          ],
+          [
+            "見学できる時間は？",
+            "屋外は常時開放"
+          ],
+          [
+            "訪問前に確認することは？",
+            "路上公演中は観客の後ろを回る。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "sangsangmadang-hongdae",
+    "query": "KT&G 상상마당 홍대 서울 마포구 어울마당로 65",
+    "address": "65 Eoulmadang-ro, Mapo-gu, Seoul",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=96076",
+    "image": "https://korean.visitseoul.net/comm/getImage?fileNo=2&fileTy=MEDIA&parentSn=71688&srvcId=MEDIA",
+    "photoSource": "https://korean.visitseoul.net/accessible-seoul/HongdaeCourse/KONp4yp3f",
+    "author": "Visit Seoul",
+    "translations": {
+      "ko": {
+        "name": "KT&G 상상마당 홍대",
+        "intro": "어울마당로의 디자인과 공연이 만나는 문화공간이다.",
+        "manager": "KT&G 상상마당",
+        "hours": "프로그램별 운영시간 확인",
+        "fee": "이용 시설 또는 프로그램별 요금",
+        "transport": "홍대입구역에서 어울마당로 65로 걸어간다.",
+        "history": "공연장과 전시 공간은 같은 건물 안에 있어 관심 있는 프로그램에 맞춰 층을 선택할 수 있다.",
+        "route": [
+          "거리에서 건물 외관을 본다.",
+          "입구에서 층별 프로그램을 확인한다.",
+          "관심 있는 전시 또는 공연을 골라 관람한다."
+        ],
+        "photo": "맞은편 보행로에서 건물 정면을 담는다.",
+        "tips": "공연과 전시는 층별 운영 시간이 다르다.",
+        "stay": "합정이나 홍대입구역 주변에 묵으면 마포의 여러 산책 구간을 연결하기 쉽다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "홍대입구역에서 어울마당로 65로 걸어간다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "프로그램별 운영시간 확인"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "공연과 전시는 층별 운영 시간이 다르다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "KT&G 弘大想象空间",
+        "intro": "在弘大的多层文化空间里看设计、展览与演出。",
+        "manager": "KT&G 想象空间",
+        "hours": "按节目时段开放",
+        "fee": "费用见所选场馆或项目公告",
+        "transport": "从弘大入口站步行至 Eoulmadang-ro 65 号。",
+        "history": "演出和展览共用一栋建筑，按当天感兴趣的活动选择楼层。",
+        "route": [
+          "先在街上看建筑外观。",
+          "进门看各楼层活动。",
+          "按当天日程选看展览或演出。"
+        ],
+        "photo": "从对面人行道拍正立面。",
+        "tips": "不同楼层与节目分别公布时间。",
+        "stay": "住合井或弘大入口站附近，便于串联麻浦几段步行行程。",
+        "faq": [
+          [
+            "怎样到达？",
+            "从弘大入口站步行至 Eoulmadang-ro 65 号。"
+          ],
+          [
+            "什么时候开放？",
+            "按节目时段开放"
+          ],
+          [
+            "到访前要留意什么？",
+            "不同楼层与节目分别公布时间。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "KT&G Sangsangmadang Hongdae",
+        "intro": "This multi-level arts venue brings design, exhibitions and performance to Eoulmadang-ro.",
+        "manager": "KT&G Sangsangmadang",
+        "hours": "Hours follow the programme schedule",
+        "fee": "Check charges for the venue or programme you choose.",
+        "transport": "Walk from Hongik University Station to 65 Eoulmadang-ro.",
+        "history": "Exhibitions and performances share the building, with different programmes on different floors.",
+        "route": [
+          "Look at the building from the street.",
+          "Check the floor-by-floor programme at the entrance.",
+          "Choose an exhibition or performance from the day’s listings."
+        ],
+        "photo": "Frame the facade from the pavement opposite.",
+        "tips": "Check hours for the specific floor or programme you want.",
+        "stay": "Hapjeong or Hongik University Station works as a base for walks across Mapo.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Walk from Hongik University Station to 65 Eoulmadang-ro."
+          ],
+          [
+            "When can I visit?",
+            "Hours follow the programme schedule"
+          ],
+          [
+            "What should I know before going?",
+            "Check hours for the specific floor or programme you want."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "KT&G サンサンマダン弘大",
+        "intro": "デザイン、展示、公演が集まるオウルマダン路の文化施設。",
+        "manager": "KT&G サンサンマダン",
+        "hours": "催しごとの日程に準じる",
+        "fee": "利用する施設や催しの料金を確認",
+        "transport": "弘大入口駅からオウルマダン路65へ。",
+        "history": "公演場と展示室は同じ建物にあり、催しに合わせてフロアを選べる。",
+        "route": [
+          "通りから建物の外観を見る。",
+          "入口でフロア別の催しを確認する。",
+          "当日の展示や公演から選んで見る。"
+        ],
+        "photo": "向かいの歩道から正面を撮る。",
+        "tips": "営業時間はフロアや催しごとに異なる。",
+        "stay": "合井駅か弘大入口駅周辺なら麻浦の散策を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "弘大入口駅からオウルマダン路65へ。"
+          ],
+          [
+            "見学できる時間は？",
+            "催しごとの日程に準じる"
+          ],
+          [
+            "訪問前に確認することは？",
+            "営業時間はフロアや催しごとに異なる。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "war-womens-human-rights-museum",
+    "query": "전쟁과여성인권박물관 서울 마포구 월드컵북로11길 20",
+    "address": "20 World Cup buk-ro 11-gil, Mapo-gu, Seoul",
+    "source": "https://womenandwarmuseum.net/233",
+    "image": "https://m.wisearchitecture.com/web/product/extra/big/201808/ba6125f866c24393b9d46fe8cb681da6.jpg",
+    "photoSource": "https://m.wisearchitecture.com/product/%EC%A0%84%EC%9F%81%EA%B3%BC-%EC%97%AC%EC%84%B1%EC%9D%B8%EA%B6%8C-%EB%B0%95%EB%AC%BC%EA%B4%80/21/",
+    "author": "WISE Architecture",
+    "translations": {
+      "ko": {
+        "name": "전쟁과여성인권박물관",
+        "intro": "일본군 성노예제 피해 생존자의 증언과 인권 활동을 다루는 박물관이다.",
+        "manager": "일본군성노예제 문제해결을 위한 정의기억연대",
+        "hours": "화–토 10:00–18:00, 마지막 입장 17:00",
+        "fee": "관람권 필요",
+        "transport": "홍대입구역 방면에서 월드컵북로11길의 박물관으로 걷는다.",
+        "history": "주택가 골목의 건물 안에서 전시와 추모 동선이 이어진다.",
+        "route": [
+          "골목에서 입구를 찾는다.",
+          "전시장 순서대로 생존자 기록을 살핀다.",
+          "마지막에 추모 공간에 머문다."
+        ],
+        "photo": "외부의 벽돌 입면을 거리에서 본다.",
+        "tips": "전시 내용이 무거우므로 어린이와 함께라면 먼저 주제를 설명한다.",
+        "stay": "합정이나 홍대입구역 주변에 묵으면 마포의 여러 산책 구간을 연결하기 쉽다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "홍대입구역 방면에서 월드컵북로11길의 박물관으로 걷는다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "화–토 10:00–18:00, 마지막 입장 17:00"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "전시 내용이 무거우므로 어린이와 함께라면 먼저 주제를 설명한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "战争与女性人权博物馆",
+        "intro": "展览记录日军性奴役制度受害幸存者的证言及人权行动。",
+        "manager": "韩国正义记忆连带",
+        "hours": "周二至周六 10:00–18:00，17:00 停止入场",
+        "fee": "需购票",
+        "transport": "从弘大入口站方向步行至世界杯北路 11 街。",
+        "history": "建筑位于居民区小巷，室内游览依次连接展览与纪念空间。",
+        "route": [
+          "从街巷找到博物馆入口。",
+          "按展线阅读幸存者记录。",
+          "最后在纪念空间停留片刻。"
+        ],
+        "photo": "从街道看砖墙立面。",
+        "tips": "若带孩子前往，可以先介绍展览主题。",
+        "stay": "住合井或弘大入口站附近，便于串联麻浦几段步行行程。",
+        "faq": [
+          [
+            "怎样到达？",
+            "从弘大入口站方向步行至世界杯北路 11 街。"
+          ],
+          [
+            "什么时候开放？",
+            "周二至周六 10:00–18:00，17:00 停止入场"
+          ],
+          [
+            "到访前要留意什么？",
+            "若带孩子前往，可以先介绍展览主题。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "War and Women’s Human Rights Museum",
+        "intro": "The museum documents survivors of Japanese military sexual slavery and their human rights advocacy.",
+        "manager": "Korean Council for Justice and Remembrance",
+        "hours": "Tue–Sat 10:00–18:00, last entry 17:00",
+        "fee": "Ticket required",
+        "transport": "Walk from the Hongik University Station area to World Cup buk-ro 11-gil.",
+        "history": "The building stands on a residential lane, and its visitor route links exhibition and memorial spaces.",
+        "route": [
+          "Find the entrance on the residential lane.",
+          "Follow the exhibition through survivor testimony.",
+          "Pause at the memorial space at the end."
+        ],
+        "photo": "Look at the brick facade from the street.",
+        "tips": "Introduce the subject in advance if bringing children.",
+        "stay": "Hapjeong or Hongik University Station works as a base for walks across Mapo.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Walk from the Hongik University Station area to World Cup buk-ro 11-gil."
+          ],
+          [
+            "When can I visit?",
+            "Tue–Sat 10:00–18:00, last entry 17:00"
+          ],
+          [
+            "What should I know before going?",
+            "Introduce the subject in advance if bringing children."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "戦争と女性の人権博物館",
+        "intro": "日本軍の性奴隷制の被害を受けた人々の証言と人権活動を伝える。",
+        "manager": "正義記憶連帯",
+        "hours": "火〜土10:00〜18:00、最終入館17:00",
+        "fee": "要入場券",
+        "transport": "弘大入口駅方面からワールドカップ北路11ギルへ歩く。",
+        "history": "住宅街の路地にあり、建物内の見学経路が展示と追悼の空間をつなぐ。",
+        "route": [
+          "路地の入口を探す。",
+          "展示順に生存者の証言を読む。",
+          "最後に追悼空間に立ち寄る。"
+        ],
+        "photo": "通りからレンガの外壁を見る。",
+        "tips": "子どもと訪れるなら、展示のテーマを先に話しておく。",
+        "stay": "合井駅か弘大入口駅周辺なら麻浦の散策を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "弘大入口駅方面からワールドカップ北路11ギルへ歩く。"
+          ],
+          [
+            "見学できる時間は？",
+            "火〜土10:00〜18:00、最終入館17:00"
+          ],
+          [
+            "訪問前に確認することは？",
+            "子どもと訪れるなら、展示のテーマを先に話しておく。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "gongdeok-market",
+    "query": "공덕시장 서울 마포구 공덕시장 만리재로",
+    "address": "Mallijae-ro near Gongdeok Station, Mapo-gu, Seoul",
+    "source": "https://english.visitseoul.net/shopping/Gongdeok-Market/ENP028335",
+    "image": "https://ak-d.tripcdn.com/images/1mi6p324x8x70ijqp38F1.jpg?proc=source%2Ftrip",
+    "photoSource": "https://jp.trip.com/moments/detail/seoul-234-125769198/",
+    "author": "Trip.com",
+    "translations": {
+      "ko": {
+        "name": "공덕시장",
+        "intro": "족발과 전을 파는 골목이 이어지는 시장이다.",
+        "manager": "공덕시장 점포 상인",
+        "hours": "점포별 영업시간 적용",
+        "fee": "입장 무료, 구입비 별도",
+        "transport": "공덕역 5번 출구에서 만리재로 쪽으로 걷는다.",
+        "history": "먹거리 골목 사이로 이동할 때는 시장에서 쓰는 족발과 전 표지판을 찾아보자.",
+        "route": [
+          "시장 간판을 찾는다.",
+          "전 골목의 진열대를 본다.",
+          "족발 골목에서 먹을 곳을 고른다."
+        ],
+        "photo": "입구 간판과 골목을 한 프레임에 담는다.",
+        "tips": "포장과 매장 식사 가격을 각각 확인한다.",
+        "stay": "합정이나 홍대입구역 주변에 묵으면 마포의 여러 산책 구간을 연결하기 쉽다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "공덕역 5번 출구에서 만리재로 쪽으로 걷는다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "점포별 영업시간 적용"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "포장과 매장 식사 가격을 각각 확인한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "孔德市场",
+        "intro": "猪蹄店和韩式煎饼摊在市场小巷内相邻。",
+        "manager": "孔德市场商户",
+        "hours": "营业时间因店而异",
+        "fee": "免费进入，购物另付费",
+        "transport": "从孔德站 5 号口往万里峴路方向步行。",
+        "history": "在小巷之间转弯时，可认准写着 족발（猪蹄）和 전（煎饼）的店牌。",
+        "route": [
+          "先找市场招牌。",
+          "逛煎饼巷看看柜台里的小吃。",
+          "到猪蹄巷选一家店。"
+        ],
+        "photo": "从巷口拍市场招牌和店铺。",
+        "tips": "堂食或外带前分别问价。",
+        "stay": "住合井或弘大入口站附近，便于串联麻浦几段步行行程。",
+        "faq": [
+          [
+            "怎样到达？",
+            "从孔德站 5 号口往万里峴路方向步行。"
+          ],
+          [
+            "什么时候开放？",
+            "营业时间因店而异"
+          ],
+          [
+            "到访前要留意什么？",
+            "堂食或外带前分别问价。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Gongdeok Market",
+        "intro": "Jokbal restaurants and stalls making savoury jeon line adjoining lanes.",
+        "manager": "Gongdeok Market vendors",
+        "hours": "Hours vary by shop",
+        "fee": "Free entry. Shop prices are separate.",
+        "transport": "From Gongdeok Exit 5, walk towards Mallijae-ro.",
+        "history": "Look for the signs 족발 for braised pig’s trotters and 전 for savoury pancakes as you move between lanes.",
+        "route": [
+          "Find the market sign.",
+          "Browse the displays in the jeon alley.",
+          "Pick a place to eat in the jokbal lane."
+        ],
+        "photo": "Frame the market sign and lane from the entrance.",
+        "tips": "Ask about dine-in and takeaway prices separately.",
+        "stay": "Hapjeong or Hongik University Station works as a base for walks across Mapo.",
+        "faq": [
+          [
+            "How do I get there?",
+            "From Gongdeok Exit 5, walk towards Mallijae-ro."
+          ],
+          [
+            "When can I visit?",
+            "Hours vary by shop"
+          ],
+          [
+            "What should I know before going?",
+            "Ask about dine-in and takeaway prices separately."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "孔徳市場",
+        "intro": "豚足の店とチヂミを売る店が並ぶ路地市場。",
+        "manager": "孔徳市場の各店舗",
+        "hours": "店舗により異なる",
+        "fee": "入場無料。買い物は別料金。",
+        "transport": "孔徳駅5番出口から万里峴路方面へ。",
+        "history": "路地では 족발（豚足）と 전（チヂミ）の看板が目印になる。",
+        "route": [
+          "市場の看板を探す。",
+          "チヂミの路地で店先を見る。",
+          "豚足の路地で食事処を選ぶ。"
+        ],
+        "photo": "路地の入口から看板と店並みを撮る。",
+        "tips": "店内と持ち帰りの料金を確認する。",
+        "stay": "合井駅か弘大入口駅周辺なら麻浦の散策を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "孔徳駅5番出口から万里峴路方面へ。"
+          ],
+          [
+            "見学できる時間は？",
+            "店舗により異なる"
+          ],
+          [
+            "訪問前に確認することは？",
+            "店内と持ち帰りの料金を確認する。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "mapo-art-center",
+    "query": "마포아트센터 서울 마포구 대흥로20길 28",
+    "address": "28 Daeheung-ro 20-gil, Mapo-gu, Seoul",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88881",
+    "image": "https://www.konest.com/varimg/photogallery/Article_Photo/2041/big_373306.jpg",
+    "photoSource": "https://www.konest.com/contents/spot_mise_detail.html?id=2173",
+    "author": "KONEST",
+    "translations": {
+      "ko": {
+        "name": "마포아트센터",
+        "intro": "대흥동에서 공연과 전시가 열리는 지역 문화시설이다.",
+        "manager": "마포문화재단",
+        "hours": "프로그램별 운영시간 확인",
+        "fee": "이용 시설 또는 프로그램별 요금",
+        "transport": "대흥역에서 대흥로20길 방면으로 걷는다.",
+        "history": "공연을 보기 전 로비에서 좌석 구역과 입장 문을 알아두면 쉬는 시간에 이동하기 편하다.",
+        "route": [
+          "입구 광장에 도착한다.",
+          "로비에서 공연장과 좌석 안내를 확인한다.",
+          "예매한 프로그램에 맞춰 입장한다."
+        ],
+        "photo": "광장 바깥에서 입구 전체를 찍는다.",
+        "tips": "공연마다 매표와 입장 시각이 다르다.",
+        "stay": "합정이나 홍대입구역 주변에 묵으면 마포의 여러 산책 구간을 연결하기 쉽다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "대흥역에서 대흥로20길 방면으로 걷는다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "프로그램별 운영시간 확인"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "공연마다 매표와 입장 시각이 다르다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "麻浦艺术中心",
+        "intro": "大兴洞的社区文化场馆设有演出和展览空间。",
+        "manager": "麻浦文化财团",
+        "hours": "按节目时段开放",
+        "fee": "费用见所选场馆或项目公告",
+        "transport": "从大兴站沿街往大兴路 20 街步行。",
+        "history": "开演前先认清大厅里的座席区和入场门，中场也更方便找路。",
+        "route": [
+          "先到入口广场。",
+          "在大厅看场地和座席指示。",
+          "按所订节目的时间入场。"
+        ],
+        "photo": "在广场外侧拍下完整入口。",
+        "tips": "不同演出的售票和入场时间分别公布。",
+        "stay": "住合井或弘大入口站附近，便于串联麻浦几段步行行程。",
+        "faq": [
+          [
+            "怎样到达？",
+            "从大兴站沿街往大兴路 20 街步行。"
+          ],
+          [
+            "什么时候开放？",
+            "按节目时段开放"
+          ],
+          [
+            "到访前要留意什么？",
+            "不同演出的售票和入场时间分别公布。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Mapo Art Center",
+        "intro": "A neighbourhood cultural venue in Daeheung hosts performances and exhibitions.",
+        "manager": "Mapo Cultural Foundation",
+        "hours": "Hours follow the programme schedule",
+        "fee": "Check charges for the venue or programme you choose.",
+        "transport": "Walk from Daeheung Station towards Daeheung-ro 20-gil.",
+        "history": "Use the lobby to identify your seating area and entrance before the show so you can find your way back during the interval.",
+        "route": [
+          "Start at the entrance plaza.",
+          "Check the lobby signs for your hall and seat.",
+          "Enter at the time stated for the event you booked."
+        ],
+        "photo": "Photograph the entrance from the far side of the plaza.",
+        "tips": "Ticket and door times depend on the performance.",
+        "stay": "Hapjeong or Hongik University Station works as a base for walks across Mapo.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Walk from Daeheung Station towards Daeheung-ro 20-gil."
+          ],
+          [
+            "When can I visit?",
+            "Hours follow the programme schedule"
+          ],
+          [
+            "What should I know before going?",
+            "Ticket and door times depend on the performance."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "麻浦アートセンター",
+        "intro": "大興洞にある、公演や展示を催す地域文化施設。",
+        "manager": "麻浦文化財団",
+        "hours": "催しごとの日程に準じる",
+        "fee": "利用する施設や催しの料金を確認",
+        "transport": "大興駅から大興路20ギル方面へ歩く。",
+        "history": "開演前にロビーで座席区画と入口を把握すると、休憩後に戻りやすい。",
+        "route": [
+          "入口広場に着く。",
+          "ロビーで会場と座席の案内を見る。",
+          "予約した催しの時刻に合わせて入場する。"
+        ],
+        "photo": "広場の外側から入口全体を撮る。",
+        "tips": "発売と開場の時刻は公演ごとに異なる。",
+        "stay": "合井駅か弘大入口駅周辺なら麻浦の散策を組み合わせやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "大興駅から大興路20ギル方面へ歩く。"
+          ],
+          [
+            "見学できる時間は？",
+            "催しごとの日程に準じる"
+          ],
+          [
+            "訪問前に確認することは？",
+            "発売と開場の時刻は公演ごとに異なる。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "seodaemun-prison-history-hall",
+    "query": "서대문형무소역사관 서울 서대문구 통일로 251 서대문형무소역사관",
+    "address": "251 Tongil-ro, Seodaemun-gu, Seoul",
+    "source": "https://sdm.go.kr/en/eng/03_cultural/cultural_02_02.jsp",
+    "image": "https://korean.visitseoul.net/comm/getImage?fileNo=1&fileTy=MEDIA&parentSn=74619&srvcId=MEDIA",
+    "photoSource": "https://korean.visitseoul.net/",
+    "author": "Visit Seoul",
+    "translations": {
+      "ko": {
+        "name": "서대문형무소역사관",
+        "intro": "붉은 벽돌 수감동에서 일제강점기 독립운동의 기록을 살펴본다.",
+        "manager": "서대문구",
+        "hours": "월요일 휴관, 계절별 관람시간 적용",
+        "fee": "관람권 필요",
+        "transport": "3호선 독립문역 5번 출구를 이용한다.",
+        "history": "전시와 수감동을 함께 보면 당시 구금 시설의 구조를 구체적으로 이해할 수 있다.",
+        "route": [
+          "입구에서 관람권을 구입한다.",
+          "전시관을 거쳐 수감동으로 간다.",
+          "마당에서 건물 배치를 살펴본다."
+        ],
+        "photo": "마당에서 벽돌 건물의 외관을 담는다.",
+        "tips": "서대문독립공원 산책과 역사관 입장은 따로 계획한다.",
+        "stay": "신촌역이나 독립문역 주변에서 서대문의 대학가와 역사 유적을 나누어 방문하기 좋다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "3호선 독립문역 5번 출구를 이용한다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "월요일 휴관, 계절별 관람시간 적용"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "서대문독립공원 산책과 역사관 입장은 따로 계획한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "西大门刑务所历史馆",
+        "intro": "红砖监舍与展览记录日本殖民时期的独立运动。",
+        "manager": "西大门区",
+        "hours": "周一闭馆，参观时段按季节调整",
+        "fee": "需购票",
+        "transport": "地铁 3 号线独立门站 5 号口出站。",
+        "history": "把展览和监舍连起来看，更容易理解当年关押设施的布局。",
+        "route": [
+          "入口购票。",
+          "先看展馆，再进入监舍区。",
+          "回到院内观察建筑的排列。"
+        ],
+        "photo": "从院子拍红砖建筑外观。",
+        "tips": "逛西大门独立公园和进入历史馆可以分开安排。",
+        "stay": "住新村站或独立门站附近，方便分两段走访大学街区与西大门古迹。",
+        "faq": [
+          [
+            "怎样到达？",
+            "地铁 3 号线独立门站 5 号口出站。"
+          ],
+          [
+            "什么时候开放？",
+            "周一闭馆，参观时段按季节调整"
+          ],
+          [
+            "到访前要留意什么？",
+            "逛西大门独立公园和进入历史馆可以分开安排。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Seodaemun Prison History Hall",
+        "intro": "Red-brick cell blocks and exhibits document independence activism under Japanese colonial rule.",
+        "manager": "Seodaemun District",
+        "hours": "Closed Mondays, with seasonal visitor hours",
+        "fee": "Ticket required",
+        "transport": "Use Line 3 Dongnimmun Station, Exit 5.",
+        "history": "Seeing the exhibits and cell blocks together helps put the layout of the prison in context.",
+        "route": [
+          "Buy admission at the entrance.",
+          "Visit the exhibitions before the cell blocks.",
+          "Return to the courtyard to see how the buildings are arranged."
+        ],
+        "photo": "Photograph the brick buildings from the courtyard.",
+        "tips": "Plan the ticketed museum separately from the public park.",
+        "stay": "Stay near Sinchon or Dongnimmun Station to split the university district and historic stops into separate outings.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Use Line 3 Dongnimmun Station, Exit 5."
+          ],
+          [
+            "When can I visit?",
+            "Closed Mondays, with seasonal visitor hours"
+          ],
+          [
+            "What should I know before going?",
+            "Plan the ticketed museum separately from the public park."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "西大門刑務所歴史館",
+        "intro": "赤レンガの獄舎と展示で、日本統治期の独立運動をたどる。",
+        "manager": "西大門区",
+        "hours": "月曜休館。開館時間は季節により異なる",
+        "fee": "要入場券",
+        "transport": "地下鉄3号線独立門駅5番出口から。",
+        "history": "展示と獄舎を続けて見ると、当時の収容施設の造りが分かりやすい。",
+        "route": [
+          "入口で券を買う。",
+          "展示館を見てから獄舎へ進む。",
+          "中庭に戻り建物の配置を見る。"
+        ],
+        "photo": "中庭からレンガ造りの建物を撮る。",
+        "tips": "独立公園の散歩と歴史館の見学は別に時間を取る。",
+        "stay": "新村駅か独立門駅周辺なら大学街と史跡を別々に巡りやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "地下鉄3号線独立門駅5番出口から。"
+          ],
+          [
+            "見学できる時間は？",
+            "月曜休館。開館時間は季節により異なる"
+          ],
+          [
+            "訪問前に確認することは？",
+            "独立公園の散歩と歴史館の見学は別に時間を取る。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "seodaemun-independence-park",
+    "query": "서대문독립공원 서울 서대문구 독립문 서대문독립공원",
+    "address": "Independence Gate, Tongil-ro, Seodaemun-gu, Seoul",
+    "source": "https://www.sdm.go.kr/en/eng/03_cultural/cultural_02_01.jsp",
+    "image": "https://archive.visitseoul.net/upload/encoding/image/2026/06/20682.jpg",
+    "photoSource": "https://archive.visitseoul.net/ko/contents/ARP00fyi1",
+    "author": "Seoul Tourism Archive",
+    "translations": {
+      "ko": {
+        "name": "서대문독립공원",
+        "intro": "독립문과 독립운동 기념 공간을 잇는 야외 공원이다.",
+        "manager": "서대문구",
+        "hours": "야외 상시 개방",
+        "fee": "무료",
+        "transport": "3호선 독립문역에서 독립문 방향으로 나온다.",
+        "history": "공원의 대표 유적인 독립문은 도로와 공원 사이에서 돌의 질감과 아치가 잘 드러난다.",
+        "route": [
+          "문 앞에서 화강암 아치를 본다.",
+          "공원 산책로를 따라 기념 공간으로 간다.",
+          "통일로 쪽으로 돌아 나온다."
+        ],
+        "photo": "정면 보행로에서 독립문의 아치 형태를 담는다.",
+        "tips": "형무소역사관까지 방문할 때는 별도 운영 시간을 확인한다.",
+        "stay": "신촌역이나 독립문역 주변에서 서대문의 대학가와 역사 유적을 나누어 방문하기 좋다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "3호선 독립문역에서 독립문 방향으로 나온다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "야외 상시 개방"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "형무소역사관까지 방문할 때는 별도 운영 시간을 확인한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "西大门独立公园",
+        "intro": "在独立门和纪念空间之间走一段露天步道。",
+        "manager": "西大门区",
+        "hours": "户外全天开放",
+        "fee": "免费",
+        "transport": "乘地铁 3 号线至独立门站，沿独立门指示出站。",
+        "history": "代表遗迹独立门立在公园与道路之间，近看可辨石材纹理和拱形结构。",
+        "route": [
+          "先看花岗岩独立门。",
+          "沿公园步道走到纪念空间。",
+          "往统一路一侧返回。"
+        ],
+        "photo": "从正面步道拍清拱门轮廓。",
+        "tips": "要进刑务所历史馆时另查开放时间。",
+        "stay": "住新村站或独立门站附近，方便分两段走访大学街区与西大门古迹。",
+        "faq": [
+          [
+            "怎样到达？",
+            "乘地铁 3 号线至独立门站，沿独立门指示出站。"
+          ],
+          [
+            "什么时候开放？",
+            "户外全天开放"
+          ],
+          [
+            "到访前要留意什么？",
+            "要进刑务所历史馆时另查开放时间。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Seodaemun Independence Park",
+        "intro": "An outdoor park connects Independence Gate with memorial spaces.",
+        "manager": "Seodaemun District",
+        "hours": "Outdoor areas open at all hours",
+        "fee": "Free",
+        "transport": "Take Line 3 to Dongnimmun and follow signs for Independence Gate.",
+        "history": "The signature monument, Independence Gate, sits between the road and park where you can see its stonework and arch.",
+        "route": [
+          "Start at the granite arch.",
+          "Follow the park path to the memorial area.",
+          "Return towards Tongil-ro."
+        ],
+        "photo": "Frame the stone arch from the frontal walkway.",
+        "tips": "Check separate hours if also visiting the prison museum.",
+        "stay": "Stay near Sinchon or Dongnimmun Station to split the university district and historic stops into separate outings.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Take Line 3 to Dongnimmun and follow signs for Independence Gate."
+          ],
+          [
+            "When can I visit?",
+            "Outdoor areas open at all hours"
+          ],
+          [
+            "What should I know before going?",
+            "Check separate hours if also visiting the prison museum."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "西大門独立公園",
+        "intro": "独立門と記念施設をつなぐ屋外公園。",
+        "manager": "西大門区",
+        "hours": "屋外は常時開放",
+        "fee": "無料",
+        "transport": "地下鉄3号線独立門駅で独立門方面へ。",
+        "history": "公園と道路の間に立つ独立門では、石の質感とアーチが近くから見える。",
+        "route": [
+          "花崗岩のアーチを見る。",
+          "園路に沿って記念エリアへ。",
+          "統一路側に戻る。"
+        ],
+        "photo": "正面の歩道からアーチの形を撮る。",
+        "tips": "刑務所歴史館にも行くなら開館時間を別に確認する。",
+        "stay": "新村駅か独立門駅周辺なら大学街と史跡を別々に巡りやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "地下鉄3号線独立門駅で独立門方面へ。"
+          ],
+          [
+            "見学できる時間は？",
+            "屋外は常時開放"
+          ],
+          [
+            "訪問前に確認することは？",
+            "刑務所歴史館にも行くなら開館時間を別に確認する。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "ansan-jarak-gil",
+    "query": "안산자락길 서울 서대문구 안산자락길 서대문구청 입구",
+    "address": "Ansan Jarak-gil, Seodaemun-gu Office trail access, Seoul",
+    "source": "https://english.seoul.go.kr/green-trails-everywhere-seoul/",
+    "image": "https://static.wixstatic.com/media/0505b9_dd3b7bf547514bf6a57eccf253b46e1a~mv2.jpg/v1/fill/w_980%2Ch_683%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/0505b9_dd3b7bf547514bf6a57eccf253b46e1a~mv2.jpg",
+    "photoSource": "https://www.koreatodo.com/mountain-ansan-jarak-gil-trail",
+    "author": "KoreaToDo",
+    "translations": {
+      "ko": {
+        "name": "안산자락길",
+        "intro": "서대문 안산의 허리를 따라 숲을 걷는 순환 산책로다.",
+        "manager": "서대문구",
+        "hours": "당일 통제 안내에 따름",
+        "fee": "무료",
+        "transport": "서대문구청 쪽 안산자락길 입구를 출발점으로 잡는다.",
+        "history": "산 정상에 오르는 길과 달리 숲이 이어지는 중턱을 중심으로 걷는 경로다.",
+        "route": [
+          "입구 지도에서 갈림길을 확인한다.",
+          "나무 데크를 따라 숲을 걷는다.",
+          "짧게 걸을 때는 같은 입구로 돌아온다."
+        ],
+        "photo": "데크가 숲속으로 굽는 부분을 보행로에서 담는다.",
+        "tips": "정상으로 향하는 갈림길과 순환 데크 표지를 구분한다.",
+        "stay": "신촌역이나 독립문역 주변에서 서대문의 대학가와 역사 유적을 나누어 방문하기 좋다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "서대문구청 쪽 안산자락길 입구를 출발점으로 잡는다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "당일 통제 안내에 따름"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "정상으로 향하는 갈림길과 순환 데크 표지를 구분한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "鞍山山腰步道",
+        "intro": "在西大门鞍山的林中沿山腰走环线。",
+        "manager": "西大门区",
+        "hours": "步道开放以现场通行公告为准",
+        "fee": "免费",
+        "transport": "把西大门区厅一侧的鞍山山腰步道入口设为起点。",
+        "history": "步道围着林木覆盖的山腰展开，主要体验是林中缓行。",
+        "route": [
+          "在入口地图上找岔路。",
+          "沿木栈道穿过树林。",
+          "短线散步可原路回到入口。"
+        ],
+        "photo": "从栈道上拍出林中弯道。",
+        "tips": "留意区分上山支路和环形栈道的指示。",
+        "stay": "住新村站或独立门站附近，方便分两段走访大学街区与西大门古迹。",
+        "faq": [
+          [
+            "怎样到达？",
+            "把西大门区厅一侧的鞍山山腰步道入口设为起点。"
+          ],
+          [
+            "什么时候开放？",
+            "步道开放以现场通行公告为准"
+          ],
+          [
+            "到访前要留意什么？",
+            "留意区分上山支路和环形栈道的指示。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Ansan Jarak-gil",
+        "intro": "A woodland loop follows the hillside of Ansan in Seodaemun.",
+        "manager": "Seodaemun District",
+        "hours": "Path access follows on-site notices",
+        "fee": "Free",
+        "transport": "Use the trail entrance on the Seodaemun-gu Office side.",
+        "history": "The route stays mainly on the wooded hillside and is designed as a forest walk.",
+        "route": [
+          "Check junctions on the entrance map.",
+          "Follow the wooden deck through the trees.",
+          "Return to the same entrance for a shorter walk."
+        ],
+        "photo": "Photograph a curve in the deck from the path.",
+        "tips": "Distinguish the summit signs from the hillside loop signs.",
+        "stay": "Stay near Sinchon or Dongnimmun Station to split the university district and historic stops into separate outings.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Use the trail entrance on the Seodaemun-gu Office side."
+          ],
+          [
+            "When can I visit?",
+            "Path access follows on-site notices"
+          ],
+          [
+            "What should I know before going?",
+            "Distinguish the summit signs from the hillside loop signs."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "鞍山ジャラッキル",
+        "intro": "西大門の鞍山の中腹を巡る森林散策路。",
+        "manager": "西大門区",
+        "hours": "当日の通行案内に従う",
+        "fee": "無料",
+        "transport": "西大門区庁側の登り口を起点にする。",
+        "history": "林の続く中腹を中心に歩く散策路で、森の中をゆっくり進める。",
+        "route": [
+          "入口の地図で分岐を確認する。",
+          "木道をたどって林を歩く。",
+          "短く歩くなら同じ入口へ戻る。"
+        ],
+        "photo": "木道が林の中へ曲がるところを撮る。",
+        "tips": "山頂への分岐と周回路の標識を区別する。",
+        "stay": "新村駅か独立門駅周辺なら大学街と史跡を別々に巡りやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "西大門区庁側の登り口を起点にする。"
+          ],
+          [
+            "見学できる時間は？",
+            "当日の通行案内に従う"
+          ],
+          [
+            "訪問前に確認することは？",
+            "山頂への分岐と周回路の標識を区別する。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "bongwonsa-temple",
+    "query": "봉원사 서울 서대문구 봉원사길 120",
+    "address": "120 Bongwonsa-gil, Seodaemun-gu, Seoul",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=89961",
+    "image": "https://ak-d.tripcdn.com/images/1mi2g2224w227s17k797D.jpg?proc=source%2Ftrip",
+    "photoSource": "https://kr.trip.com/moments/theme/poi-bongwonsa-temple-22847734-temple-900208/",
+    "author": "Trip.com",
+    "translations": {
+      "ko": {
+        "name": "봉원사",
+        "intro": "안산 기슭에 자리한 태고종 사찰로 영산재 전통을 이어 간다.",
+        "manager": "봉원사·한국불교 태고종",
+        "hours": "법회와 행사 일정은 사찰 안내 확인",
+        "fee": "무료",
+        "transport": "신촌 쪽에서 봉원사길을 따라 절 입구로 올라간다.",
+        "history": "사찰은 한국불교 태고종의 중심 사찰로, 전각은 지금도 예불과 의식에 쓰인다.",
+        "route": [
+          "입구에서 법당 방향을 확인한다.",
+          "마당에서 전각의 지붕과 단청을 감상한다.",
+          "참배객을 배려하며 같은 길로 내려온다."
+        ],
+        "photo": "마당에서 처마와 산비탈을 함께 담는다.",
+        "tips": "법회 중에는 전각 입구를 비워 둔다.",
+        "stay": "신촌역이나 독립문역 주변에서 서대문의 대학가와 역사 유적을 나누어 방문하기 좋다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "신촌 쪽에서 봉원사길을 따라 절 입구로 올라간다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "법회와 행사 일정은 사찰 안내 확인"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "법회 중에는 전각 입구를 비워 둔다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "奉元寺",
+        "intro": "鞍山山麓的太古宗寺院延续灵山斋传统。",
+        "manager": "奉元寺、韩国佛教太古宗",
+        "hours": "礼佛和活动时间见寺院公告",
+        "fee": "免费",
+        "transport": "从新村方向沿奉元寺路上行至寺院入口。",
+        "history": "寺院是韩国佛教太古宗的中心寺院，殿堂至今用于礼佛和仪式。",
+        "route": [
+          "进门先认清佛堂方向。",
+          "在院内看屋檐与丹青。",
+          "避开礼佛人群，沿原路下山。"
+        ],
+        "photo": "从院中把屋檐和山坡一起拍下。",
+        "tips": "举行法会时给殿堂门口留出通道。",
+        "stay": "住新村站或独立门站附近，方便分两段走访大学街区与西大门古迹。",
+        "faq": [
+          [
+            "怎样到达？",
+            "从新村方向沿奉元寺路上行至寺院入口。"
+          ],
+          [
+            "什么时候开放？",
+            "礼佛和活动时间见寺院公告"
+          ],
+          [
+            "到访前要留意什么？",
+            "举行法会时给殿堂门口留出通道。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Bongwonsa Temple",
+        "intro": "A Taego Buddhist temple at the foot of Ansan continues the Yeongsanjae ritual tradition.",
+        "manager": "Bongwonsa Temple, Taego Order",
+        "hours": "Check the temple’s service and event schedule",
+        "fee": "Free",
+        "transport": "Approach uphill along Bongwonsa-gil from the Sinchon side.",
+        "history": "The temple is a centre of the Taego order, and the halls are still used for worship and ceremonies.",
+        "route": [
+          "Check the hall layout at the entrance.",
+          "Look at the roofs and painted woodwork from the courtyard.",
+          "Return the same way while giving worshippers space."
+        ],
+        "photo": "Frame the eaves against the hillside from the courtyard.",
+        "tips": "Leave hall entrances clear during ceremonies.",
+        "stay": "Stay near Sinchon or Dongnimmun Station to split the university district and historic stops into separate outings.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Approach uphill along Bongwonsa-gil from the Sinchon side."
+          ],
+          [
+            "When can I visit?",
+            "Check the temple’s service and event schedule"
+          ],
+          [
+            "What should I know before going?",
+            "Leave hall entrances clear during ceremonies."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "奉元寺",
+        "intro": "鞍山の麓にある太古宗の寺院で、霊山斎の伝統を継ぐ。",
+        "manager": "奉元寺・韓国仏教太古宗",
+        "hours": "法要や行事は寺院の案内を確認",
+        "fee": "無料",
+        "transport": "新村方面から奉元寺ギルを上る。",
+        "history": "韓国仏教太古宗の中心寺院で、今も堂宇で礼仏や儀式が行われる。",
+        "route": [
+          "入口で仏堂の位置を確認する。",
+          "境内で屋根と丹青を見る。",
+          "参拝者に配慮して同じ道を下る。"
+        ],
+        "photo": "境内から軒と斜面を一枚に入れる。",
+        "tips": "法要中は堂の入口を空ける。",
+        "stay": "新村駅か独立門駅周辺なら大学街と史跡を別々に巡りやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "新村方面から奉元寺ギルを上る。"
+          ],
+          [
+            "見学できる時間は？",
+            "法要や行事は寺院の案内を確認"
+          ],
+          [
+            "訪問前に確認することは？",
+            "法要中は堂の入口を空ける。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "ewha-campus-complex",
+    "query": "이화캠퍼스복합단지 서울 서대문구 이화여대길 52 ECC",
+    "address": "52 Ewhayeodae-gil, Seodaemun-gu, Seoul",
+    "source": "https://www.ewha.ac.kr/ewhaen/intro/campus-tour.do",
+    "image": "https://myr.ewha.ac.kr/_res/ewha/fashiona/img/main/img-main-banner24.gif.jpg",
+    "photoSource": "https://myr.ewha.ac.kr/fashiona/index.do",
+    "author": "Ewha Womans University",
+    "translations": {
+      "ko": {
+        "name": "이화캠퍼스복합단지",
+        "intro": "지면 아래로 내려가는 통로를 중심으로 유리 입면이 마주 본다.",
+        "manager": "이화여자대학교",
+        "hours": "22:00 이후 방문객 출입 금지",
+        "fee": "무료",
+        "transport": "2호선 이대역에서 정문으로 올라간다.",
+        "history": "길가에서 보면 유리 벽이 드러나고, 위쪽에서는 잔디 지붕이 지형의 일부처럼 이어진다.",
+        "route": [
+          "정문에서 방문 규정을 읽는다.",
+          "허용된 동선에서 ECC의 중앙 계단과 경사로를 본다.",
+          "정문으로 되돌아간다."
+        ],
+        "photo": "학생이 나오지 않게 외관을 담는다.",
+        "tips": "강의실과 연구 공간에는 들어가지 않는다.",
+        "stay": "신촌역이나 독립문역 주변에서 서대문의 대학가와 역사 유적을 나누어 방문하기 좋다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "2호선 이대역에서 정문으로 올라간다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "22:00 이후 방문객 출입 금지"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "강의실과 연구 공간에는 들어가지 않는다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "梨花校园复合园区",
+        "intro": "一道下沉通道把两侧玻璃立面与屋顶草坡连起来。",
+        "manager": "梨花女子大学",
+        "hours": "22:00 后停止访客进入",
+        "fee": "免费",
+        "transport": "地铁 2 号线梨大站出站后步行上坡到正门。",
+        "history": "从通道看得到玻璃墙，从上方看草坡屋顶则与地势接成一体。",
+        "route": [
+          "在正门看访客规定。",
+          "从允许通行的位置观察中央阶梯和坡道。",
+          "沿公共路线回到正门。"
+        ],
+        "photo": "拍建筑时避开学生。",
+        "tips": "教学和研究空间禁止访客进入。",
+        "stay": "住新村站或独立门站附近，方便分两段走访大学街区与西大门古迹。",
+        "faq": [
+          [
+            "怎样到达？",
+            "地铁 2 号线梨大站出站后步行上坡到正门。"
+          ],
+          [
+            "什么时候开放？",
+            "22:00 后停止访客进入"
+          ],
+          [
+            "到访前要留意什么？",
+            "教学和研究空间禁止访客进入。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Ewha Campus Complex",
+        "intro": "A sunken passage separates glass facades beneath sloping lawns.",
+        "manager": "Ewha Womans University",
+        "hours": "Visitors are barred after 22:00",
+        "fee": "Free",
+        "transport": "Walk uphill from Line 2 Ewha Womans University Station to the main gate.",
+        "history": "From the passage the glass walls are prominent, while above, the planted roofs blend into the slope.",
+        "route": [
+          "Read the visitor rules at the gate.",
+          "View the central steps and slopes from permitted areas.",
+          "Return via the public route to the main gate."
+        ],
+        "photo": "Photograph the architecture without including students.",
+        "tips": "Classrooms and research areas are off limits.",
+        "stay": "Stay near Sinchon or Dongnimmun Station to split the university district and historic stops into separate outings.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Walk uphill from Line 2 Ewha Womans University Station to the main gate."
+          ],
+          [
+            "When can I visit?",
+            "Visitors are barred after 22:00"
+          ],
+          [
+            "What should I know before going?",
+            "Classrooms and research areas are off limits."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "梨花キャンパス・コンプレックス",
+        "intro": "地面に切り込んだ通路の両側にガラスの壁面が向かい合う。",
+        "manager": "梨花女子大学校",
+        "hours": "22:00以降は訪問者の入構不可",
+        "fee": "無料",
+        "transport": "地下鉄2号線梨大駅から正門へ坂を上る。",
+        "history": "通路からはガラス壁が見え、上からは芝生の屋根が斜面につながって見える。",
+        "route": [
+          "正門で見学規則を読む。",
+          "許可された場所から中央階段と斜面を見る。",
+          "公開ルートで正門へ戻る。"
+        ],
+        "photo": "学生が写り込まないよう外観を撮る。",
+        "tips": "教室や研究区域には入らない。",
+        "stay": "新村駅か独立門駅周辺なら大学街と史跡を別々に巡りやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "地下鉄2号線梨大駅から正門へ坂を上る。"
+          ],
+          [
+            "見学できる時間は？",
+            "22:00以降は訪問者の入構不可"
+          ],
+          [
+            "訪問前に確認することは？",
+            "教室や研究区域には入らない。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "yeouido-hangang-park",
+    "query": "여의도한강공원 서울 영등포구 여의동로 330",
+    "address": "330 Yeouidong-ro, Yeongdeungpo-gu, Seoul",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=91020",
+    "image": "https://cisac.s3.ap-northeast-2.amazonaws.com/dev/tourism/1710219849_22784d6acf7a19b797d3.jpg",
+    "photoSource": "https://cisacga.komca.or.kr/tips/tourism",
+    "author": "CISAC GA tourism guide",
+    "translations": {
+      "ko": {
+        "name": "여의도한강공원",
+        "intro": "여의나루역에서 바로 이어지는 한강 남쪽 수변 공원이다.",
+        "manager": "서울특별시 미래한강본부",
+        "hours": "야외 상시 개방",
+        "fee": "무료",
+        "transport": "5호선 여의나루역에서 한강공원 표지를 따른다.",
+        "history": "여의도 업무지구에서 강 쪽으로 내려가면 잔디와 긴 수변 보행로가 펼쳐진다.",
+        "route": [
+          "역에서 강 쪽으로 내려간다.",
+          "수변 보행로에서 강을 따라 걷는다.",
+          "잔디 쉼터에서 쉬고 역으로 돌아온다."
+        ],
+        "photo": "수변에서 북쪽 강 건너 풍경을 담는다.",
+        "tips": "축제 날에는 역 출구 통제와 인파를 고려한다.",
+        "stay": "여의도역 일대에 숙소를 잡으면 업무지구 공원과 한강변을 나누어 둘러보기 좋다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "5호선 여의나루역에서 한강공원 표지를 따른다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "야외 상시 개방"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "축제 날에는 역 출구 통제와 인파를 고려한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "汝矣岛汉江公园",
+        "intro": "从汝矣渡口站直接走到汉江南岸草坪和步道。",
+        "manager": "首尔市未来汉江本部",
+        "hours": "户外全天开放",
+        "fee": "免费",
+        "transport": "地铁 5 号线汝矣渡口站沿汉江公园指示出站。",
+        "history": "从汝矣岛商务区下到江边，草地和沿江步道就在眼前。",
+        "route": [
+          "从车站下到江边。",
+          "沿人行步道走一段。",
+          "到草坪休息，再返回车站。"
+        ],
+        "photo": "在南岸拍下江对面的城区。",
+        "tips": "节庆期间先看地铁出入口安排。",
+        "stay": "住汝矣岛站附近，便于把商务区公园和汉江河岸分开游览。",
+        "faq": [
+          [
+            "怎样到达？",
+            "地铁 5 号线汝矣渡口站沿汉江公园指示出站。"
+          ],
+          [
+            "什么时候开放？",
+            "户外全天开放"
+          ],
+          [
+            "到访前要留意什么？",
+            "节庆期间先看地铁出入口安排。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Yeouido Hangang Park",
+        "intro": "Yeouinaru Station opens onto the south-bank lawns and paths of the Han River.",
+        "manager": "Seoul Metropolitan Government, Future Hangang Headquarters",
+        "hours": "Outdoor areas open at all hours",
+        "fee": "Free",
+        "transport": "Take Line 5 to Yeouinaru and follow signs for Hangang Park.",
+        "history": "Below the business district, the bank opens into lawns and a long riverside promenade.",
+        "route": [
+          "Descend from the station to the water.",
+          "Follow the pedestrian path along the river.",
+          "Rest by the lawn and return to the station."
+        ],
+        "photo": "Shoot across the river to the north bank.",
+        "tips": "Check station access arrangements on festival days.",
+        "stay": "Yeouido Station is a practical base for separate outings to the business district and the riverfront.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Take Line 5 to Yeouinaru and follow signs for Hangang Park."
+          ],
+          [
+            "When can I visit?",
+            "Outdoor areas open at all hours"
+          ],
+          [
+            "What should I know before going?",
+            "Check station access arrangements on festival days."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "汝矣島漢江公園",
+        "intro": "汝矣ナル駅から漢江南岸の芝生と歩道へ下りられる。",
+        "manager": "ソウル特別市 未来漢江本部",
+        "hours": "屋外は常時開放",
+        "fee": "無料",
+        "transport": "地下鉄5号線汝矣ナル駅で漢江公園の案内に従う。",
+        "history": "業務地区から川へ下りると、芝生と長い水辺の遊歩道が広がる。",
+        "route": [
+          "駅から川へ下りる。",
+          "川沿いの歩道を歩く。",
+          "芝生で休んで駅に戻る。"
+        ],
+        "photo": "南岸から対岸の景色を撮る。",
+        "tips": "イベント日は駅出入口の規制を確認する。",
+        "stay": "汝矣島駅周辺なら業務地区の公園と漢江の水辺を別々に巡りやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "地下鉄5号線汝矣ナル駅で漢江公園の案内に従う。"
+          ],
+          [
+            "見学できる時間は？",
+            "屋外は常時開放"
+          ],
+          [
+            "訪問前に確認することは？",
+            "イベント日は駅出入口の規制を確認する。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "yeouido-saetgang-ecological-park",
+    "query": "여의도샛강생태공원 서울 영등포구 여의도샛강생태공원 방문자센터",
+    "address": "Yeouido Saetgang Ecological Park Visitor Center, Yeongdeungpo-gu, Seoul",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=80713",
+    "image": "https://filmkorea.ecn.cdn.infralab.net/2/dest/202306/13693.png",
+    "photoSource": "https://filmkorea.or.kr/location/location_view.jsp?id=10228",
+    "author": "Film Korea",
+    "translations": {
+      "ko": {
+        "name": "여의도샛강생태공원",
+        "intro": "여의도 남쪽 샛강에서 물가 식생을 보는 생태 산책이다.",
+        "manager": "서울특별시 미래한강본부",
+        "hours": "당일 통제 안내에 따름",
+        "fee": "무료",
+        "transport": "샛강역에서 여의도샛강생태공원 방문자센터 쪽으로 걷는다.",
+        "history": "강변 잔디공원과 달리 샛강의 작은 물길과 습지 식생을 가까이서 보는 길이다.",
+        "route": [
+          "안내 지도를 본다.",
+          "물길 옆 산책로를 천천히 걷는다.",
+          "지정된 관찰 지점에서 물가를 살핀다."
+        ],
+        "photo": "보행로에서 갈대와 물길을 담는다.",
+        "tips": "비가 온 뒤에는 통제 표지를 먼저 확인한다.",
+        "stay": "여의도역 일대에 숙소를 잡으면 업무지구 공원과 한강변을 나누어 둘러보기 좋다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "샛강역에서 여의도샛강생태공원 방문자센터 쪽으로 걷는다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "당일 통제 안내에 따름"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "비가 온 뒤에는 통제 표지를 먼저 확인한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "汝矣岛细江生态公园",
+        "intro": "在汝矣岛南侧的支汊沿湿地步道观察水岸植物。",
+        "manager": "首尔市未来汉江本部",
+        "hours": "步道开放以现场通行公告为准",
+        "fee": "免费",
+        "transport": "从细江站步行往细江生态公园访客中心。",
+        "history": "沿细江支汊散步，可以近距离观察小水道和湿地植物。",
+        "route": [
+          "先看访客中心的地图。",
+          "沿水道旁步道慢走。",
+          "在指定观察点看湿地。"
+        ],
+        "photo": "从步道把芦苇和水道同框。",
+        "tips": "雨后先看封闭提示。",
+        "stay": "住汝矣岛站附近，便于把商务区公园和汉江河岸分开游览。",
+        "faq": [
+          [
+            "怎样到达？",
+            "从细江站步行往细江生态公园访客中心。"
+          ],
+          [
+            "什么时候开放？",
+            "步道开放以现场通行公告为准"
+          ],
+          [
+            "到访前要留意什么？",
+            "雨后先看封闭提示。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Yeouido Saetgang Ecological Park",
+        "intro": "A wetland walk follows the side channel on Yeouido’s southern edge.",
+        "manager": "Seoul Metropolitan Government, Future Hangang Headquarters",
+        "hours": "Path access follows on-site notices",
+        "fee": "Free",
+        "transport": "From Saetgang Station, walk towards the ecological park visitor centre.",
+        "history": "Along the smaller channel, the draw is seeing wetland plants beside the water at close range.",
+        "route": [
+          "Look at the visitor map.",
+          "Follow the path alongside the channel.",
+          "Observe the wetland from designated points."
+        ],
+        "photo": "Frame reeds and water from the walking path.",
+        "tips": "Check closure signs after rain.",
+        "stay": "Yeouido Station is a practical base for separate outings to the business district and the riverfront.",
+        "faq": [
+          [
+            "How do I get there?",
+            "From Saetgang Station, walk towards the ecological park visitor centre."
+          ],
+          [
+            "When can I visit?",
+            "Path access follows on-site notices"
+          ],
+          [
+            "What should I know before going?",
+            "Check closure signs after rain."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "汝矣島セッカン生態公園",
+        "intro": "汝矣島南側の水路に沿い、水辺の植物を観察する。",
+        "manager": "ソウル特別市 未来漢江本部",
+        "hours": "当日の通行案内に従う",
+        "fee": "無料",
+        "transport": "セッカン駅から生態公園の案内センターへ。",
+        "history": "小さな水路に沿って歩きながら、湿地の植物を間近に観察できる。",
+        "route": [
+          "案内図を見る。",
+          "水路沿いの道をゆっくり歩く。",
+          "指定の観察場所から湿地を見る。"
+        ],
+        "photo": "歩道からヨシと水路を一枚に収める。",
+        "tips": "雨の後は通行止めの表示を確認する。",
+        "stay": "汝矣島駅周辺なら業務地区の公園と漢江の水辺を別々に巡りやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "セッカン駅から生態公園の案内センターへ。"
+          ],
+          [
+            "見学できる時間は？",
+            "当日の通行案内に従う"
+          ],
+          [
+            "訪問前に確認することは？",
+            "雨の後は通行止めの表示を確認する。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "yeouido-park",
+    "query": "여의도공원 서울 영등포구 여의공원로 68",
+    "address": "68 Yeouigongwon-ro, Yeongdeungpo-gu, Seoul",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110577",
+    "image": "https://www.hanchao.com/varimg/photogallery/Article_Photo/19305/big_351247.jpg",
+    "photoSource": "https://www.hanchao.com/contents/spot_map.html?id=20613",
+    "author": "HANCHAO",
+    "translations": {
+      "ko": {
+        "name": "여의도공원",
+        "intro": "옛 여의도광장을 녹지로 바꾼 도심 공원이다.",
+        "manager": "서울특별시 서부공원여가센터",
+        "hours": "야외 상시 개방",
+        "fee": "무료",
+        "transport": "여의도역에서 여의공원로 방면으로 걷는다.",
+        "history": "업무지구 한가운데 있어 녹지 안쪽과 바깥쪽의 빌딩 풍경이 대비된다.",
+        "route": [
+          "공원 입구 안내판을 본다.",
+          "문화의 마당을 지나 정원 구역으로 걷는다.",
+          "숲길을 따라 처음 입구로 돌아온다."
+        ],
+        "photo": "나무 사이로 보이는 도심 건물을 담는다.",
+        "tips": "한강공원으로 이동할 때는 별도 경로를 확인한다.",
+        "stay": "여의도역 일대에 숙소를 잡으면 업무지구 공원과 한강변을 나누어 둘러보기 좋다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "여의도역에서 여의공원로 방면으로 걷는다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "야외 상시 개방"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "한강공원으로 이동할 때는 별도 경로를 확인한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "汝矣岛公园",
+        "intro": "原汝矣岛广场改造为城区内部的绿地与散步道。",
+        "manager": "首尔市西部公园休闲中心",
+        "hours": "户外全天开放",
+        "fee": "免费",
+        "transport": "从汝矣岛站往汝矣公园路步行。",
+        "history": "公园位于办公区中部，步道一侧是绿地，另一侧可见楼群。",
+        "route": [
+          "先看入口总图。",
+          "经文化广场走到花园区。",
+          "沿树荫步道回到入口。"
+        ],
+        "photo": "从树间拍出周围办公楼。",
+        "tips": "要去江边时，另查到汝矣岛汉江公园的路线。",
+        "stay": "住汝矣岛站附近，便于把商务区公园和汉江河岸分开游览。",
+        "faq": [
+          [
+            "怎样到达？",
+            "从汝矣岛站往汝矣公园路步行。"
+          ],
+          [
+            "什么时候开放？",
+            "户外全天开放"
+          ],
+          [
+            "到访前要留意什么？",
+            "要去江边时，另查到汝矣岛汉江公园的路线。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "Yeouido Park",
+        "intro": "The former Yeouido Plaza became an urban green space with paths and gardens.",
+        "manager": "Seoul Metropolitan Government, Western Parks and Recreation Centre",
+        "hours": "Outdoor areas open at all hours",
+        "fee": "Free",
+        "transport": "Walk from Yeouido Station towards Yeouigongwon-ro.",
+        "history": "Set within the business district, the path frames grass and trees against the office skyline.",
+        "route": [
+          "Read the entrance map.",
+          "Pass the cultural plaza and continue to the garden areas.",
+          "Follow a tree-lined path back towards the entrance."
+        ],
+        "photo": "Frame the surrounding towers between trees.",
+        "tips": "Check a separate route if continuing to the riverfront park.",
+        "stay": "Yeouido Station is a practical base for separate outings to the business district and the riverfront.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Walk from Yeouido Station towards Yeouigongwon-ro."
+          ],
+          [
+            "When can I visit?",
+            "Outdoor areas open at all hours"
+          ],
+          [
+            "What should I know before going?",
+            "Check a separate route if continuing to the riverfront park."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "汝矣島公園",
+        "intro": "旧汝矣島広場を緑地と散策路に整備した都心の公園。",
+        "manager": "ソウル特別市 西部公園余暇センター",
+        "hours": "屋外は常時開放",
+        "fee": "無料",
+        "transport": "汝矣島駅から汝矣公園路方面へ。",
+        "history": "業務地区の中央にあり、草地や樹木の先にオフィスビルが見える。",
+        "route": [
+          "入口の案内図を見る。",
+          "文化広場を通って庭園へ進む。",
+          "並木の道を入口へ戻る。"
+        ],
+        "photo": "木立の間から周辺のビルを撮る。",
+        "tips": "漢江公園へ行く場合は川辺への道を別に確認する。",
+        "stay": "汝矣島駅周辺なら業務地区の公園と漢江の水辺を別々に巡りやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "汝矣島駅から汝矣公園路方面へ。"
+          ],
+          [
+            "見学できる時間は？",
+            "屋外は常時開放"
+          ],
+          [
+            "訪問前に確認することは？",
+            "漢江公園へ行く場合は川辺への道を別に確認する。"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "national-assembly-seoul",
+    "query": "국회의사당 서울 영등포구 의사당대로 1 국회의사당",
+    "address": "1 Uisadang-daero, Yeongdeungpo-gu, Seoul",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=111256",
+    "image": "https://images.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt9ccc7b6a32b7581c/67913765ee8f3843feaa4af5/south-korea-parliament-apac-21324.jpg?auto=webp&format=pjpg&quality=75&width=3840",
+    "photoSource": "https://iapp.org/news/a/analyzing-south-korea-s-framework-act-on-the-development-of-ai",
+    "author": "IAPP",
+    "translations": {
+      "ko": {
+        "name": "국회의사당",
+        "intro": "여의도에 있는 대한민국 국회의 본회의장 건물이다.",
+        "manager": "대한민국 국회",
+        "hours": "프로그램별 운영시간 확인",
+        "fee": "공식 관람 무료, 예약 확인",
+        "transport": "9호선 국회의사당역에서 의사당대로로 나온다.",
+        "history": "큰 돔과 열주가 정면의 기준점이라 의사당대로 쪽에서 건물을 쉽게 알아볼 수 있다.",
+        "route": [
+          "역에서 국회 정문 방향으로 간다.",
+          "공개 구역에서 돔과 정면을 본다.",
+          "예약한 경우 지정 접수처로 이동한다."
+        ],
+        "photo": "허용된 외부 구역에서 돔과 열주를 담는다.",
+        "tips": "내부 관람은 공식 예약과 출입 절차를 확인한다.",
+        "stay": "여의도역 일대에 숙소를 잡으면 업무지구 공원과 한강변을 나누어 둘러보기 좋다.",
+        "faq": [
+          [
+            "어떻게 가나요?",
+            "9호선 국회의사당역에서 의사당대로로 나온다."
+          ],
+          [
+            "언제 갈 수 있나요?",
+            "프로그램별 운영시간 확인"
+          ],
+          [
+            "방문 전에 무엇을 챙기면 좋나요?",
+            "내부 관람은 공식 예약과 출입 절차를 확인한다."
+          ]
+        ]
+      },
+      "zh": {
+        "name": "韩国国会议事堂",
+        "intro": "在汝矣岛看韩国国会主楼的圆顶和柱廊。",
+        "manager": "韩国国会",
+        "hours": "按节目时段开放",
+        "fee": "官方参观免费，查看预约规定",
+        "transport": "地铁 9 号线国会议事堂站，出站至议事堂大路。",
+        "history": "从议事堂大路一侧走近时，正面的圆顶和成排立柱是明显地标。",
+        "route": [
+          "从车站往国会正门走。",
+          "从公开区域看圆顶和正立面。",
+          "预约了参观时，到通知指定的接待处。"
+        ],
+        "photo": "在允许拍摄的室外区域把圆顶与柱廊同框。",
+        "tips": "进入内部前查官方预约及出入手续。",
+        "stay": "住汝矣岛站附近，便于把商务区公园和汉江河岸分开游览。",
+        "faq": [
+          [
+            "怎样到达？",
+            "地铁 9 号线国会议事堂站，出站至议事堂大路。"
+          ],
+          [
+            "什么时候开放？",
+            "按节目时段开放"
+          ],
+          [
+            "到访前要留意什么？",
+            "进入内部前查官方预约及出入手续。"
+          ]
+        ]
+      },
+      "en": {
+        "name": "National Assembly Building",
+        "intro": "The domed building in Yeouido houses the legislature’s plenary chamber.",
+        "manager": "National Assembly of the Republic of Korea",
+        "hours": "Hours follow the programme schedule",
+        "fee": "Official visit free. Check reservation rules.",
+        "transport": "Take Line 9 to National Assembly Station and exit towards Uisadang-daero.",
+        "history": "The dome and colonnade make the front of the building easy to recognise from Uisadang-daero.",
+        "route": [
+          "Walk from the station towards the main gate.",
+          "View the dome and facade from public areas.",
+          "If you booked a visit, use the designated reception point."
+        ],
+        "photo": "Frame the dome and colonnade from permitted outdoor areas.",
+        "tips": "Check the official reservation and entry procedure for interior visits.",
+        "stay": "Yeouido Station is a practical base for separate outings to the business district and the riverfront.",
+        "faq": [
+          [
+            "How do I get there?",
+            "Take Line 9 to National Assembly Station and exit towards Uisadang-daero."
+          ],
+          [
+            "When can I visit?",
+            "Hours follow the programme schedule"
+          ],
+          [
+            "What should I know before going?",
+            "Check the official reservation and entry procedure for interior visits."
+          ]
+        ]
+      },
+      "ja": {
+        "name": "国会議事堂",
+        "intro": "汝矣島にある大韓民国国会の本会議場。",
+        "manager": "大韓民国国会",
+        "hours": "催しごとの日程に準じる",
+        "fee": "公式見学は無料。予約要件を確認。",
+        "transport": "地下鉄9号線国会議事堂駅から議事堂大路に出る。",
+        "history": "議事堂大路側からはドームと正面の列柱が分かりやすい目印になる。",
+        "route": [
+          "駅から正門へ向かう。",
+          "公開区域からドームと正面を見る。",
+          "予約済みなら指定の受付へ。"
+        ],
+        "photo": "撮影できる屋外からドームと列柱を収める。",
+        "tips": "内部見学は公式予約と入館手順を確認する。",
+        "stay": "汝矣島駅周辺なら業務地区の公園と漢江の水辺を別々に巡りやすい。",
+        "faq": [
+          [
+            "どうやって行きますか？",
+            "地下鉄9号線国会議事堂駅から議事堂大路に出る。"
+          ],
+          [
+            "見学できる時間は？",
+            "催しごとの日程に準じる"
+          ],
+          [
+            "訪問前に確認することは？",
+            "内部見学は公式予約と入館手順を確認する。"
+          ]
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,129 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getLangFromUrl, languagesList } from '../../../i18n/ui';
+import { guides, nearbyTitles } from '../../../config/nearby';
+
+interface Props {
+  guide: (typeof guides)[number] | null;
+}
+
+export function getStaticPaths() {
+  return languagesList.flatMap((lang) => [
+    { params: { lang, slug: undefined }, props: { guide: null } },
+    ...guides.map((guide) => ({ params: { lang, slug: guide.slug }, props: { guide } })),
+  ]);
+}
+
+const { guide } = Astro.props;
+const lang = getLangFromUrl(Astro.url) as keyof typeof nearbyTitles;
+const nearby = nearbyTitles[lang];
+const home = `/${lang}`;
+const root = `${home}/nearby`;
+const copy = guide?.translations[lang];
+const path = guide ? `nearby/${guide.slug}` : 'nearby';
+const canonical = new URL(`${home}/${path}`, Astro.site).href;
+const map = guide ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(guide.query)}` : '';
+const labels = {
+  ko: { home: '하늘공원', manager: '관리 기관', facts: '기본 정보', address: '주소', hours: '이용 시간', fee: '이용 요금', transport: '가는 길', history: '역사와 볼거리', route: '추천 코스', photo: '사진 촬영', tips: '방문 팁', stay: '숙소 위치', faq: '자주 묻는 질문', map: 'Google 지도에서 길찾기', reviews: '지도에서 방문자 평가 보기', official: '공식 이용 안내' },
+  zh: { home: '天空公园', manager: '管理单位', facts: '基础信息', address: '地址', hours: '开放时间', fee: '门票与费用', transport: '交通方式', history: '历史与看点', route: '游览路线', photo: '拍照机位', tips: '游览须知', stay: '住宿建议', faq: '常见问题', map: '在 Google 地图中导航', reviews: '在地图中查看游客评价', official: '官方游览信息' },
+  en: { home: 'Haneul Park', manager: 'Managed by', facts: 'Visitor information', address: 'Address', hours: 'Hours', fee: 'Admission', transport: 'Getting there', history: 'History and highlights', route: 'Suggested route', photo: 'Photo spots', tips: 'Visiting tips', stay: 'Where to stay', faq: 'Frequently asked questions', map: 'Directions in Google Maps', reviews: 'Read visitor reviews in Maps', official: 'Official visitor information' },
+  ja: { home: 'ハヌル公園', manager: '管理者', facts: '基本情報', address: '所在地', hours: '利用時間', fee: '料金', transport: 'アクセス', history: '歴史と見どころ', route: 'おすすめの順路', photo: '撮影スポット', tips: '見学のポイント', stay: '宿泊エリア', faq: 'よくある質問', map: 'Google マップで経路を調べる', reviews: '地図で口コミを見る', official: '公式の利用案内' },
+}[lang];
+const description = copy?.intro ?? guides.map((item) => item.translations[lang].name).join(' · ');
+const structuredData = guide && copy && {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  '@id': `${canonical}#attraction`,
+  name: copy.name,
+  description,
+  url: canonical,
+  image: guide.image,
+  hasMap: map,
+  sameAs: [guide.source],
+  address: { '@type': 'PostalAddress', streetAddress: guide.address, addressCountry: 'KR' },
+};
+const breadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { name: labels.home, item: new URL(home, Astro.site).href },
+    { name: nearby, item: new URL(root, Astro.site).href },
+    ...(copy ? [{ name: copy.name, item: canonical }] : []),
+  ].map((item, index) => ({ '@type': 'ListItem', position: index + 1, ...item })),
+};
+const heading = 'font-display text-xl sm:text-2xl font-semibold mb-2';
+---
+
+<BaseLayout title={copy ? `${copy.name} | ${nearby} · ${labels.home}` : `${nearby} | ${labels.home}`} description={description} path={path} pageImage={guide?.image} pageImageAlt={copy?.name} usesMainAttraction={false}>
+  {structuredData && <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(structuredData)}></script>}
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumb)}></script>
+  <section class="section-padding" style="background: var(--bg-secondary); color: var(--text-primary);">
+    <div class="max-w-3xl mx-auto px-4">
+      <nav class="text-sm mb-5" style="color: var(--accent);">
+        <a href={home}>{labels.home}</a>
+        {copy && <span> / <a href={root}>{nearby}</a></span>}
+      </nav>
+      <h1 class="font-display text-3xl sm:text-5xl font-bold mb-3">{copy?.name ?? nearby}</h1>
+      {guide && copy && (
+        <>
+          <p class="text-lg mb-3">{copy.intro}</p>
+          <p class="mb-3">{copy.hours}</p>
+          <a class="inline-block underline mb-6" style="color: var(--accent);" href={map}>{labels.map}</a>
+          <figure class="mb-8">
+            <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={guide.image} alt={copy.name} decoding="async" />
+            <figcaption class="text-sm mt-2" style="color: var(--text-secondary);">
+              <a class="underline" href={guide.photoSource ?? `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(guide.photoFile ?? '')}`}>
+                {guide.author}{!guide.photoSource && ' · Wikimedia Commons'}
+              </a>
+              {guide.license && <>{' · '}<a class="underline" href={guide.license}>{guide.licenseLabel ?? (guide.license.includes('/by-sa/') ? 'CC BY-SA 4.0' : 'CC BY 2.0 KR')}</a></>}
+            </figcaption>
+          </figure>
+          <div class="space-y-8">
+            <section><h2 class={heading}>{labels.manager}</h2><p>{copy.manager}</p></section>
+            <section class="rounded-2xl p-5 border" style="background: var(--card-bg); border-color: var(--border-color);">
+              <h2 class={heading}>{labels.facts}</h2>
+              <dl class="space-y-2">
+                {[[labels.address, guide.address], [labels.hours, copy.hours], [labels.fee, copy.fee]].map(([key, value]) => (
+                  <div><dt class="font-semibold">{key}</dt><dd>{value}</dd></div>
+                ))}
+              </dl>
+            </section>
+            <section><h2 class={heading}>{labels.transport}</h2><p>{copy.transport}</p></section>
+            <section><h2 class={heading}>{labels.history}</h2><p>{copy.history}</p></section>
+            <section>
+              <h2 class={heading}>{labels.route}</h2>
+              <ol class="list-decimal pl-6 space-y-2">{copy.route.map((step) => <li>{step}</li>)}</ol>
+            </section>
+            {[[labels.tips, copy.tips], [labels.photo, copy.photo], [labels.stay, copy.stay]].map(([title, body]) => (
+              <section><h2 class={heading}>{title}</h2><p>{body}</p></section>
+            ))}
+            <section>
+              <h2 class={heading}>{labels.faq}</h2>
+              {copy.faq.map(([question, answer]) => (
+                <details class="mb-3"><summary class="cursor-pointer font-semibold">{question}</summary><p class="mt-1">{answer}</p></details>
+              ))}
+            </section>
+            <div class="flex flex-wrap gap-4" style="color: var(--accent);">
+              <a class="underline" href={guide.source}>{labels.official}</a>
+              <a class="underline" href={map}>{labels.reviews}</a>
+            </div>
+          </div>
+        </>
+      )}
+      <section class="mt-8">
+        {guide && <h2 class={heading}>{nearby}</h2>}
+        <ul class="grid sm:grid-cols-2 gap-4">
+          {guides.filter((item) => item.slug !== guide?.slug).map((item) => (
+            <li class="rounded-2xl border p-4" style="background: var(--card-bg); border-color: var(--border-color);">
+              <a class="block" href={`${root}/${item.slug}`}>
+                <img class="rounded-xl w-full aspect-video object-cover mb-3" src={item.image} alt="" loading="lazy" />
+                <span class="font-semibold underline" style="color: var(--accent);">{item.translations[lang].name}</span>
+                <p class="mt-1">{item.translations[lang].intro}</p>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+  </section>
+</BaseLayout>

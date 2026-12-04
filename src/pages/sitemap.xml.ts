@@ -2,8 +2,11 @@ import type { APIRoute } from 'astro';
 import { languagesList } from '../i18n/ui';
 import { attraction } from '../config/attraction';
 
+import { guides } from '../config/nearby';
+
 const base = attraction.siteUrl;
-const ROUTES = ['', 'seoul-silver-grass-festival-2026'] as const;
+const ROUTES = ['', 'seoul-silver-grass-festival-2026', 'nearby',
+  ...guides.map(({ slug }) => `nearby/${slug}`)];
 // Functional pages (privacy/terms/cookie) are noindex and excluded from the sitemap.
 // The festival page exists only for en/ko, so its hreflang set is limited accordingly.
 const ROUTE_LANGS: Record<string, readonly string[]> = {
