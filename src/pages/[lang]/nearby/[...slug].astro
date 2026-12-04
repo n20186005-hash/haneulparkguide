@@ -72,8 +72,10 @@ const heading = 'font-display text-xl sm:text-2xl font-semibold mb-2';
           <figure class="mb-8">
             <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={guide.image} alt={copy.name} decoding="async" />
             <figcaption class="text-sm mt-2" style="color: var(--text-secondary);">
-              <a class="underline" href={`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(guide.photoFile)}`}>{guide.author} · Wikimedia Commons</a>
-              {' · '}<a class="underline" href={guide.license}>{guide.license.includes('/by-sa/') ? 'CC BY-SA 4.0' : 'CC BY 2.0 KR'}</a>
+              <a class="underline" href={guide.photoSource ?? `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(guide.photoFile ?? '')}`}>
+                {guide.author}{!guide.photoSource && ' · Wikimedia Commons'}
+              </a>
+              {guide.license && <>{' · '}<a class="underline" href={guide.license}>{guide.licenseLabel ?? (guide.license.includes('/by-sa/') ? 'CC BY-SA 4.0' : 'CC BY 2.0 KR')}</a></>}
             </figcaption>
           </figure>
           <div class="space-y-8">
