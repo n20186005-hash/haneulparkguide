@@ -2,6 +2,8 @@
 import { getI18n, getLangFromUrl } from '../i18n/ui';
 const { messages } = getI18n(Astro.url);
 const lang = getLangFromUrl(Astro.url);
+import { nearbyTitles } from '../config/nearby';
+const nearbyTitle = nearbyTitles[lang as keyof typeof nearbyTitles];
 const n = messages.nearbyDayTrip;
 const stops = n?.stops ?? [];
 const tips = n?.tips ?? [];
@@ -16,6 +18,10 @@ const tips = n?.tips ?? [];
         )}
         <h2 class="font-display text-3xl sm:text-4xl font-semibold mb-3" style="color: var(--text-primary);">{n.title}</h2>
         <p class="text-base sm:text-lg leading-relaxed" style="color: var(--text-secondary);">{n.subtitle}</p>
+      </div>
+
+      <div class="text-center mb-6">
+        <a href={`/${lang}/nearby`} class="font-semibold underline" style="color: var(--accent);">{nearbyTitle} →</a>
       </div>
 
       {/* One-day route steps */}
