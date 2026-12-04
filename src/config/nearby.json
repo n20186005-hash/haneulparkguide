@@ -37,8 +37,13 @@
           [
             "투어는 얼마나 걸리나요?",
             "공식 투어는 약 한 시간이다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "예약 없이 들를 때는 광장에서 지붕을 보고 평화의공원으로 이동한다."
           ]
-        ]
+        ],
+        "observation": "광장에서 지붕을 받치는 구조와 아래 출입구의 간격을 보면 경기일 관중 동선의 규모를 가늠할 수 있다."
       },
       "zh": {
         "name": "首尔世界杯体育场",
@@ -68,8 +73,13 @@
           [
             "导览需要多久？",
             "官方导览约一小时。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "没有导览预约时，把时间留给广场和屋顶外观，再去和平公园。"
           ]
-        ]
+        ],
+        "observation": "从广场看屋顶支撑与下方一排入口，可以看出场馆怎样把大量观众分流到不同入口。"
       },
       "en": {
         "name": "Seoul World Cup Stadium",
@@ -99,8 +109,13 @@
           [
             "How long is the tour?",
             "Allow about an hour for the official tour."
+          ],
+          [
+            "How should I plan a short stop?",
+            "Without a tour booking, make the plaza and roofline your stop before continuing to Peace Park."
           ]
-        ]
+        ],
+        "observation": "From the plaza, look from the roof supports down to the entrances. Their spacing gives a sense of how spectators enter from different parts of the concourse."
       },
       "ja": {
         "name": "ソウルワールドカップ競技場",
@@ -130,9 +145,20 @@
           [
             "見学ツアーは何分かかりますか？",
             "公式ツアーは約1時間です。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "ツアー予約がなければ、広場と屋根の外観を見て平和の公園へ向かう。"
           ]
-        ]
+        ],
+        "observation": "広場から屋根の支持構造とその下の入口の間隔を見ると、観客がどのように分かれて入場するかが分かる。"
       }
+    },
+    "pairedGuide": "peace-park",
+    "leadPhoto": {
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Seoul-Worldcupstadium.jpg/500px-Seoul-Worldcupstadium.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Seoul-Worldcupstadium.jpg",
+      "credit": "Yanikor"
     }
   },
   {
@@ -173,8 +199,13 @@
           [
             "입장료가 있나요?",
             "공원과 탱크 입장료는 무료다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "전시 시간이 맞지 않으면 입구 광장과 T1의 외관부터 본다."
           ]
-        ]
+        ],
+        "observation": "유리로 감싼 T1과 철제 벽을 드러낸 T4를 차례로 보면, 같은 저장 시설을 서로 다른 전시 공간으로 고친 방식이 보인다."
       },
       "zh": {
         "name": "文化储备基地",
@@ -204,8 +235,13 @@
           [
             "入园收费吗？",
             "园区与储罐免费开放。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "碰不上展览时间，就先看入口广场和 T1 的外立面。"
           ]
-        ]
+        ],
+        "observation": "在 T1 看玻璃展厅与岩壁的接缝，再去 T4 看保留下来的钢制罐壁。两座罐体展示了不同的改造做法。"
       },
       "en": {
         "name": "Oil Tank Culture Park",
@@ -235,8 +271,13 @@
           [
             "Is admission free?",
             "There is no admission charge for the park or tanks."
+          ],
+          [
+            "How should I plan a short stop?",
+            "If the galleries are closed, start with the entrance plaza and T1’s exterior."
           ]
-        ]
+        ],
+        "observation": "T1 places a glass enclosure against the rock face, while T4 retains the steel shell. Seeing them in sequence shows two different ways of reusing a tank."
       },
       "ja": {
         "name": "文化備蓄基地",
@@ -266,10 +307,16 @@
           [
             "入場料はかかりますか？",
             "公園とタンクの入場は無料です。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "展示室が閉まっていれば、入口広場とT1の外観を先に見る。"
           ]
-        ]
+        ],
+        "observation": "T1ではガラスの展示室と岩肌の境目、T4では残された鋼製のタンク壁を見る。同じ貯蔵施設でも再生方法が異なる。"
       }
-    }
+    },
+    "pairedGuide": "seoul-world-cup-stadium"
   },
   {
     "slug": "peace-park",
@@ -308,8 +355,13 @@
           [
             "실내에서 볼 곳이 있나요?",
             "공원 안에 서울에너지드림센터가 있다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "언덕을 오르기 어려운 날에는 잔디광장과 연못 데크 구간만 골라도 좋다."
           ]
-        ]
+        ],
+        "observation": "잔디광장에서 난지연못 데크 쪽으로 걸으면 열린 평지와 물가의 가까운 풍경이 번갈아 나타난다."
       },
       "zh": {
         "name": "和平公园",
@@ -339,8 +391,13 @@
           [
             "附近有室内展馆吗？",
             "园内设有首尔能源梦想中心。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "当天不想爬坡，可以把游览范围缩到草坪广场和池边平台。"
           ]
-        ]
+        ],
+        "observation": "从草坪广场走到兰芝池木平台，留意开阔草地怎样过渡到贴近水面的步行空间。"
       },
       "en": {
         "name": "Peace Park",
@@ -370,8 +427,13 @@
           [
             "Is there an indoor stop nearby?",
             "The Seoul Energy Dream Center is inside the park."
+          ],
+          [
+            "How should I plan a short stop?",
+            "For a day without hills, keep the walk to the lawn plaza and pond deck."
           ]
-        ]
+        ],
+        "observation": "Walk from the broad lawn to the pond deck to see how the park changes from open ground to a path close to the water."
       },
       "ja": {
         "name": "平和の公園",
@@ -401,10 +463,16 @@
           [
             "近くに屋内施設はありますか？",
             "公園内にソウルエネルギードリームセンターがあります。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "坂を避けたい日は芝生広場と池のデッキに絞る。"
           ]
-        ]
+        ],
+        "observation": "芝生広場から蘭芝池のデッキへ歩くと、開けた空間から水面に近い園路へ景色が変わる。"
       }
-    }
+    },
+    "pairedGuide": "seoul-energy-dream-center"
   },
   {
     "slug": "seoul-energy-dream-center",
@@ -443,8 +511,13 @@
           [
             "상업 촬영이 가능한가요?",
             "전시관에서 상업 촬영은 할 수 없다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "체험 예약이 없다면 자유 관람을 중심으로 시간을 잡고 공원 산책을 곁들인다."
           ]
-        ]
+        ],
+        "observation": "흰 외벽만 보고 지나가지 말고 경사진 유리면까지 돌아보자. 건물 자체가 전시의 출발점이다."
       },
       "zh": {
         "name": "首尔能源梦想中心",
@@ -474,8 +547,13 @@
           [
             "室内可以商拍吗？",
             "展馆内禁止商业拍摄。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "未预约体验时，可以自助看展，再加一段和平公园散步。"
           ]
-        ]
+        ],
+        "observation": "进馆前绕到能同时看到斜玻璃面和白色外墙的位置，再到展厅对照建筑节能的介绍。"
       },
       "en": {
         "name": "Seoul Energy Dream Center",
@@ -505,8 +583,13 @@
           [
             "Can I shoot commercially inside?",
             "Commercial photography is prohibited in the exhibition hall."
+          ],
+          [
+            "How should I plan a short stop?",
+            "With no workshop booking, plan a self-guided visit and leave time for the park outside."
           ]
-        ]
+        ],
+        "observation": "Before entering, take a look at the angled glazing beside the white facade, then connect the building you just saw with the energy exhibits inside."
       },
       "ja": {
         "name": "ソウルエネルギードリームセンター",
@@ -536,10 +619,16 @@
           [
             "館内で商業撮影はできますか？",
             "展示室内での商業撮影は禁止されています。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "体験予約がなければ自由見学を中心にして、公園散策を加える。"
           ]
-        ]
+        ],
+        "observation": "入館前に傾斜したガラス面と白い外壁が見える位置へ。中の省エネルギー展示と実際の建物を見比べられる。"
       }
-    }
+    },
+    "pairedGuide": "peace-park"
   },
   {
     "slug": "noeul-park",
@@ -578,8 +667,13 @@
           [
             "하늘공원과 같은 곳인가요?",
             "월드컵공원 안에 있지만 입구가 다른 별도 공원이다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "일몰이 목적이라면 오르는 시간보다 하산 시간부터 계산한다."
           ]
-        ]
+        ],
+        "observation": "조각이 놓인 잔디밭과 서쪽 전망 데크를 이어 걸으면 같은 언덕에서 조형물과 열린 수평선을 모두 볼 수 있다."
       },
       "zh": {
         "name": "日落公园",
@@ -609,8 +703,13 @@
           [
             "和天空公园是同一个入口吗？",
             "两者同属世界杯公园，各有入口。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "专程看日落时，先倒推下山所需的时间，再安排上山。"
           ]
-        ]
+        ],
+        "observation": "先走雕塑草坪，再到西侧观景台。草坡适合近看雕塑，平台适合远望地平线。"
       },
       "en": {
         "name": "Noeul Park",
@@ -640,8 +739,13 @@
           [
             "Is the entrance shared with Haneul Park?",
             "They are separate parks within World Cup Park and have separate entrances."
+          ],
+          [
+            "How should I plan a short stop?",
+            "For sunset, work backwards from the descent and park closing time."
           ]
-        ]
+        ],
+        "observation": "Link the sculpture lawn with the west-facing deck. The lawn is for looking closely at individual pieces and the deck opens out to the horizon."
       },
       "ja": {
         "name": "ノウル公園",
@@ -671,10 +775,16 @@
           [
             "ハヌル公園と入口は同じですか？",
             "ワールドカップ公園内の別々の公園で、入口も異なります。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "夕日が目当てなら、下山と閉園の時刻から逆算する。"
           ]
-        ]
+        ],
+        "observation": "彫刻の芝生を先に歩き、西向きのデッキへ。芝生では作品を近くから、デッキでは地平線を遠くまで見渡せる。"
       }
-    }
+    },
+    "pairedGuide": "nanjicheon-park"
   },
   {
     "slug": "nanji-hangang-park",
@@ -714,8 +824,13 @@
           [
             "버스로 갈 수 있나요?",
             "서울 9707번이 난지한강공원에 정차한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "짧은 방문이라면 강변 산책과 습지 구간 중 하나를 먼저 고른다."
           ]
-        ]
+        ],
+        "observation": "연결교에서 내려온 뒤 강변 보행로와 생태습지 보행교를 비교하면 물가를 가까이 보는 방식이 달라진다."
       },
       "zh": {
         "name": "兰芝汉江公园",
@@ -745,8 +860,13 @@
           [
             "可以乘公交到达吗？",
             "首尔 9707 路停靠兰芝汉江公园站。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "时间紧时，先在沿江线和湿地线之中选一段。"
           ]
-        ]
+        ],
+        "observation": "从连接桥下到河岸后，可对照开阔的沿江步道与湿地栈桥。前者看江面，后者看岸边植被。"
       },
       "en": {
         "name": "Nanji Hangang Park",
@@ -776,8 +896,13 @@
           [
             "Can I get there by bus?",
             "Seoul bus 9707 stops at Nanji Hangang Park."
+          ],
+          [
+            "How should I plan a short stop?",
+            "For a short visit, choose either the riverside section or the wetland section first."
           ]
-        ]
+        ],
+        "observation": "Compare the open riverside path with the wetland footbridge. The first takes in the river and the second gets you closer to waterside plants."
       },
       "ja": {
         "name": "蘭芝漢江公園",
@@ -807,9 +932,20 @@
           [
             "バスで行けますか？",
             "ソウル広域バス9707番が蘭芝漢江公園に停車します。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "短時間なら川沿いと湿地のどちらか一方を先に選ぶ。"
           ]
-        ]
+        ],
+        "observation": "広い川沿いの歩道と湿地の歩道橋を比べる。前者は川を見渡し、後者は水辺の植生を近くで見られる。"
       }
+    },
+    "pairedGuide": "noeul-park",
+    "leadPhoto": {
+      "image": "https://stat.ameba.jp/user_images/20241112/11/koreaarex/a1/7e/j/o3000200015509073232.jpg",
+      "source": "https://ameblo.jp/koreaarex/entry-12874721771.html",
+      "credit": "AREX"
     }
   },
   {
@@ -849,8 +985,13 @@
           [
             "시장에 입장료가 있나요?",
             "입장 자체는 무료다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "바로 식사하려면 첫 바퀴에서 앉을 수 있는 점포를 찾고, 한강으로 갈 때는 포장을 고른다."
           ]
-        ]
+        ],
+        "observation": "입구 간판 아래에서 골목을 바라보면 생활 식재료 가게와 즉석 먹거리 매대가 같은 통로를 쓰는 구조가 보인다."
       },
       "zh": {
         "name": "望远市场",
@@ -880,8 +1021,13 @@
           [
             "逛市场要门票吗？",
             "市场免费进入。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "想现场吃就先找有座位的店，准备去汉江则优先挑适合外带的食物。"
           ]
-        ]
+        ],
+        "observation": "从市场招牌下向里看，生鲜、熟食和小吃摊共用一条通道，沿路走一遍再决定买什么更容易。"
       },
       "en": {
         "name": "Mangwon Market",
@@ -911,8 +1057,13 @@
           [
             "Do I need a ticket?",
             "There is no admission charge."
+          ],
+          [
+            "How should I plan a short stop?",
+            "Look for seating on your first pass if eating at the market, or choose takeaway if you are headed to the river."
           ]
-        ]
+        ],
+        "observation": "Look down the aisle from the entrance sign to see produce shops and takeaway counters sharing the same lane. Make a first pass before choosing what to eat."
       },
       "ja": {
         "name": "望遠市場",
@@ -942,10 +1093,16 @@
           [
             "入場券は必要ですか？",
             "市場への入場は無料です。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "市場で食べるなら先に席のある店を探し、川へ行くなら持ち帰りを選ぶ。"
           ]
-        ]
+        ],
+        "observation": "入口の看板の下から通路を見ると、食材店と持ち帰りの店が同じ路地に並ぶ。先に一度歩いてから選ぶとよい。"
       }
-    }
+    },
+    "pairedGuide": "mangwon-hangang-park"
   },
   {
     "slug": "gyeongui-line-forest-park",
@@ -986,8 +1143,13 @@
           [
             "연트럴파크가 같은 이름인가요?",
             "연트럴파크는 경의선숲길의 연남동 구간을 가리킨다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "짧게 걷는다면 연남동 쪽 출발점으로 되돌아오는 왕복 코스가 단순하다."
           ]
-        ]
+        ],
+        "observation": "연남동에서는 공원의 긴 직선과 옆으로 갈라지는 골목을 함께 보자. 옛 철도 부지의 형태가 동네 보행로에 남아 있다."
       },
       "zh": {
         "name": "京义线林道",
@@ -1017,8 +1179,13 @@
           [
             "延南中央公园是同一个地方吗？",
             "Yeontral Park 指京义线林道的延南洞段。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "想短走就从延南洞入口出发并原路返回，省去重新找落脚点。"
           ]
-        ]
+        ],
+        "observation": "延南洞段可观察长直绿道与两侧小巷的交接，原来的铁路走向仍能从步道形状读出来。"
       },
       "en": {
         "name": "Gyeongui Line Forest Park",
@@ -1048,8 +1215,13 @@
           [
             "Is Yeontral Park the same place?",
             "Yeontral Park is the Yeonnam-dong section of Gyeongui Line Forest Park."
+          ],
+          [
+            "How should I plan a short stop?",
+            "For a short outing, walk out and back from the Yeonnam entrance so you finish near the same station."
           ]
-        ]
+        ],
+        "observation": "In Yeonnam, notice the long straight corridor and the lanes that branch off it. The shape of the former rail alignment remains visible in the walking route."
       },
       "ja": {
         "name": "京義線森の道",
@@ -1079,9 +1251,20 @@
           [
             "ヨントラルパークと同じですか？",
             "ヨントラルパークは京義線森の道の延南洞区間です。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "短時間なら延南洞の入口から往復すると、同じ駅へ戻りやすい。"
           ]
-        ]
+        ],
+        "observation": "延南洞では長く真っすぐな緑道と横に分かれる路地を見る。散策路の形から旧線路の方向が分かる。"
       }
+    },
+    "pairedGuide": "hongdae-red-road",
+    "leadPhoto": {
+      "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzkzMjI1/gyeongui-line-forest-park-an-urban-park-built-on-former-railroad-tracks-in-seoul-south-korea.jpg?profile=w2560&x=50&y=50",
+      "source": "https://fashionista.com/2026/08/seoul-korea-fashion-beauty-travel-recommendations",
+      "credit": "Fashionista"
     }
   },
   {
@@ -1121,8 +1304,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "놀이 공간을 이용할 가족은 광장을 중심으로 짧게 돌아도 좋다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "아이와 들르면 연못까지 걷기 전에 잔디광장에서 돌아설 지점을 정해 둔다."
           ]
-        ]
+        ],
+        "observation": "잔디광장과 오리연못 사이에서 열린 녹지와 물가 식생의 경계를 본다. 정상에서도 보기 어려운 낮은 지형의 변화다."
       },
       "zh": {
         "name": "兰芝川公园",
@@ -1152,8 +1340,13 @@
           [
             "到访前要留意什么？",
             "带小孩游玩时可以草坪为中心走短线。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "带孩子走时，先在草坪广场约定折返点，再决定要不要延伸到鸭池。"
           ]
-        ]
+        ],
+        "observation": "从草坪走到鸭池，留意地面由开阔草地过渡到低处水岸与水生植物。"
       },
       "en": {
         "name": "Nanjicheon Park",
@@ -1183,8 +1376,13 @@
           [
             "What should I know before going?",
             "For a short family visit, use the lawn as your turnaround point."
+          ],
+          [
+            "How should I plan a short stop?",
+            "With children, agree on a turnaround point at the lawn before extending the walk to the pond."
           ]
-        ]
+        ],
+        "observation": "Between the lawn and duck pond, watch the landscape shift from open grass to lower banks and waterside vegetation."
       },
       "ja": {
         "name": "蘭芝川公園",
@@ -1214,10 +1412,16 @@
           [
             "訪問前に確認することは？",
             "子ども連れなら芝生広場を中心に短く回れる。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "子ども連れなら芝生広場で折り返し地点を決め、池まで行くか考える。"
           ]
-        ]
+        ],
+        "observation": "芝生からアヒル池への道では、開けた草地から低い水辺と植生へ移り変わる様子を見られる。"
       }
-    }
+    },
+    "pairedGuide": "noeul-park"
   },
   {
     "slug": "mangwon-hangang-park",
@@ -1256,8 +1460,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "시장 음식을 가져왔다면 자전거길에서 벗어나 자리를 잡는다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "강변에 처음 내려왔다면 서울함공원 쪽 보행로를 기준으로 방향을 잡는다."
           ]
-        ]
+        ],
+        "observation": "제방 밑 통로를 지나면 시야가 갑자기 열린다. 강변 보행로에서 성산대교 교각과 북안의 제방을 함께 본다."
       },
       "zh": {
         "name": "望远汉江公园",
@@ -1287,8 +1496,13 @@
           [
             "到访前要留意什么？",
             "带市场小吃野餐时，选在自行车道以外。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "第一次下到岸边，可把首尔舰公园当作认方向的地标。"
           ]
-        ]
+        ],
+        "observation": "钻出堤下通道后视野突然打开，沿岸看城山大桥桥墩和北岸堤防怎样并列。"
       },
       "en": {
         "name": "Mangwon Hangang Park",
@@ -1318,8 +1532,13 @@
           [
             "What should I know before going?",
             "Pick a spot away from cycle lanes if you bring market food."
+          ],
+          [
+            "How should I plan a short stop?",
+            "On your first visit, use Battleship Park as a landmark to orient yourself along the bank."
           ]
-        ]
+        ],
+        "observation": "The underpass opens abruptly onto the river. From the bank, look at the Seongsan Bridge piers alongside the north-bank embankment."
       },
       "ja": {
         "name": "望遠漢江公園",
@@ -1349,10 +1568,16 @@
           [
             "訪問前に確認することは？",
             "市場で買ったものは自転車道から離れて食べる。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "初めてならソウル艦公園を川沿いの目印にする。"
           ]
-        ]
+        ],
+        "observation": "堤防下の通路を抜けると視界が開ける。川沿いから城山大橋の橋脚と北岸の堤防を見比べる。"
       }
-    }
+    },
+    "pairedGuide": "seoul-battleship-park"
   },
   {
     "slug": "mapo-agricultural-market",
@@ -1391,8 +1616,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "수산물 주문 전 중량과 조리비를 확인한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "구경과 식사를 함께 할 때는 1층을 먼저 보고 2층에서 마무리하면 되돌아갈 필요가 없다."
           ]
-        ]
+        ],
+        "observation": "층별 안내판을 기준으로 시장을 보자. 아래층은 식재료와 활어, 위층은 식당 중심으로 동선이 다르다."
       },
       "zh": {
         "name": "麻浦农水产品市场",
@@ -1422,8 +1652,13 @@
           [
             "到访前要留意什么？",
             "点海鲜前先问重量、单价和加工费。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "兼顾逛摊和吃饭时，先走一层再上二层用餐，省去折返。"
           ]
-        ]
+        ],
+        "observation": "按楼层看市场布局，一层以食材和鲜活水产为主，二层可转到餐饮区。"
       },
       "en": {
         "name": "Mapo Agricultural and Marine Products Market",
@@ -1453,8 +1688,13 @@
           [
             "What should I know before going?",
             "Ask about weight, price and preparation charges before ordering seafood."
+          ],
+          [
+            "How should I plan a short stop?",
+            "Browse the ground floor first and finish upstairs if you want a meal as well as a look around."
           ]
-        ]
+        ],
+        "observation": "Use the floor plan to understand the market: ingredients and live seafood downstairs, dining upstairs."
       },
       "ja": {
         "name": "麻浦農水産物市場",
@@ -1484,10 +1724,16 @@
           [
             "訪問前に確認することは？",
             "魚介を注文する前に重さ、単価、調理代を確認する。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "見学と食事を兼ねるなら、1階を先に回り、2階の食堂で締めくくる。"
           ]
-        ]
+        ],
+        "observation": "フロア案内を見ながら、下階の食材・活魚売り場と上階の食堂の配置を見比べる。"
       }
-    }
+    },
+    "pairedGuide": "seoul-world-cup-stadium"
   },
   {
     "slug": "jeoldusan-martyrs-shrine",
@@ -1526,8 +1772,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "미사 중에는 조용히 지나가고 전시관 일정은 별도로 확인한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "박물관 관람 시간과 예배 공간 이용 예절을 따로 확인한다."
           ]
-        ]
+        ],
+        "observation": "계단 위로 이어지는 성지의 배치와 예배 공간을 먼저 보고 전시를 보면, 기념과 추모의 쓰임을 이해하기 쉽다."
       },
       "zh": {
         "name": "切头山殉教圣地",
@@ -1557,8 +1808,13 @@
           [
             "到访前要留意什么？",
             "弥撒期间保持安静，博物馆时间另外查询。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "把博物馆参观时间与礼拜空间的使用礼仪分开考虑。"
           ]
-        ]
+        ],
+        "observation": "先看沿坡台阶、纪念空间和礼拜建筑的关系，再进展馆了解纪念对象与历史背景。"
       },
       "en": {
         "name": "Jeoldusan Martyrs’ Shrine",
@@ -1588,8 +1844,13 @@
           [
             "What should I know before going?",
             "Keep quiet during Mass and check the museum schedule separately."
+          ],
+          [
+            "How should I plan a short stop?",
+            "Plan around the museum hours and observe the separate etiquette of the worship spaces."
           ]
-        ]
+        ],
+        "observation": "Look at how the steps, memorial and worship spaces sit on the hillside before visiting the museum for the historical context."
       },
       "ja": {
         "name": "切頭山殉教聖地",
@@ -1619,10 +1880,16 @@
           [
             "訪問前に確認することは？",
             "ミサ中は静かにし、博物館の時間は別に確認する。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "博物館の開館時間と礼拝空間での作法を別に確認する。"
           ]
-        ]
+        ],
+        "observation": "斜面の階段と記念・礼拝空間の配置を外から見てから、博物館で歴史的背景をたどる。"
       }
-    }
+    },
+    "pairedGuide": "yanghwajin-cemetery"
   },
   {
     "slug": "yanghwajin-cemetery",
@@ -1661,8 +1928,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "토요일 오전 10시부터 오후 3시까지는 안내 예약자만 입장한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "양화진홀 해설이 목적이면 묘역 산책 시간보다 안내 예약을 먼저 잡는다."
           ]
-        ]
+        ],
+        "observation": "묘역 길에서 비석의 언어와 연대를 찬찬히 보자. 양화진홀의 전시와 함께 보면 인물의 활동이 더 잘 연결된다."
       },
       "zh": {
         "name": "杨花津外国传教士墓园",
@@ -1692,8 +1964,13 @@
           [
             "到访前要留意什么？",
             "周六 10:00–15:00 仅接待已预约导览的访客。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "如果想听展厅讲解，先预约导览，再安排墓园步行。"
           ]
-        ]
+        ],
+        "observation": "沿规定小径读碑文的语言和年代，再对照展厅资料，可以把墓碑上的姓名与人物经历联系起来。"
       },
       "en": {
         "name": "Yanghwajin Foreign Missionary Cemetery",
@@ -1723,8 +2000,13 @@
           [
             "What should I know before going?",
             "Saturday access from 10:00 to 15:00 is limited to visitors with tour reservations."
+          ],
+          [
+            "How should I plan a short stop?",
+            "If the hall tour is your priority, make the reservation before planning the cemetery walk."
           ]
-        ]
+        ],
+        "observation": "Read the languages and dates on the markers from the paths. The hall exhibits help connect the names with the people’s work in Korea."
       },
       "ja": {
         "name": "楊花津外国人宣教師墓園",
@@ -1754,10 +2036,16 @@
           [
             "訪問前に確認することは？",
             "土曜10:00〜15:00はガイド予約者のみ入園可能。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "ホールの解説が目当てなら、墓園の散策より先にガイドを予約する。"
           ]
-        ]
+        ],
+        "observation": "通路から碑文の言語と年代を読み、ホールの展示と合わせて人物の活動をたどる。"
       }
-    }
+    },
+    "pairedGuide": "jeoldusan-martyrs-shrine"
   },
   {
     "slug": "seonyudo-park",
@@ -1796,8 +2084,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "다리를 건너기 전에 돌아갈 출구 방향을 확인한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "짧게 들르려면 다리와 정수 시설을 살린 정원 한 곳을 중심으로 돈다."
           ]
-        ]
+        ],
+        "observation": "정원 사이에 남아 있는 콘크리트 벽과 수로는 옛 정수장의 쓰임을 보여 준다. 보행로에서 식생이 들어선 자리를 살펴본다."
       },
       "zh": {
         "name": "仙游岛公园",
@@ -1827,8 +2120,13 @@
           [
             "到访前要留意什么？",
             "过桥前先认清返程出口方向。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "短访时，把过桥和一处保留净水设施的花园排进同一条线。"
           ]
-        ]
+        ],
+        "observation": "看花园间留下的混凝土墙和水渠，辨认原净水设施的轮廓，再留意植物填入了哪些空间。"
       },
       "en": {
         "name": "Seonyudo Park",
@@ -1858,8 +2156,13 @@
           [
             "What should I know before going?",
             "Note which exit you want for your return before crossing the bridge."
+          ],
+          [
+            "How should I plan a short stop?",
+            "For a short stop, combine the bridge with one garden built into the former waterworks."
           ]
-        ]
+        ],
+        "observation": "The surviving concrete walls and channels make the former waterworks legible. Look at which of those spaces have become planted gardens."
       },
       "ja": {
         "name": "仙遊島公園",
@@ -1889,10 +2192,16 @@
           [
             "訪問前に確認することは？",
             "橋を渡る前に帰りの出口を確認しておく。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "短時間なら橋と、旧浄水施設を生かした庭園一か所を組み合わせる。"
           ]
-        ]
+        ],
+        "observation": "庭の間に残るコンクリート壁と水路から旧浄水場の輪郭が分かる。植物が入った場所を遊歩道から見る。"
       }
-    }
+    },
+    "pairedGuide": "yeouido-hangang-park"
   },
   {
     "slug": "seoul-battleship-park",
@@ -1931,8 +2240,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "선박 내부는 좁은 계단과 문턱이 있다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "좁은 내부 통로가 부담스러우면 수변에서 선체 외관을 보는 일정으로 잡는다."
           ]
-        ]
+        ],
+        "observation": "육지에서 세 선박의 크기와 외관을 먼저 비교하면 잠수함, 고속정, 서울함의 용도 차이를 이해하기 쉽다."
       },
       "zh": {
         "name": "首尔舰公园",
@@ -1962,8 +2276,13 @@
           [
             "到访前要留意什么？",
             "进船前留意窄梯和高门槛。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "不便走船内狭窄通道时，可把行程安排在岸上看船体。"
           ]
-        ]
+        ],
+        "observation": "进展厅前先从岸上比较潜艇、快艇与首尔舰的体量和外形，再看展览理解各自用途。"
       },
       "en": {
         "name": "Seoul Battleship Park",
@@ -1993,8 +2312,13 @@
           [
             "What should I know before going?",
             "Ship interiors have narrow steps and raised thresholds."
+          ],
+          [
+            "How should I plan a short stop?",
+            "If the narrow interior passages are difficult, plan to see the vessels from the waterfront."
           ]
-        ]
+        ],
+        "observation": "Compare the submarine, patrol boat and frigate from shore before entering. Their different silhouettes give the exhibits a useful starting point."
       },
       "ja": {
         "name": "ソウル艦公園",
@@ -2024,10 +2348,16 @@
           [
             "訪問前に確認することは？",
             "船内は階段が狭く、段差がある。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "船内の狭い通路が苦手なら、水辺から船体を見る予定にする。"
           ]
-        ]
+        ],
+        "observation": "入館前に岸から潜水艦、哨戒艇、ソウル艦の大きさと外形を比べると、展示で用途の違いを理解しやすい。"
       }
-    }
+    },
+    "pairedGuide": "mangwon-hangang-park"
   },
   {
     "slug": "digital-media-city",
@@ -2066,8 +2396,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "방송사 내부는 각 시설의 출입 규정을 따른다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "광장과 건물 외관은 한 번에 걸어 보고, 실내 방문은 별도 일정으로 잡는다."
           ]
-        ]
+        ],
+        "observation": "광장에서 방송사 건물의 입면과 길가 조형물을 같이 본다. 사무동 안에 들어가지 않아도 단지의 규모를 느낄 수 있다."
       },
       "zh": {
         "name": "数字媒体城",
@@ -2097,8 +2432,13 @@
           [
             "到访前要留意什么？",
             "进入办公楼前看各设施的出入规定。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "广场和办公楼外观可以一起走完，室内展览另留时间。"
           ]
-        ]
+        ],
+        "observation": "从开放广场看广播办公楼立面和街边雕塑，地面步行空间足以看出传媒园区的布局。"
       },
       "en": {
         "name": "Digital Media City",
@@ -2128,8 +2468,13 @@
           [
             "What should I know before going?",
             "Broadcasting offices set their own access rules."
+          ],
+          [
+            "How should I plan a short stop?",
+            "Walk the square and building exteriors together, then plan any indoor museum stop separately."
           ]
-        ]
+        ],
+        "observation": "Use the public square to compare broadcast-office facades and street sculpture. You can read the district’s layout without entering offices."
       },
       "ja": {
         "name": "デジタルメディアシティ",
@@ -2159,10 +2504,16 @@
           [
             "訪問前に確認することは？",
             "放送局の中は各施設の入館規則に従う。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "広場と建物の外観は続けて歩き、屋内施設の見学は別に時間を取る。"
           ]
-        ]
+        ],
+        "observation": "公開広場から放送局の外観と路上彫刻を見比べる。オフィスに入らなくても地区の配置が分かる。"
       }
-    }
+    },
+    "pairedGuide": "korean-film-museum"
   },
   {
     "slug": "korean-film-museum",
@@ -2177,7 +2528,7 @@
         "name": "한국영화박물관",
         "intro": "상암 한국영상자료원에서 한국 영화의 제작과 보존을 살펴본다.",
         "manager": "한국영상자료원",
-        "hours": "시설 공식 관람 일정 확인",
+        "hours": "화–토 10:30–19:00, 마지막 입장 18:30. 일·월요일 및 지정일 휴관.",
         "fee": "무료",
         "transport": "디지털미디어시티역에서 한국영상자료원 상암 본원으로 간다.",
         "history": "영상자료원은 영화를 수집·보존하고 상영하는 기관으로, 박물관은 그 자료를 소개하는 공간이다.",
@@ -2196,19 +2547,24 @@
           ],
           [
             "언제 갈 수 있나요?",
-            "시설 공식 관람 일정 확인"
+            "화–토 10:30–19:00, 마지막 입장 18:30. 일·월요일 및 지정일 휴관."
           ],
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "전시 관람과 영화 상영은 일정이 다르다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "상영 시간이 맞지 않아도 박물관 전시를 중심으로 방문을 구성할 수 있다."
           ]
-        ]
+        ],
+        "observation": "영상자료원 건물에 들어서면 박물관과 상영관의 안내를 먼저 구분한다. 자료를 보는 전시와 영화를 보는 공간의 역할이 다르다."
       },
       "zh": {
         "name": "韩国电影博物馆",
         "intro": "在上岩的韩国影像资料院了解韩国电影制作与保存。",
         "manager": "韩国影像资料院",
-        "hours": "参观时段见场馆公告",
+        "hours": "周二至周六 10:30–19:00，18:30 停止入场。周日、周一及指定日期闭馆。",
         "fee": "免费",
         "transport": "从数字媒体城站前往韩国影像资料院上岩馆。",
         "history": "影像资料院收藏、保存和放映电影，博物馆以展览介绍这些资料。",
@@ -2227,19 +2583,24 @@
           ],
           [
             "什么时候开放？",
-            "参观时段见场馆公告"
+            "周二至周六 10:30–19:00，18:30 停止入场。周日、周一及指定日期闭馆。"
           ],
           [
             "到访前要留意什么？",
             "展览开放与电影放映采用不同日程。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "放映时间接不上时，可以单独安排博物馆展览。"
           ]
-        ]
+        ],
+        "observation": "进楼先辨认博物馆与放映厅的标识，分别预留看电影资料和看影片的时间。"
       },
       "en": {
         "name": "Korean Film Museum",
         "intro": "Visit the Korean Film Archive in Sangam for exhibits on filmmaking and preservation.",
         "manager": "Korean Film Archive",
-        "hours": "Check the venue’s visitor schedule",
+        "hours": "Tue–Sat 10:30–19:00, last entry 18:30. Closed Sundays, Mondays and designated holidays.",
         "fee": "Free",
         "transport": "Head from Digital Media City Station to the Korean Film Archive’s Sangam building.",
         "history": "The archive collects, preserves and screens films. The museum presents the material through exhibitions.",
@@ -2258,19 +2619,24 @@
           ],
           [
             "When can I visit?",
-            "Check the venue’s visitor schedule"
+            "Tue–Sat 10:30–19:00, last entry 18:30. Closed Sundays, Mondays and designated holidays."
           ],
           [
             "What should I know before going?",
             "Exhibitions and screenings follow separate schedules."
+          ],
+          [
+            "How should I plan a short stop?",
+            "If no screening fits your schedule, make the museum exhibition the focus of the visit."
           ]
-        ]
+        ],
+        "observation": "At the entrance, identify the museum and screening-room signs separately so you can plan time for archive exhibits and any film you want to see."
       },
       "ja": {
         "name": "韓国映画博物館",
         "intro": "上岩の韓国映像資料院で、韓国映画の制作と保存に触れる。",
         "manager": "韓国映像資料院",
-        "hours": "施設の見学日程を確認",
+        "hours": "火〜土10:30〜19:00、最終入館18:30。日・月曜と指定日は休館。",
         "fee": "無料",
         "transport": "デジタルメディアシティ駅から韓国映像資料院上岩本院へ。",
         "history": "映像資料院は映画を収集・保存・上映し、博物館は資料を展示で紹介する。",
@@ -2289,15 +2655,22 @@
           ],
           [
             "見学できる時間は？",
-            "施設の見学日程を確認"
+            "火〜土10:30〜19:00、最終入館18:30。日・月曜と指定日は休館。"
           ],
           [
             "訪問前に確認することは？",
             "展示と上映では日程が異なる。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "上映時間が合わなければ、博物館の展示を中心に予定を立てる。"
           ]
-        ]
+        ],
+        "observation": "入口で博物館と上映室の案内を区別し、映画資料を見る時間と上映を楽しむ時間を別に取る。"
       }
-    }
+    },
+    "pairedGuide": "digital-media-city",
+    "visitorInfo": "https://www.koreafilm.or.kr/pages/PC_00000012"
   },
   {
     "slug": "hongdae-red-road",
@@ -2336,8 +2709,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "버스킹 구역에서는 관객 뒤로 돌아 통행한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "공연이 없는 시간에는 구간 표지와 상점가를 따라 짧게 걸어도 좋다."
           ]
-        ]
+        ],
+        "observation": "붉은 포장과 구간 표지가 이어지는 큰길에서 잠시 골목으로 빠져 보면, 공연 구역과 상점가가 서로 다른 폭의 길에 놓여 있다."
       },
       "zh": {
         "name": "弘大红路",
@@ -2367,8 +2745,13 @@
           [
             "到访前要留意什么？",
             "遇到街演从观众后方绕行。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "没有街演的时段也可沿区段标识走一段，再转进商铺侧巷。"
           ]
-        ]
+        ],
+        "observation": "沿红色标识走过表演区，再转进商铺侧巷，留意开敞街面与较窄巷道的变化。"
       },
       "en": {
         "name": "Hongdae Red Road",
@@ -2398,8 +2781,13 @@
           [
             "What should I know before going?",
             "Walk behind the audience when passing a busking show."
+          ],
+          [
+            "How should I plan a short stop?",
+            "Without a performance on, use the numbered markers for a short walk into the shopping lanes."
           ]
-        ]
+        ],
+        "observation": "Follow the red markers past the performance area, then take a side lane to see how the broader public street gives way to narrower shopping alleys."
       },
       "ja": {
         "name": "弘大レッドロード",
@@ -2429,10 +2817,16 @@
           [
             "訪問前に確認することは？",
             "路上公演中は観客の後ろを回る。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "公演がない時間は区間番号を目印に商店の路地まで短く歩く。"
           ]
-        ]
+        ],
+        "observation": "赤い目印に沿って公演エリアを通り、商店の路地へ入ると、広い通りから細い横道に移る変化が分かる。"
       }
-    }
+    },
+    "pairedGuide": "sangsangmadang-hongdae"
   },
   {
     "slug": "sangsangmadang-hongdae",
@@ -2471,8 +2865,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "공연과 전시는 층별 운영 시간이 다르다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "관심 있는 층 하나를 먼저 정하면 전시와 공연 시간을 헷갈리지 않는다."
           ]
-        ]
+        ],
+        "observation": "맞은편에서 외관을 본 뒤 층별 안내를 읽으면 여러 문화 기능이 한 건물에 수직으로 쌓인 방식이 드러난다."
       },
       "zh": {
         "name": "KT&G 弘大想象空间",
@@ -2502,8 +2901,13 @@
           [
             "到访前要留意什么？",
             "不同楼层与节目分别公布时间。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "先选一个感兴趣的楼层，再按该楼层的开放时段安排。"
           ]
-        ]
+        ],
+        "observation": "从对街看完整立面，再进门对照楼层表，观察设计、展览和演出如何叠在同一栋建筑里。"
       },
       "en": {
         "name": "KT&G Sangsangmadang Hongdae",
@@ -2533,8 +2937,13 @@
           [
             "What should I know before going?",
             "Check hours for the specific floor or programme you want."
+          ],
+          [
+            "How should I plan a short stop?",
+            "Pick the floor you want first, then plan around that floor’s opening or show time."
           ]
-        ]
+        ],
+        "observation": "View the facade from across the street, then read the floor directory to see how design, exhibitions and performances share one vertically organised venue."
       },
       "ja": {
         "name": "KT&G サンサンマダン弘大",
@@ -2564,10 +2973,16 @@
           [
             "訪問前に確認することは？",
             "営業時間はフロアや催しごとに異なる。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "先に見たい階を決め、その階の開館や公演時刻に合わせる。"
           ]
-        ]
+        ],
+        "observation": "通りの向かいから正面を見て、館内のフロア案内でデザイン、展示、公演が一つの建物にどう収まるかを確かめる。"
       }
-    }
+    },
+    "pairedGuide": "hongdae-red-road"
   },
   {
     "slug": "war-womens-human-rights-museum",
@@ -2583,7 +2998,7 @@
         "intro": "일본군 성노예제 피해 생존자의 증언과 인권 활동을 다루는 박물관이다.",
         "manager": "일본군성노예제 문제해결을 위한 정의기억연대",
         "hours": "화–토 10:00–18:00, 마지막 입장 17:00",
-        "fee": "관람권 필요",
+        "fee": "성인(만 19–64세) 5,000원.",
         "transport": "홍대입구역 방면에서 월드컵북로11길의 박물관으로 걷는다.",
         "history": "주택가 골목의 건물 안에서 전시와 추모 동선이 이어진다.",
         "route": [
@@ -2606,15 +3021,20 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "전시 내용이 무거우므로 어린이와 함께라면 먼저 주제를 설명한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "전시와 추모 공간을 천천히 보는 날에는 다음 약속을 촉박하게 잡지 않는다."
           ]
-        ]
+        ],
+        "observation": "주택가와 만나는 벽돌 입면을 보고 들어가면, 전시에서 추모 공간으로 이어지는 내부 동선에 집중할 수 있다."
       },
       "zh": {
         "name": "战争与女性人权博物馆",
         "intro": "展览记录日军性奴役制度受害幸存者的证言及人权行动。",
         "manager": "韩国正义记忆连带",
         "hours": "周二至周六 10:00–18:00，17:00 停止入场",
-        "fee": "需购票",
+        "fee": "成人（19–64 岁）5,000 韩元。",
         "transport": "从弘大入口站方向步行至世界杯北路 11 街。",
         "history": "建筑位于居民区小巷，室内游览依次连接展览与纪念空间。",
         "route": [
@@ -2637,15 +3057,20 @@
           [
             "到访前要留意什么？",
             "若带孩子前往，可以先介绍展览主题。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "计划细看证言和纪念空间时，下一站不要排得太紧。"
           ]
-        ]
+        ],
+        "observation": "进馆前留意砖墙怎样接入居民区街巷，入内后沿展线安静走至纪念空间。"
       },
       "en": {
         "name": "War and Women’s Human Rights Museum",
         "intro": "The museum documents survivors of Japanese military sexual slavery and their human rights advocacy.",
         "manager": "Korean Council for Justice and Remembrance",
         "hours": "Tue–Sat 10:00–18:00, last entry 17:00",
-        "fee": "Ticket required",
+        "fee": "Adults aged 19–64: ₩5,000.",
         "transport": "Walk from the Hongik University Station area to World Cup buk-ro 11-gil.",
         "history": "The building stands on a residential lane, and its visitor route links exhibition and memorial spaces.",
         "route": [
@@ -2668,15 +3093,20 @@
           [
             "What should I know before going?",
             "Introduce the subject in advance if bringing children."
+          ],
+          [
+            "How should I plan a short stop?",
+            "Leave a gap before your next stop if you want time for the testimony and memorial space."
           ]
-        ]
+        ],
+        "observation": "Notice how the brick facade meets the residential lane, then follow the interior sequence quietly from the exhibitions to the memorial."
       },
       "ja": {
         "name": "戦争と女性の人権博物館",
         "intro": "日本軍の性奴隷制の被害を受けた人々の証言と人権活動を伝える。",
         "manager": "正義記憶連帯",
         "hours": "火〜土10:00〜18:00、最終入館17:00",
-        "fee": "要入場券",
+        "fee": "大人（19〜64歳）5,000ウォン。",
         "transport": "弘大入口駅方面からワールドカップ北路11ギルへ歩く。",
         "history": "住宅街の路地にあり、建物内の見学経路が展示と追悼の空間をつなぐ。",
         "route": [
@@ -2699,10 +3129,17 @@
           [
             "訪問前に確認することは？",
             "子どもと訪れるなら、展示のテーマを先に話しておく。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "証言や追悼空間をゆっくり見るなら、次の予定までに余裕を持たせる。"
           ]
-        ]
+        ],
+        "observation": "レンガの外壁と住宅街の路地の接点を見てから、館内を展示から追悼空間へ静かに進む。"
       }
-    }
+    },
+    "pairedGuide": "gyeongui-line-forest-park",
+    "visitorInfo": "https://womenandwarmuseum.net/VisitandEducation"
   },
   {
     "slug": "gongdeok-market",
@@ -2741,8 +3178,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "포장과 매장 식사 가격을 각각 확인한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "전 골목과 족발 골목에 모두 들를 계획이면 음식 양을 나누어 주문한다."
           ]
-        ]
+        ],
+        "observation": "전 매대가 이어지는 구간과 족발 식당이 모인 구간을 비교하면, 같은 시장에서도 포장과 식사 동선이 다르게 펼쳐진다."
       },
       "zh": {
         "name": "孔德市场",
@@ -2772,8 +3214,13 @@
           [
             "到访前要留意什么？",
             "堂食或外带前分别问价。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "两条美食巷都想尝时，可以分开点少量。"
           ]
-        ]
+        ],
+        "observation": "对照煎饼巷的展示柜与猪蹄巷的堂食店面，可以看出外带和坐下吃饭各适合走哪一段。"
       },
       "en": {
         "name": "Gongdeok Market",
@@ -2803,8 +3250,13 @@
           [
             "What should I know before going?",
             "Ask about dine-in and takeaway prices separately."
+          ],
+          [
+            "How should I plan a short stop?",
+            "Order small portions if you want to try both the jeon and jokbal lanes."
           ]
-        ]
+        ],
+        "observation": "Compare the jeon display counters with the sit-down restaurants in the jokbal lane to decide which part suits takeaway and which suits a meal."
       },
       "ja": {
         "name": "孔徳市場",
@@ -2834,10 +3286,16 @@
           [
             "訪問前に確認することは？",
             "店内と持ち帰りの料金を確認する。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "両方の路地で食べるなら、少量ずつ注文する。"
           ]
-        ]
+        ],
+        "observation": "チヂミの陳列台が並ぶ路地と豚足の食堂街を見比べると、持ち帰りと食事に向いた場所が分かる。"
       }
-    }
+    },
+    "pairedGuide": "mapo-art-center"
   },
   {
     "slug": "mapo-art-center",
@@ -2876,8 +3334,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "공연마다 매표와 입장 시각이 다르다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "공연을 볼 때는 광장에 도착하는 시각과 실제 객석 입장 시각을 따로 잡는다."
           ]
-        ]
+        ],
+        "observation": "광장에서 유리 로비와 공연장 입구를 함께 보면 광장, 매표, 입장 동선이 어떻게 이어지는지 알 수 있다."
       },
       "zh": {
         "name": "麻浦艺术中心",
@@ -2907,8 +3370,13 @@
           [
             "到访前要留意什么？",
             "不同演出的售票和入场时间分别公布。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "看演出时把抵达广场、取票与进入座席区的时间分开预留。"
           ]
-        ]
+        ],
+        "observation": "从广场看玻璃大堂和演出入口，进门后更容易找到票务、候场与入场动线。"
       },
       "en": {
         "name": "Mapo Art Center",
@@ -2938,8 +3406,13 @@
           [
             "What should I know before going?",
             "Ticket and door times depend on the performance."
+          ],
+          [
+            "How should I plan a short stop?",
+            "Allow separate time for reaching the plaza, collecting a ticket and taking your seat."
           ]
-        ]
+        ],
+        "observation": "From the plaza, locate the glazed lobby and hall entrances together so you can follow the route from ticketing to the auditorium."
       },
       "ja": {
         "name": "麻浦アートセンター",
@@ -2969,10 +3442,16 @@
           [
             "訪問前に確認することは？",
             "発売と開場の時刻は公演ごとに異なる。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "広場への到着、発券、客席への入場にそれぞれ時間を取る。"
           ]
-        ]
+        ],
+        "observation": "広場からガラスのロビーと公演入口を見つけておくと、発券から入場までの動線を追いやすい。"
       }
-    }
+    },
+    "pairedGuide": "gongdeok-market"
   },
   {
     "slug": "seodaemun-prison-history-hall",
@@ -2987,8 +3466,8 @@
         "name": "서대문형무소역사관",
         "intro": "붉은 벽돌 수감동에서 일제강점기 독립운동의 기록을 살펴본다.",
         "manager": "서대문구",
-        "hours": "월요일 휴관, 계절별 관람시간 적용",
-        "fee": "관람권 필요",
+        "hours": "3–10월 09:30–18:00, 11–2월 09:30–17:00. 월요일 휴관.",
+        "fee": "성인 3,000원.",
         "transport": "3호선 독립문역 5번 출구를 이용한다.",
         "history": "전시와 수감동을 함께 보면 당시 구금 시설의 구조를 구체적으로 이해할 수 있다.",
         "route": [
@@ -3006,20 +3485,25 @@
           ],
           [
             "언제 갈 수 있나요?",
-            "월요일 휴관, 계절별 관람시간 적용"
+            "3–10월 09:30–18:00, 11–2월 09:30–17:00. 월요일 휴관."
           ],
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "서대문독립공원 산책과 역사관 입장은 따로 계획한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "둘 다 볼 경우 관람 시간이 정해진 역사관을 먼저 잡고 공원은 앞뒤에 붙인다."
           ]
-        ]
+        ],
+        "observation": "마당에서 붉은 벽돌 건물과 수감동의 배치를 먼저 살피고, 전시장 기록을 통해 그 공간의 쓰임을 돌아본다."
       },
       "zh": {
         "name": "西大门刑务所历史馆",
         "intro": "红砖监舍与展览记录日本殖民时期的独立运动。",
         "manager": "西大门区",
-        "hours": "周一闭馆，参观时段按季节调整",
-        "fee": "需购票",
+        "hours": "3–10 月 09:30–18:00，11–2 月 09:30–17:00。周一闭馆。",
+        "fee": "成人 3,000 韩元。",
         "transport": "地铁 3 号线独立门站 5 号口出站。",
         "history": "把展览和监舍连起来看，更容易理解当年关押设施的布局。",
         "route": [
@@ -3037,20 +3521,25 @@
           ],
           [
             "什么时候开放？",
-            "周一闭馆，参观时段按季节调整"
+            "3–10 月 09:30–18:00，11–2 月 09:30–17:00。周一闭馆。"
           ],
           [
             "到访前要留意什么？",
             "逛西大门独立公园和进入历史馆可以分开安排。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "两处都去时先确定历史馆的参观时间，再把公园排在前后。"
           ]
-        ]
+        ],
+        "observation": "先从院子整体看红砖建筑和监舍的排列，再对照馆内记录理解各空间当年的用途。"
       },
       "en": {
         "name": "Seodaemun Prison History Hall",
         "intro": "Red-brick cell blocks and exhibits document independence activism under Japanese colonial rule.",
         "manager": "Seodaemun District",
-        "hours": "Closed Mondays, with seasonal visitor hours",
-        "fee": "Ticket required",
+        "hours": "Mar–Oct 09:30–18:00, Nov–Feb 09:30–17:00. Closed Mondays.",
+        "fee": "Adults: ₩3,000.",
         "transport": "Use Line 3 Dongnimmun Station, Exit 5.",
         "history": "Seeing the exhibits and cell blocks together helps put the layout of the prison in context.",
         "route": [
@@ -3068,20 +3557,25 @@
           ],
           [
             "When can I visit?",
-            "Closed Mondays, with seasonal visitor hours"
+            "Mar–Oct 09:30–18:00, Nov–Feb 09:30–17:00. Closed Mondays."
           ],
           [
             "What should I know before going?",
             "Plan the ticketed museum separately from the public park."
+          ],
+          [
+            "How should I plan a short stop?",
+            "Set the museum visit time first and fit the outdoor park around it."
           ]
-        ]
+        ],
+        "observation": "Start by looking at the brick buildings and cell blocks from the courtyard, then use the exhibition records to understand what each space was used for."
       },
       "ja": {
         "name": "西大門刑務所歴史館",
         "intro": "赤レンガの獄舎と展示で、日本統治期の独立運動をたどる。",
         "manager": "西大門区",
-        "hours": "月曜休館。開館時間は季節により異なる",
-        "fee": "要入場券",
+        "hours": "3〜10月9:30〜18:00、11〜2月9:30〜17:00。月曜休館。",
+        "fee": "大人3,000ウォン。",
         "transport": "地下鉄3号線独立門駅5番出口から。",
         "history": "展示と獄舎を続けて見ると、当時の収容施設の造りが分かりやすい。",
         "route": [
@@ -3099,15 +3593,21 @@
           ],
           [
             "見学できる時間は？",
-            "月曜休館。開館時間は季節により異なる"
+            "3〜10月9:30〜18:00、11〜2月9:30〜17:00。月曜休館。"
           ],
           [
             "訪問前に確認することは？",
             "独立公園の散歩と歴史館の見学は別に時間を取る。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "両方行くなら歴史館の時間を先に決め、その前後に公園を組み込む。"
           ]
-        ]
+        ],
+        "observation": "中庭から赤レンガの建物と獄舎の配置を見てから、展示資料でそれぞれの用途をたどる。"
       }
-    }
+    },
+    "pairedGuide": "seodaemun-independence-park"
   },
   {
     "slug": "seodaemun-independence-park",
@@ -3146,8 +3646,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "형무소역사관까지 방문할 때는 별도 운영 시간을 확인한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "시간이 짧으면 독립문 정면과 옆 산책로를 한 번씩 보는 데 집중한다."
           ]
-        ]
+        ],
+        "observation": "정면에서 독립문의 아치와 돌을 본 뒤 측면 보행로로 이동하면 기념물과 공원의 관계가 잘 보인다."
       },
       "zh": {
         "name": "西大门独立公园",
@@ -3177,8 +3682,13 @@
           [
             "到访前要留意什么？",
             "要进刑务所历史馆时另查开放时间。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "短访可先看独立门正面，再从侧边步道回望石拱。"
           ]
-        ]
+        ],
+        "observation": "先从正面看独立门的石拱和石材，再沿侧边步道观察纪念物在公园入口的位置。"
       },
       "en": {
         "name": "Seodaemun Independence Park",
@@ -3208,8 +3718,13 @@
           [
             "What should I know before going?",
             "Check separate hours if also visiting the prison museum."
+          ],
+          [
+            "How should I plan a short stop?",
+            "For a quick visit, see the gate from the front and again from the side path."
           ]
-        ]
+        ],
+        "observation": "Look at Independence Gate’s stonework from the front, then move to the side path to see how the monument marks the entrance to the park."
       },
       "ja": {
         "name": "西大門独立公園",
@@ -3239,10 +3754,16 @@
           [
             "訪問前に確認することは？",
             "刑務所歴史館にも行くなら開館時間を別に確認する。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "短時間なら独立門を正面と脇の園路から一度ずつ見る。"
           ]
-        ]
+        ],
+        "observation": "正面で石のアーチを見てから側面の歩道へ移ると、独立門が公園入口にどう立っているかが分かる。"
       }
-    }
+    },
+    "pairedGuide": "seodaemun-prison-history-hall"
   },
   {
     "slug": "ansan-jarak-gil",
@@ -3281,8 +3802,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "정상으로 향하는 갈림길과 순환 데크 표지를 구분한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "전체를 돌기 어렵다면 출발 지점을 기억하고 숲길 한 구간을 왕복한다."
           ]
-        ]
+        ],
+        "observation": "굽은 목재 데크가 숲의 경사를 가로지르는 구간에서, 길이 등고선을 따라 이어지는 방식을 살펴본다."
       },
       "zh": {
         "name": "鞍山山腰步道",
@@ -3312,8 +3838,13 @@
           [
             "到访前要留意什么？",
             "留意区分上山支路和环形栈道的指示。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "走不完整个环线时，记好入口，选一段林间栈道原路往返。"
           ]
-        ]
+        ],
+        "observation": "遇到木栈道转弯时，观察它怎样沿山腰等高线穿过树林。"
       },
       "en": {
         "name": "Ansan Jarak-gil",
@@ -3343,8 +3874,13 @@
           [
             "What should I know before going?",
             "Distinguish the summit signs from the hillside loop signs."
+          ],
+          [
+            "How should I plan a short stop?",
+            "If the full loop is too much, remember your entrance and walk out and back along one wooded section."
           ]
-        ]
+        ],
+        "observation": "Where the wooden deck bends, look at how it follows the hillside contours through the trees."
       },
       "ja": {
         "name": "鞍山ジャラッキル",
@@ -3374,10 +3910,16 @@
           [
             "訪問前に確認することは？",
             "山頂への分岐と周回路の標識を区別する。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "一周が難しければ入口を覚え、林の一区間を往復する。"
           ]
-        ]
+        ],
+        "observation": "木道が曲がる場所で、樹林を縫いながら山腹の等高線に沿う造りを見る。"
       }
-    }
+    },
+    "pairedGuide": "bongwonsa-temple"
   },
   {
     "slug": "bongwonsa-temple",
@@ -3416,8 +3958,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "법회 중에는 전각 입구를 비워 둔다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "산길을 함께 걸을 계획이 없으면 절 마당까지 보고 봉원사길로 내려온다."
           ]
-        ]
+        ],
+        "observation": "마당에 서서 전각의 처마선을 산비탈 방향으로 비교하고, 가까이에서는 단청 무늬를 살펴본다."
       },
       "zh": {
         "name": "奉元寺",
@@ -3447,8 +3994,13 @@
           [
             "到访前要留意什么？",
             "举行法会时给殿堂门口留出通道。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "当天不走山腰步道时，可以看完寺院庭院就沿奉元寺路下行。"
           ]
-        ]
+        ],
+        "observation": "从院中对照寺院屋檐和背后的山坡，走近时再看檐下丹青纹样。"
       },
       "en": {
         "name": "Bongwonsa Temple",
@@ -3478,8 +4030,13 @@
           [
             "What should I know before going?",
             "Leave hall entrances clear during ceremonies."
+          ],
+          [
+            "How should I plan a short stop?",
+            "If you are skipping the forest trail, visit the temple courtyard and descend by Bongwonsa-gil."
           ]
-        ]
+        ],
+        "observation": "From the courtyard, compare the hall eaves with the slope behind them, then look closely at the painted woodwork under the roofs."
       },
       "ja": {
         "name": "奉元寺",
@@ -3509,10 +4066,16 @@
           [
             "訪問前に確認することは？",
             "法要中は堂の入口を空ける。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "山道を歩かない日は境内を見て奉元寺ギルから下る。"
           ]
-        ]
+        ],
+        "observation": "境内から堂宇の軒と背後の斜面を見比べ、近くでは軒下の丹青の文様を見る。"
       }
-    }
+    },
+    "pairedGuide": "ansan-jarak-gil"
   },
   {
     "slug": "ewha-campus-complex",
@@ -3551,8 +4114,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "강의실과 연구 공간에는 들어가지 않는다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "짧게 들를 때는 정문과 허용된 외부 ECC 동선만 잡는다."
           ]
-        ]
+        ],
+        "observation": "허용된 관람 동선에서 중앙 계단과 양쪽 유리 벽을 한눈에 보면, 낮아진 보행 공간과 주변 지면의 높이 차이가 잘 드러난다."
       },
       "zh": {
         "name": "梨花校园复合园区",
@@ -3582,8 +4150,13 @@
           [
             "到访前要留意什么？",
             "教学和研究空间禁止访客进入。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "时间紧时，以正门和获准通行的 ECC 室外路线为主。"
           ]
-        ]
+        ],
+        "observation": "从访客允许通行的位置同时看中央阶梯和两侧玻璃墙，能读出下沉通道与校园地面的高差。"
       },
       "en": {
         "name": "Ewha Campus Complex",
@@ -3613,8 +4186,13 @@
           [
             "What should I know before going?",
             "Classrooms and research areas are off limits."
+          ],
+          [
+            "How should I plan a short stop?",
+            "For a short stop, stick to the main gate and the permitted outdoor ECC route."
           ]
-        ]
+        ],
+        "observation": "From the permitted visitor route, view the stairs and both glass walls together to see how far the central passage falls below the surrounding campus."
       },
       "ja": {
         "name": "梨花キャンパス・コンプレックス",
@@ -3644,10 +4222,16 @@
           [
             "訪問前に確認することは？",
             "教室や研究区域には入らない。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "短い立ち寄りなら正門と通行可能なECCの屋外ルートに絞る。"
           ]
-        ]
+        ],
+        "observation": "見学できる位置から中央階段と両側のガラス壁を一緒に見ると、通路と周囲の地面の高低差が分かる。"
       }
-    }
+    },
+    "pairedGuide": "mapo-art-center"
   },
   {
     "slug": "yeouido-hangang-park",
@@ -3686,8 +4270,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "축제 날에는 역 출구 통제와 인파를 고려한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "강변을 조금만 걷고 싶다면 여의나루역 쪽 출입구로 돌아오는 왕복이 편하다."
           ]
-        ]
+        ],
+        "observation": "여의나루에서 강가로 내려오면서 잔디 쉼터와 긴 수변 보행로가 높낮이 차를 두고 놓인 모습을 본다."
       },
       "zh": {
         "name": "汝矣岛汉江公园",
@@ -3717,8 +4306,13 @@
           [
             "到访前要留意什么？",
             "节庆期间先看地铁出入口安排。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "只走一小段滨江步道时，从汝矣渡口站出入并原路折返最方便。"
           ]
-        ]
+        ],
+        "observation": "从汝矣渡口站下到水边，沿途看草坪休息区和滨江步道怎样在不同高度衔接。"
       },
       "en": {
         "name": "Yeouido Hangang Park",
@@ -3748,8 +4342,13 @@
           [
             "What should I know before going?",
             "Check station access arrangements on festival days."
+          ],
+          [
+            "How should I plan a short stop?",
+            "For a short riverside walk, return to the same Yeouinaru station entrance."
           ]
-        ]
+        ],
+        "observation": "On the descent from Yeouinaru, notice how the lawns and riverside promenade fit together at different levels."
       },
       "ja": {
         "name": "汝矣島漢江公園",
@@ -3779,10 +4378,16 @@
           [
             "訪問前に確認することは？",
             "イベント日は駅出入口の規制を確認する。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "短い川沿い散歩なら同じ汝矣ナル駅の出入口に戻ると便利。"
           ]
-        ]
+        ],
+        "observation": "汝矣ナル駅から川へ下りながら、芝生の休憩場所と水辺の遊歩道が異なる高さでつながる様子を見る。"
       }
-    }
+    },
+    "pairedGuide": "yeouido-park"
   },
   {
     "slug": "yeouido-saetgang-ecological-park",
@@ -3821,8 +4426,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "비가 온 뒤에는 통제 표지를 먼저 확인한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "비가 온 뒤에는 보행로 통제를 먼저 보고, 열린 관찰 지점 한 곳에 집중한다."
           ]
-        ]
+        ],
+        "observation": "지정 보행로에서 물길과 갈대 사이의 경계를 살펴보면 큰 한강변과 다른 작은 습지의 구조가 보인다."
       },
       "zh": {
         "name": "汝矣岛细江生态公园",
@@ -3852,8 +4462,13 @@
           [
             "到访前要留意什么？",
             "雨后先看封闭提示。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "雨后先看通行标识，再挑一个开放的观察点停留。"
           ]
-        ]
+        ],
+        "observation": "从指定步道观察支汊水道与芦苇带的边缘，理解这片狭长湿地的尺度。"
       },
       "en": {
         "name": "Yeouido Saetgang Ecological Park",
@@ -3883,8 +4498,13 @@
           [
             "What should I know before going?",
             "Check closure signs after rain."
+          ],
+          [
+            "How should I plan a short stop?",
+            "After rain, check path notices first and focus on one open observation point."
           ]
-        ]
+        ],
+        "observation": "From the designated path, look where the side channel meets the reeds to get a sense of the scale of this narrow wetland."
       },
       "ja": {
         "name": "汝矣島セッカン生態公園",
@@ -3914,10 +4534,16 @@
           [
             "訪問前に確認することは？",
             "雨の後は通行止めの表示を確認する。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "雨の後は通行案内を先に確認し、開いている観察場所を一か所選ぶ。"
           ]
-        ]
+        ],
+        "observation": "指定歩道から水路とヨシの境目を見て、細長い湿地の広がりを感じ取る。"
       }
-    }
+    },
+    "pairedGuide": "yeouido-park"
   },
   {
     "slug": "yeouido-park",
@@ -3956,8 +4582,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "한강공원으로 이동할 때는 별도 경로를 확인한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "업무지구에서 짧게 쉬려면 문화의 마당과 그늘진 길을 연결한다."
           ]
-        ]
+        ],
+        "observation": "문화의 마당에서 정원 쪽으로 걸으면 넓은 포장 공간이 나무 그늘의 길로 바뀐다. 그 사이로 업무지구 건물도 보인다."
       },
       "zh": {
         "name": "汝矣岛公园",
@@ -3987,8 +4618,13 @@
           [
             "到访前要留意什么？",
             "要去江边时，另查到汝矣岛汉江公园的路线。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "想在办公区短暂休息，可走文化广场到林荫小径这一段。"
           ]
-        ]
+        ],
+        "observation": "从文化广场走向花园，可以看到开阔铺装怎样变成林荫小径，办公楼从树梢间露出来。"
       },
       "en": {
         "name": "Yeouido Park",
@@ -4018,8 +4654,13 @@
           [
             "What should I know before going?",
             "Check a separate route if continuing to the riverfront park."
+          ],
+          [
+            "How should I plan a short stop?",
+            "For a short break in the business district, link the cultural plaza with a shaded path."
           ]
-        ]
+        ],
+        "observation": "Walk from the cultural plaza into the gardens to see paved open space give way to tree-lined paths, with office towers visible through the trees."
       },
       "ja": {
         "name": "汝矣島公園",
@@ -4049,10 +4690,16 @@
           [
             "訪問前に確認することは？",
             "漢江公園へ行く場合は川辺への道を別に確認する。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "オフィス街で短く休むなら、文化広場と木陰の道をつなぐ。"
           ]
-        ]
+        ],
+        "observation": "文化広場から庭園へ歩くと、舗装された広場が木陰の道に変わり、木立の向こうにオフィス街が見える。"
       }
-    }
+    },
+    "pairedGuide": "national-assembly-seoul"
   },
   {
     "slug": "national-assembly-seoul",
@@ -4091,8 +4738,13 @@
           [
             "방문 전에 무엇을 챙기면 좋나요?",
             "내부 관람은 공식 예약과 출입 절차를 확인한다."
+          ],
+          [
+            "짧게 들르면 어떻게 둘러보나요?",
+            "예약이 없는 날은 공개 외부 구역에서 돔을 보고 여의도공원으로 이동한다."
           ]
-        ]
+        ],
+        "observation": "공개된 외부 동선에서 정면의 열주가 펼쳐지는 폭과 돔의 위치를 함께 보면 의사당의 대칭 구조가 선명하다."
       },
       "zh": {
         "name": "韩国国会议事堂",
@@ -4122,8 +4774,13 @@
           [
             "到访前要留意什么？",
             "进入内部前查官方预约及出入手续。"
+          ],
+          [
+            "时间有限时怎样安排？",
+            "没预约室内参观时，可在开放室外区域看圆顶，再步行去汝矣岛公园。"
           ]
-        ]
+        ],
+        "observation": "从允许停留的室外区域把正面柱廊与圆顶放在同一视野内，可以看清议事堂的对称布局。"
       },
       "en": {
         "name": "National Assembly Building",
@@ -4153,8 +4810,13 @@
           [
             "What should I know before going?",
             "Check the official reservation and entry procedure for interior visits."
+          ],
+          [
+            "How should I plan a short stop?",
+            "Without an interior reservation, view the dome from public ground before continuing to Yeouido Park."
           ]
-        ]
+        ],
+        "observation": "From permitted outdoor areas, view the colonnade and dome together to see the symmetry of the Assembly’s main facade."
       },
       "ja": {
         "name": "国会議事堂",
@@ -4184,9 +4846,15 @@
           [
             "訪問前に確認することは？",
             "内部見学は公式予約と入館手順を確認する。"
+          ],
+          [
+            "短時間ならどう巡りますか？",
+            "内部の予約がなければ公開屋外からドームを見て、汝矣島公園へ向かう。"
           ]
-        ]
+        ],
+        "observation": "立ち入り可能な屋外から列柱とドームを一緒に見ると、議事堂正面の左右対称の構成がよく分かる。"
       }
-    }
+    },
+    "pairedGuide": "yeouido-park"
   }
 ]

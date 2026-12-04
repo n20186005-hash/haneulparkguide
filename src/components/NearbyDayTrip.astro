@@ -1,9 +1,11 @@
 ---
 import { getI18n, getLangFromUrl } from '../i18n/ui';
+import { guides, nearbyTitles } from '../config/nearby';
 const { messages } = getI18n(Astro.url);
-const lang = getLangFromUrl(Astro.url);
-import { nearbyTitles } from '../config/nearby';
-const nearbyTitle = nearbyTitles[lang as keyof typeof nearbyTitles];
+const lang = getLangFromUrl(Astro.url) as keyof typeof nearbyTitles;
+const nearbyTitle = nearbyTitles[lang];
+const featuredSlugs = ['peace-park', 'oil-tank-culture-park', 'mangwon-market'];
+const featured = featuredSlugs.flatMap((slug) => guides.filter((guide) => guide.slug === slug));
 const n = messages.nearbyDayTrip;
 const stops = n?.stops ?? [];
 const tips = n?.tips ?? [];
@@ -23,6 +25,18 @@ const tips = n?.tips ?? [];
       <div class="text-center mb-6">
         <a href={`/${lang}/nearby`} class="font-semibold underline" style="color: var(--accent);">{nearbyTitle} →</a>
       </div>
+
+      <ul class="grid gap-3 sm:grid-cols-3 mb-8 max-w-4xl mx-auto">
+        {featured.map((guide) => {
+          const copy = guide.translations[lang];
+          return (
+            <li class="rounded-2xl border p-4" style="background: var(--card-bg); border-color: var(--border-color);">
+              <a class="font-semibold underline" style="color: var(--accent);" href={`/${lang}/nearby/${guide.slug}`}>{copy.name}</a>
+              <p class="text-sm mt-2" style="color: var(--text-secondary);">{copy.intro}</p>
+            </li>
+          );
+        })}
+      </ul>
 
       {/* One-day route steps */}
       <div class="max-w-4xl mx-auto rounded-3xl p-6 md:p-8 border mb-10" style="background: var(--bg-tertiary); border-color: var(--border-color);">

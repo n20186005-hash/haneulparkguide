@@ -20,14 +20,24 @@ const nearby = nearbyTitles[lang];
 const home = `/${lang}`;
 const root = `${home}/nearby`;
 const copy = guide?.translations[lang];
+const image = guide?.leadPhoto?.image ?? guide?.image;
+const paired = guides.find((item) => item.slug === guide?.pairedGuide);
 const path = guide ? `nearby/${guide.slug}` : 'nearby';
 const canonical = new URL(`${home}/${path}`, Astro.site).href;
-const map = guide ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(guide.query)}` : '';
+const destination = guide ? encodeURIComponent(guide.query) : '';
+const map = guide ? `https://www.google.com/maps/search/?api=1&query=${destination}` : '';
+const directions = guide ? `https://www.google.com/maps/dir/?api=1&destination=${destination}` : '';
+const guideLabels = {
+  ko: { more: '더 많은 주변 명소', localName: '한국어 장소명', plan: '관람 계획', admission: '운영과 관람 안내', visitorReviews: '방문자 평가', originalPhoto: '원본 사진 출처', pairQuestion: '같은 날 어디를 함께 방문하면 좋나요?', pairLead: '같은 날 이어서 둘러볼 곳으로', about: (name: string) => `${name} 소개`, manager: '관리·운영', highlights: '공간의 특징과 관찰 포인트', map: 'Google 지도에서 장소 보기', access: '주소와 지도' },
+  zh: { more: '更多周边专页', localName: '当地名称', plan: '安排游览', admission: '开放与购票信息', visitorReviews: '游客评价', originalPhoto: '原照片来源', pairQuestion: '同一天可以搭配哪个景点？', pairLead: '同一天可把行程接到', about: (name: string) => `关于${name}`, manager: '管理与运营', highlights: '空间特色与观察重点', map: '在 Google 地图中查看景点', access: '地址与地图' },
+  en: { more: 'More nearby attraction guides', localName: 'Local name', plan: 'Plan your visit', admission: 'Hours and admission information', visitorReviews: 'Visitor reviews', originalPhoto: 'Original photo source', pairQuestion: 'What can I pair with this stop?', pairLead: 'For another stop on the same day, visit', about: (name: string) => `About ${name}`, manager: 'Management and operations', highlights: 'Design and details to look for', map: 'Find this attraction on Google Maps', access: 'Address and map' },
+  ja: { more: '周辺スポットをもっと見る', localName: '現地での名称', plan: '見学の計画', admission: '開館・料金案内', visitorReviews: '来訪者の口コミ', originalPhoto: '元の写真の出典', pairQuestion: '同じ日にどこを組み合わせられますか？', pairLead: '同じ日に組み合わせるなら', about: (name: string) => `${name}について`, manager: '管理・運営', highlights: '空間の特徴と見どころ', map: 'Google マップでスポットを見る', access: '住所と地図' },
+}[lang];
 const labels = {
-  ko: { home: '하늘공원', manager: '관리 기관', facts: '기본 정보', address: '주소', hours: '이용 시간', fee: '이용 요금', transport: '가는 길', history: '역사와 볼거리', route: '추천 코스', photo: '사진 촬영', tips: '방문 팁', stay: '숙소 위치', faq: '자주 묻는 질문', map: 'Google 지도에서 길찾기', reviews: '지도에서 방문자 평가 보기', official: '공식 이용 안내' },
-  zh: { home: '天空公园', manager: '管理单位', facts: '基础信息', address: '地址', hours: '开放时间', fee: '门票与费用', transport: '交通方式', history: '历史与看点', route: '游览路线', photo: '拍照机位', tips: '游览须知', stay: '住宿建议', faq: '常见问题', map: '在 Google 地图中导航', reviews: '在地图中查看游客评价', official: '官方游览信息' },
-  en: { home: 'Haneul Park', manager: 'Managed by', facts: 'Visitor information', address: 'Address', hours: 'Hours', fee: 'Admission', transport: 'Getting there', history: 'History and highlights', route: 'Suggested route', photo: 'Photo spots', tips: 'Visiting tips', stay: 'Where to stay', faq: 'Frequently asked questions', map: 'Directions in Google Maps', reviews: 'Read visitor reviews in Maps', official: 'Official visitor information' },
-  ja: { home: 'ハヌル公園', manager: '管理者', facts: '基本情報', address: '所在地', hours: '利用時間', fee: '料金', transport: 'アクセス', history: '歴史と見どころ', route: 'おすすめの順路', photo: '撮影スポット', tips: '見学のポイント', stay: '宿泊エリア', faq: 'よくある質問', map: 'Google マップで経路を調べる', reviews: '地図で口コミを見る', official: '公式の利用案内' },
+  ko: { home: '하늘공원', facts: '기본 정보', address: '주소', hours: '이용 시간', fee: '이용 요금', transport: '가는 길', route: '추천 코스', photo: '사진 촬영', tips: '방문 팁', stay: '숙소 위치', faq: '자주 묻는 질문', map: 'Google 지도에서 길찾기', reviews: '지도에서 방문자 평가 보기', official: '공식 이용 안내' },
+  zh: { home: '天空公园', facts: '基础信息', address: '地址', hours: '开放时间', fee: '门票与费用', transport: '交通方式', route: '游览路线', photo: '拍照机位', tips: '游览须知', stay: '住宿建议', faq: '常见问题', map: '在 Google 地图中导航', reviews: '在地图中查看游客评价', official: '官方游览信息' },
+  en: { home: 'Haneul Park', facts: 'Visitor information', address: 'Address', hours: 'Hours', fee: 'Admission', transport: 'Getting there', route: 'Suggested route', photo: 'Photo spots', tips: 'Visiting tips', stay: 'Where to stay', faq: 'Frequently asked questions', map: 'Directions in Google Maps', reviews: 'Read visitor reviews in Maps', official: 'Official visitor information' },
+  ja: { home: 'ハヌル公園', facts: '基本情報', address: '所在地', hours: '利用時間', fee: '料金', transport: 'アクセス', route: 'おすすめの順路', photo: '撮影スポット', tips: '見学のポイント', stay: '宿泊エリア', faq: 'よくある質問', map: 'Google マップで経路を調べる', reviews: '地図で口コミを見る', official: '公式の利用案内' },
 }[lang];
 const description = copy?.intro ?? guides.map((item) => item.translations[lang].name).join(' · ');
 const structuredData = guide && copy && {
@@ -37,7 +47,7 @@ const structuredData = guide && copy && {
   name: copy.name,
   description,
   url: canonical,
-  image: guide.image,
+  image,
   hasMap: map,
   sameAs: [guide.source],
   address: { '@type': 'PostalAddress', streetAddress: guide.address, addressCountry: 'KR' },
@@ -54,7 +64,7 @@ const breadcrumb = {
 const heading = 'font-display text-xl sm:text-2xl font-semibold mb-2';
 ---
 
-<BaseLayout title={copy ? `${copy.name} | ${nearby} · ${labels.home}` : `${nearby} | ${labels.home}`} description={description} path={path} pageImage={guide?.image} pageImageAlt={copy?.name} usesMainAttraction={false}>
+<BaseLayout title={copy ? `${copy.name} | ${nearby} · ${labels.home}` : `${nearby} | ${labels.home}`} description={description} path={path} pageImage={image} pageImageAlt={copy?.name} usesMainAttraction={false}>
   {structuredData && <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(structuredData)}></script>}
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumb)}></script>
   <section class="section-padding" style="background: var(--bg-secondary); color: var(--text-primary);">
@@ -68,28 +78,61 @@ const heading = 'font-display text-xl sm:text-2xl font-semibold mb-2';
         <>
           <p class="text-lg mb-3">{copy.intro}</p>
           <p class="mb-3">{copy.hours}</p>
-          <a class="inline-block underline mb-6" style="color: var(--accent);" href={map}>{labels.map}</a>
+          <div class="flex flex-wrap gap-x-4 gap-y-2 mb-6" style="color: var(--accent);">
+            <a class="underline" href={map}>{guideLabels.map}</a>
+            <a class="underline" href={directions}>{labels.map}</a>
+            <a class="underline" href="#visitor-reviews">{guideLabels.visitorReviews}</a>
+          </div>
           <figure class="mb-8">
-            <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={guide.image} alt={copy.name} decoding="async" />
+            <img class="w-full max-h-[32rem] object-contain rounded-2xl" src={image} alt={copy.name} decoding="async" />
             <figcaption class="text-sm mt-2" style="color: var(--text-secondary);">
+              {guide.leadPhoto && (
+                <>
+                  <a class="underline" href={guide.leadPhoto.source}>{guide.leadPhoto.credit}</a>
+                  {' · '}
+                </>
+              )}
               <a class="underline" href={guide.photoSource ?? `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(guide.photoFile ?? '')}`}>
-                {guide.author}{!guide.photoSource && ' · Wikimedia Commons'}
+                {guide.leadPhoto ? `${guideLabels.originalPhoto} · ` : ''}{guide.author}{!guide.photoSource && ' · Wikimedia Commons'}
               </a>
               {guide.license && <>{' · '}<a class="underline" href={guide.license}>{guide.licenseLabel ?? (guide.license.includes('/by-sa/') ? 'CC BY-SA 4.0' : 'CC BY 2.0 KR')}</a></>}
             </figcaption>
           </figure>
           <div class="space-y-8">
-            <section><h2 class={heading}>{labels.manager}</h2><p>{copy.manager}</p></section>
+            <section class="rounded-2xl border p-5 sm:p-6" aria-labelledby="about-attraction" style="background: var(--card-bg); border-color: var(--border-color);">
+              <h2 id="about-attraction" class={heading}>{guideLabels.about(copy.name)}</h2>
+              <p class="mb-3"><strong>{guideLabels.manager}</strong> <span class="block sm:inline sm:ml-2">{copy.manager}</span></p>
+              <p class="leading-relaxed mb-3">{copy.history}</p>
+              <a class="underline text-sm" style="color: var(--accent);" href={guide.source}>{labels.official}</a>
+            </section>
             <section class="rounded-2xl p-5 border" style="background: var(--card-bg); border-color: var(--border-color);">
               <h2 class={heading}>{labels.facts}</h2>
               <dl class="space-y-2">
-                {[[labels.address, guide.address], [labels.hours, copy.hours], [labels.fee, copy.fee]].map(([key, value]) => (
+                {[[guideLabels.localName, guide.translations.ko.name], [labels.address, guide.address], [guideLabels.manager, copy.manager]].map(([key, value]) => (
                   <div><dt class="font-semibold">{key}</dt><dd>{value}</dd></div>
                 ))}
               </dl>
             </section>
-            <section><h2 class={heading}>{labels.transport}</h2><p>{copy.transport}</p></section>
-            <section><h2 class={heading}>{labels.history}</h2><p>{copy.history}</p></section>
+            <section aria-labelledby="visit-planning">
+              <h2 class={heading} id="visit-planning">{guideLabels.plan}</h2>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <h3 class="font-semibold mb-1">{labels.hours}</h3>
+                  <p>{copy.hours}</p>
+                </div>
+                <div>
+                  <h3 class="font-semibold mb-1">{labels.fee}</h3>
+                  <p>{copy.fee}</p>
+                </div>
+              </div>
+              <a class="inline-block underline text-sm mt-3" style="color: var(--accent);" href={guide.visitorInfo ?? guide.source}>{guideLabels.admission}</a>
+            </section>
+            <section>
+              <h2 class={heading}>{labels.transport}</h2>
+              <p>{copy.transport}</p>
+              <a class="inline-block underline mt-2" style="color: var(--accent);" href={directions}>{labels.map}</a>
+            </section>
+            <section><h2 class={heading}>{guideLabels.highlights}</h2><p class="leading-relaxed">{copy.observation}</p></section>
             <section>
               <h2 class={heading}>{labels.route}</h2>
               <ol class="list-decimal pl-6 space-y-2">{copy.route.map((step) => <li>{step}</li>)}</ol>
@@ -102,21 +145,39 @@ const heading = 'font-display text-xl sm:text-2xl font-semibold mb-2';
               {copy.faq.map(([question, answer]) => (
                 <details class="mb-3"><summary class="cursor-pointer font-semibold">{question}</summary><p class="mt-1">{answer}</p></details>
               ))}
+              {paired && (
+                <details class="mb-3">
+                  <summary class="cursor-pointer font-semibold">{guideLabels.pairQuestion}</summary>
+                  <p class="mt-1">
+                    {guideLabels.pairLead}{' '}
+                    <a class="underline" href={`${root}/${paired.slug}`}>{paired.translations[lang].name}</a>
+                    {lang === 'ja' ? 'へ。' : lang === 'ko' ? '도 좋습니다.' : lang === 'zh' ? '。' : '.'}
+                  </p>
+                </details>
+              )}
             </section>
-            <div class="flex flex-wrap gap-4" style="color: var(--accent);">
-              <a class="underline" href={guide.source}>{labels.official}</a>
-              <a class="underline" href={map}>{labels.reviews}</a>
-            </div>
+            <section aria-labelledby="visitor-reviews">
+              <h2 id="visitor-reviews" class={heading}>{guideLabels.visitorReviews}</h2>
+              <a class="underline" style="color: var(--accent);" href={map}>{labels.reviews}</a>
+            </section>
+            <section aria-labelledby="attraction-access">
+              <h2 id="attraction-access" class={heading}>{guideLabels.access}</h2>
+              <p class="mb-2">{guide.address}</p>
+              <div class="flex flex-wrap gap-4" style="color: var(--accent);">
+                <a class="underline" href={directions}>{labels.map}</a>
+                <a class="underline" href={map}>{guideLabels.map}</a>
+              </div>
+            </section>
           </div>
         </>
       )}
       <section class="mt-8">
-        {guide && <h2 class={heading}>{nearby}</h2>}
+        {guide && <h2 class={heading}>{guideLabels.more}</h2>}
         <ul class="grid sm:grid-cols-2 gap-4">
           {guides.filter((item) => item.slug !== guide?.slug).map((item) => (
             <li class="rounded-2xl border p-4" style="background: var(--card-bg); border-color: var(--border-color);">
               <a class="block" href={`${root}/${item.slug}`}>
-                <img class="rounded-xl w-full aspect-video object-cover mb-3" src={item.image} alt="" loading="lazy" />
+                <img class="rounded-xl w-full aspect-video object-cover mb-3" src={item.leadPhoto?.image ?? item.image} alt="" loading="lazy" />
                 <span class="font-semibold underline" style="color: var(--accent);">{item.translations[lang].name}</span>
                 <p class="mt-1">{item.translations[lang].intro}</p>
               </a>
